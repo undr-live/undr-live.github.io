@@ -1811,8 +1811,12 @@
     "date": "2026-11-28",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:10"
       }
     ],
     "price": "예매 20,000원 / 현매 23,000원",
@@ -4656,11 +4660,76 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Choi Baekgyeol Jazz Ensemble",
+      "title": "Choi Baek-gyeol Jazz Ensemble",
       "description": null
     },
     "_search_ko": {
       "title": "최백결 재즈 앙상블",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261205_59f0964c-7f79-4692-a72e-204180f3292e",
+    "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-05T09:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgROgOXmu7j/",
+    "venue_handle": "chunnyun.jazz",
+    "musician_ids": [
+      "40874c2d-03a5-4537-a033-f81576c02147",
+      "9fa2e435-b1d1-4f5f-91c2-70f77814ccd8",
+      "6905ce4e-b7ca-47d1-bb49-9b603deba1f6"
+    ],
+    "musicians": [
+      {
+        "id": "40874c2d-03a5-4537-a033-f81576c02147",
+        "ig_handle": "doheon6913",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이도헌",
+        "instruments": []
+      },
+      {
+        "id": "9fa2e435-b1d1-4f5f-91c2-70f77814ccd8",
+        "ig_handle": "oh5won1seok3",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "오원석",
+        "instruments": [
+          "bass"
+        ]
+      },
+      {
+        "id": "6905ce4e-b7ca-47d1-bb49-9b603deba1f6",
+        "ig_handle": "joongwon__",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "중원",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
+    "venue_location_id": "main",
+    "datetime": "2026-12-05T09:00:00+00:00",
+    "date": "2026-12-05",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "18:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "찰리정 밴드",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Charlie Jung Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "찰리정 밴드",
       "description": null
     }
   },
