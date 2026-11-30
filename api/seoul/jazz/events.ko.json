@@ -4597,17 +4597,17 @@
     ],
     "price": "네이버예약 25,000원 / 현장예매 30,000원",
     "llm_confidence": 1.0,
-    "title": "박상아 재즈 캣츠",
+    "title": "박상아 쇼케이스 재즈 캣츠",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Park Sanga Jazz Cats",
+      "title": "Park Sanga Showcase Jazz Cats",
       "description": null
     },
     "_search_ko": {
-      "title": "박상아 재즈 캣츠",
+      "title": "박상아 쇼케이스 재즈 캣츠",
       "description": null
     }
   },
@@ -6635,6 +6635,40 @@
     },
     "_search_ko": {
       "title": "유택언 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261212_325268f2-7f45-48ee-9a81-7c41ef665216",
+    "event_key": "v:ven_f4bcb957-4e6c-4754-aceb-b4f574ccb521|t:2026-12-12T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgXhsGAEmE5/",
+    "venue_handle": "seobs_bar",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_f4bcb957-4e6c-4754-aceb-b4f574ccb521",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T11:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "아키나",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Akina",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "아키나",
       "description": null
     }
   },
@@ -8723,6 +8757,40 @@
     }
   },
   {
+    "id": "evt_20261219_b364628e-35f6-4d25-b4b2-08c40a52c14f",
+    "event_key": "v:ven_f4bcb957-4e6c-4754-aceb-b4f574ccb521|t:2026-12-19T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgXhsGAEmE5/",
+    "venue_handle": "seobs_bar",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_f4bcb957-4e6c-4754-aceb-b4f574ccb521",
+    "venue_location_id": "main",
+    "datetime": "2026-12-19T11:00:00+00:00",
+    "date": "2026-12-19",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "최윤서",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Choi Yoon-seo",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "최윤서",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261219_e7bb02cb-3600-466d-a459-b3d67b31408f",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-19T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -9386,17 +9454,17 @@
     ],
     "price": "25,000원",
     "llm_confidence": 1.0,
-    "title": "섭스 주인장",
+    "title": "박상아",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "SEOB's Host",
+      "title": "Park Sang-ah",
       "description": null
     },
     "_search_ko": {
-      "title": "섭스 주인장",
+      "title": "박상아",
       "description": null
     }
   },
