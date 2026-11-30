@@ -400,8 +400,19 @@
     "event_key": "v:ven_3a15e2e0-a635-46d1-ba03-722f8c184a39|t:2026-12-01T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgGmuEazlrY/",
     "venue_handle": "jazzclub_janus",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "1ebdeff2-97c2-4f27-bf7b-fe9c2381df8c"
+    ],
+    "musicians": [
+      {
+        "id": "1ebdeff2-97c2-4f27-bf7b-fe9c2381df8c",
+        "ig_handle": "yoyihuri",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "조광현",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_3a15e2e0-a635-46d1-ba03-722f8c184a39",
     "venue_location_id": "main",
@@ -525,6 +536,64 @@
     },
     "_search_ko": {
       "title": "폴 커비 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261201_07fff947-f022-4d8c-93ca-c1f17b5ff017",
+    "event_key": "v:ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298|t:2026-12-01T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWESBiHwir/",
+    "venue_handle": "newall_jazz",
+    "musician_ids": [
+      "0bece4cf-7134-490e-9bce-98314adc8853",
+      "2daf4785-0de4-4cd2-84d9-deba7fc2627e"
+    ],
+    "musicians": [
+      {
+        "id": "0bece4cf-7134-490e-9bce-98314adc8853",
+        "ig_handle": "2junebbang2",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이준영",
+        "instruments": []
+      },
+      {
+        "id": "2daf4785-0de4-4cd2-84d9-deba7fc2627e",
+        "ig_handle": "emmet_709",
+        "name_ko": "최은규",
+        "name_en": null,
+        "name_irl": "Choi Eun Gyu",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298",
+    "venue_location_id": "main",
+    "datetime": "2026-12-01T11:00:00+00:00",
+    "date": "2026-12-01",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:15"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Lee Jun Young Duo",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Jun Young Duo",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이준영 듀오",
       "description": null
     }
   },
@@ -825,6 +894,64 @@
     },
     "_search_ko": {
       "title": "이루밍 듀오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261202_6f8c3212-b868-4e46-9a82-05da01be9457",
+    "event_key": "v:ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298|t:2026-12-02T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWESBiHwir/",
+    "venue_handle": "newall_jazz",
+    "musician_ids": [
+      "dd1ba694-96ea-40fa-a7f2-d1609ea4ec32",
+      "d472448f-e148-4441-b372-ec10259237d7"
+    ],
+    "musicians": [
+      {
+        "id": "dd1ba694-96ea-40fa-a7f2-d1609ea4ec32",
+        "ig_handle": "1_woolsss",
+        "name_ko": "김한울",
+        "name_en": null,
+        "name_irl": "김한울",
+        "instruments": []
+      },
+      {
+        "id": "d472448f-e148-4441-b372-ec10259237d7",
+        "ig_handle": "ljs3526",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "임재석",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298",
+    "venue_location_id": "main",
+    "datetime": "2026-12-02T11:00:00+00:00",
+    "date": "2026-12-02",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:15"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Kim Han Wool Duo",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Kim Han Wool Duo",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "김한울 듀오",
       "description": null
     }
   },
@@ -1188,6 +1315,113 @@
     },
     "_search_ko": {
       "title": "김한울 듀오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261203_b5215896-d1f6-481f-9fab-78ebb6343efc",
+    "event_key": "v:ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466|t:2026-12-03T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWuJp3hhtr/",
+    "venue_handle": "houseofblue.seoul",
+    "musician_ids": [
+      "0cf2a1ee-1d07-4336-aac9-60992aed9a16"
+    ],
+    "musicians": [
+      {
+        "id": "0cf2a1ee-1d07-4336-aac9-60992aed9a16",
+        "ig_handle": "h_0zl",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정현우",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466",
+    "venue_location_id": "main",
+    "datetime": "2026-12-03T11:00:00+00:00",
+    "date": "2026-12-03",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:25"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Solo Piano",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Solo Piano",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "솔로 피아노",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261203_0f97eabd-ed92-490d-921a-09f0245819ae",
+    "event_key": "v:ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298|t:2026-12-03T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWESBiHwir/",
+    "venue_handle": "newall_jazz",
+    "musician_ids": [
+      "cf4707dd-c988-4089-a579-e23f36c291d7",
+      "8785e118-c79c-4513-a4c1-710e6563704f"
+    ],
+    "musicians": [
+      {
+        "id": "cf4707dd-c988-4089-a579-e23f36c291d7",
+        "ig_handle": "sueenena",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "SUEE 수이",
+        "instruments": []
+      },
+      {
+        "id": "8785e118-c79c-4513-a4c1-710e6563704f",
+        "ig_handle": "j_hyuniyo",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이정현",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298",
+    "venue_location_id": "main",
+    "datetime": "2026-12-03T11:00:00+00:00",
+    "date": "2026-12-03",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:15"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Suee Duo",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Suee Duo",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "수이 듀오",
       "description": null
     }
   },
@@ -1887,6 +2121,200 @@
     }
   },
   {
+    "id": "evt_20261204_285fb7b3-74a3-4d8a-9f42-9a04349f1598",
+    "event_key": "v:ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466|t:2026-12-04T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWuJp3hhtr/",
+    "venue_handle": "houseofblue.seoul",
+    "musician_ids": [
+      "4f852d66-02a0-4283-bff9-a466c53754d1"
+    ],
+    "musicians": [
+      {
+        "id": "4f852d66-02a0-4283-bff9-a466c53754d1",
+        "ig_handle": "damonjazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Damon Brown",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466",
+    "venue_location_id": "main",
+    "datetime": "2026-12-04T11:00:00+00:00",
+    "date": "2026-12-04",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:25"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Damon Brown Trio",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Damon Brown Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "데이먼 브라운 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261204_efbc7703-ab30-42a8-a095-0c4e2229dabc",
+    "event_key": "v:ven_87d9ae70-2473-49d2-8cdd-3ffa8c1c82a8|t:2026-12-04T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgT2WFKh6RB/",
+    "venue_handle": "jazzxover",
+    "musician_ids": [
+      "8d6b9cac-5bd1-4d34-aed7-93d431382a24",
+      "0bece4cf-7134-490e-9bce-98314adc8853",
+      "0ce6daeb-e5c5-4d49-b3f8-f745185ab6f0",
+      "93f80e59-3b27-4554-99c7-04eb843e816a"
+    ],
+    "musicians": [
+      {
+        "id": "8d6b9cac-5bd1-4d34-aed7-93d431382a24",
+        "ig_handle": "lester_yoo",
+        "name_ko": "유택언",
+        "name_en": null,
+        "name_irl": "유택언",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "0bece4cf-7134-490e-9bce-98314adc8853",
+        "ig_handle": "2junebbang2",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이준영",
+        "instruments": []
+      },
+      {
+        "id": "0ce6daeb-e5c5-4d49-b3f8-f745185ab6f0",
+        "ig_handle": "kyubase_",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김현규",
+        "instruments": []
+      },
+      {
+        "id": "93f80e59-3b27-4554-99c7-04eb843e816a",
+        "ig_handle": "herojaewoo",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "재우",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_87d9ae70-2473-49d2-8cdd-3ffa8c1c82a8",
+    "venue_location_id": "main",
+    "datetime": "2026-12-04T11:00:00+00:00",
+    "date": "2026-12-04",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Yoo Taek-eon Quartet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yoo Taek-eon Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "유택언 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261204_7f873b8c-04ab-49f3-a32c-06ece8808eab",
+    "event_key": "v:ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298|t:2026-12-04T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWESBiHwir/",
+    "venue_handle": "newall_jazz",
+    "musician_ids": [
+      "6473d4a2-ebed-4ec1-8bae-6911645d1e9a",
+      "f0ec9305-f4f4-4d95-9600-709859dd6778",
+      "7f906210-6a39-44d9-9f01-32c196cdb738"
+    ],
+    "musicians": [
+      {
+        "id": "6473d4a2-ebed-4ec1-8bae-6911645d1e9a",
+        "ig_handle": "beyourselfo_o",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Goeun Lee",
+        "instruments": []
+      },
+      {
+        "id": "f0ec9305-f4f4-4d95-9600-709859dd6778",
+        "ig_handle": "_02.07.30_",
+        "name_ko": "문지현",
+        "name_en": null,
+        "name_irl": "문지현",
+        "instruments": [
+          "vocals"
+        ]
+      },
+      {
+        "id": "7f906210-6a39-44d9-9f01-32c196cdb738",
+        "ig_handle": "kwakjiwoong",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "곽지웅",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298",
+    "venue_location_id": "main",
+    "datetime": "2026-12-04T11:00:00+00:00",
+    "date": "2026-12-04",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:45"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Lee Go Eun Quartet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Go Eun Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이고은 퀄텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261204_431b45d5-bc58-4060-8e72-bc99a8c5b961",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-04T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -2547,6 +2975,88 @@
     }
   },
   {
+    "id": "evt_20261205_e0eadc9e-3e99-45f4-95a1-27c17850cd3b",
+    "event_key": "v:ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298|t:2026-12-05T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWESBiHwir/",
+    "venue_handle": "newall_jazz",
+    "musician_ids": [
+      "388f6ddf-0609-4a1c-941a-96b77a8b33da",
+      "1ea5eff7-56d2-49f8-8e63-b69a41996935",
+      "b56862fc-97d2-4ca7-8154-0738a598f7b3",
+      "3c5f1b9e-3a5f-4fbc-947e-0393f37b8f7d"
+    ],
+    "musicians": [
+      {
+        "id": "388f6ddf-0609-4a1c-941a-96b77a8b33da",
+        "ig_handle": "ki_joong_",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김기중",
+        "instruments": []
+      },
+      {
+        "id": "1ea5eff7-56d2-49f8-8e63-b69a41996935",
+        "ig_handle": "ck_k15",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "곽채광",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "b56862fc-97d2-4ca7-8154-0738a598f7b3",
+        "ig_handle": "jaehwanbass",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "노재환",
+        "instruments": []
+      },
+      {
+        "id": "3c5f1b9e-3a5f-4fbc-947e-0393f37b8f7d",
+        "ig_handle": "nss_drum",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "남성현, #시온뮤직 #남쌍드럼",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298",
+    "venue_location_id": "main",
+    "datetime": "2026-12-05T10:00:00+00:00",
+    "date": "2026-12-05",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "19:00"
+      },
+      {
+        "label": "2부",
+        "time": "20:30"
+      },
+      {
+        "label": "3부",
+        "time": "22:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Bandkay",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Bandkay",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "밴드케이",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261205_99ddc9d1-44fa-437b-ace7-bae538d774f2",
     "event_key": "v:ven_16504f43-374a-48b1-afc8-6da84ddd6c3d|t:2026-12-05T10:10:00+00:00",
     "source_url": "https://www.instagram.com/p/DgOv3GLn4uV/",
@@ -3145,6 +3655,55 @@
     }
   },
   {
+    "id": "evt_20261205_5d300cc8-77cb-45fb-a154-cc1f1f18b5d0",
+    "event_key": "v:ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466|t:2026-12-05T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWuJp3hhtr/",
+    "venue_handle": "houseofblue.seoul",
+    "musician_ids": [
+      "4f852d66-02a0-4283-bff9-a466c53754d1"
+    ],
+    "musicians": [
+      {
+        "id": "4f852d66-02a0-4283-bff9-a466c53754d1",
+        "ig_handle": "damonjazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Damon Brown",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466",
+    "venue_location_id": "main",
+    "datetime": "2026-12-05T11:00:00+00:00",
+    "date": "2026-12-05",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:25"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Damon Brown Trio",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Damon Brown Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "데이먼 브라운 트리오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261205_cb1ada7d-193d-4396-b9e3-5fe0f7ed1c18",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-05T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -3385,23 +3944,23 @@
     "date": "2026-12-05",
     "sets": [
       {
-        "label": "1st Set",
+        "label": "1부",
         "time": "21:00"
       },
       {
-        "label": "2nd Set",
+        "label": "2부",
         "time": "22:00"
       }
     ],
     "price": "예매 10,000원 / 현장 15,000원",
     "llm_confidence": 1.0,
-    "title": "Namdalee Standard Archive",
+    "title": "Namdallee Standard Archive",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Namdalee Standard Archive",
+      "title": "Namdallee Standard Archive",
       "description": null
     },
     "_search_ko": {
@@ -3820,6 +4379,55 @@
     }
   },
   {
+    "id": "evt_20261206_8e20c4e0-4ca5-44b1-9f99-711c2c495489",
+    "event_key": "v:ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298|t:2026-12-06T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWESBiHwir/",
+    "venue_handle": "newall_jazz",
+    "musician_ids": [
+      "6473d4a2-ebed-4ec1-8bae-6911645d1e9a"
+    ],
+    "musicians": [
+      {
+        "id": "6473d4a2-ebed-4ec1-8bae-6911645d1e9a",
+        "ig_handle": "beyourselfo_o",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Goeun Lee",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T10:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "19:00"
+      },
+      {
+        "label": "2부",
+        "time": "20:15"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Jung Ba Da Duo",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jung Ba Da Duo",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "정바다 듀오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261206_4c20edfa-d03f-4ed8-8515-3920a9d49ca8",
     "event_key": "v:ven_16504f43-374a-48b1-afc8-6da84ddd6c3d|t:2026-12-06T10:10:00+00:00",
     "source_url": "https://www.instagram.com/p/DgOv3GLn4uV/",
@@ -3903,6 +4511,57 @@
     },
     "_search_ko": {
       "title": "수안 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261206_b9dc3649-7586-4f3d-91a5-cb4e05ab9733",
+    "event_key": "v:ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466|t:2026-12-06T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgWuJp3hhtr/",
+    "venue_handle": "houseofblue.seoul",
+    "musician_ids": [
+      "a7ff886a-1dcf-41dd-84ae-749b65a23a9d"
+    ],
+    "musicians": [
+      {
+        "id": "a7ff886a-1dcf-41dd-84ae-749b65a23a9d",
+        "ig_handle": "headeunb3",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Headeun Choi",
+        "instruments": [
+          "keyboard"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T11:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:25"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Choi Headeun Duo",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Choi Headeun Duo",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "최해든 듀오",
       "description": null
     }
   },
