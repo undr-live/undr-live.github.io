@@ -595,23 +595,23 @@
     "date": "2026-12-01",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
       }
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "김현일 밴드 (보컬 이수영)",
+    "title": "김현일 밴드 (보컬 이수경)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Kim Hyun-il Band (Vocal Lee Soo-young)",
+      "title": "Kim Hyun-il Band (Vocal Lee Soo-kyung)",
       "description": null
     },
     "_search_ko": {
-      "title": "김현일 밴드 (보컬 이수영)",
+      "title": "김현일 밴드 (보컬 이수경)",
       "description": null
     }
   },
@@ -1004,17 +1004,17 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "스카 4 앙상블",
+    "title": "스카 4 앙상블 (보컬 장채빈)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "SKA 4 Ensemble",
+      "title": "SKA 4 Ensemble (Vo. Jang Chae-bin)",
       "description": null
     },
     "_search_ko": {
-      "title": "스카 4 앙상블",
+      "title": "스카 4 앙상블 (보컬 장채빈)",
       "description": null
     }
   },
@@ -1420,8 +1420,21 @@
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-03T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
     "venue_handle": "pdpdclub",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "8dc62ba9-ab0e-404e-aa71-9ff8aef9e7f8"
+    ],
+    "musicians": [
+      {
+        "id": "8dc62ba9-ab0e-404e-aa71-9ff8aef9e7f8",
+        "ig_handle": "namhyuckcho_drums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "조남혁",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
     "venue_location_id": "main",
@@ -1429,11 +1442,15 @@
     "date": "2026-12-03",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
       }
     ],
-    "price": null,
+    "price": "20,000원",
     "llm_confidence": 1.0,
     "title": "강선아 재즈밴드",
     "description": null,
@@ -1441,7 +1458,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Kang Sun a Jazz Band",
+      "title": "Kang Sunah Jazz Band",
       "description": null
     },
     "_search_ko": {
@@ -1503,17 +1520,17 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "김병렬 & 프렌즈",
+    "title": "김병렬 프렌즈 (보컬 이재은)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Kim Byung-ryul & Friends",
+      "title": "Kim Byung-ryul & Friends (Vo. Lee Jae-eun)",
       "description": null
     },
     "_search_ko": {
-      "title": "김병렬 & 프렌즈",
+      "title": "김병렬 프렌즈 (보컬 이재은)",
       "description": null
     }
   },
@@ -2303,8 +2320,21 @@
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-04T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
     "venue_handle": "pdpdclub",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "038b2ab9-8f01-45d3-8ca4-efecb7df03f7"
+    ],
+    "musicians": [
+      {
+        "id": "038b2ab9-8f01-45d3-8ca4-efecb7df03f7",
+        "ig_handle": "plex_park",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박준서",
+        "instruments": [
+          "saxophone"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
     "venue_location_id": "main",
@@ -2312,11 +2342,15 @@
     "date": "2026-12-04",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
       }
     ],
-    "price": null,
+    "price": "20,000원",
     "llm_confidence": 1.0,
     "title": "김민준 퀸텟",
     "description": null,
@@ -2324,7 +2358,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Kim Min jun Quintet",
+      "title": "Kim Min Jun Quintet",
       "description": null
     },
     "_search_ko": {
@@ -3388,19 +3422,19 @@
         "time": "14:00"
       }
     ],
-    "price": null,
+    "price": "15,000원",
     "llm_confidence": 1.0,
-    "title": "류닐 듀오",
+    "title": "루닐 듀오",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Ryunil Duo",
+      "title": "Roonil Duo",
       "description": null
     },
     "_search_ko": {
-      "title": "류닐 듀오",
+      "title": "루닐 듀오",
       "description": null
     }
   },
@@ -3608,6 +3642,40 @@
     },
     "_search_ko": {
       "title": "찰리정 밴드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261205_b9f13128-b4d8-4ae5-b17a-5a6dc344ad92",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-05T09:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgYwi4HkvUL/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-05T09:00:00+00:00",
+    "date": "2026-12-05",
+    "sets": [
+      {
+        "label": null,
+        "time": "18:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "소욜라 밴드 (게스트 하헌진, 보컬 해나 피케이)",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "SOYOLA BAND (Guest Ha Heon-jin, Vo. Hanna pk)",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "소욜라 밴드 (게스트 하헌진, 보컬 해나 피케이)",
       "description": null
     }
   },
@@ -4150,23 +4218,27 @@
     "date": "2026-12-05",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
       }
     ],
-    "price": null,
+    "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "쓰리 오브 큐리어시티 (보컬 김희나)",
+    "title": "쓰리 오브 큐리오시티 (보컬 김희나)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Three of Curiosity with Kim Hee na",
+      "title": "Three of Curiosity (Vocal Kim Heena)",
       "description": null
     },
     "_search_ko": {
-      "title": "쓰리 오브 큐리어시티 (보컬 김희나)",
+      "title": "쓰리 오브 큐리오시티 (보컬 김희나)",
       "description": null
     }
   },
@@ -4220,6 +4292,10 @@
       {
         "label": null,
         "time": "20:00"
+      },
+      {
+        "label": null,
+        "time": "20:40"
       }
     ],
     "price": null,
@@ -5416,8 +5492,39 @@
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-06T10:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
     "venue_handle": "pdpdclub",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "7716aab9-40c2-4d99-a987-5e526dec33e7",
+      "83ced2a6-641e-40fa-ad35-f5b75b713ac2",
+      "4a3cf8c5-1c0d-4693-87f4-e6ff6fa48373"
+    ],
+    "musicians": [
+      {
+        "id": "7716aab9-40c2-4d99-a987-5e526dec33e7",
+        "ig_handle": "jazz_baek",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "백용훈",
+        "instruments": [
+          "bass"
+        ]
+      },
+      {
+        "id": "83ced2a6-641e-40fa-ad35-f5b75b713ac2",
+        "ig_handle": "seo_m_piano",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "맹서령",
+        "instruments": []
+      },
+      {
+        "id": "4a3cf8c5-1c0d-4693-87f4-e6ff6fa48373",
+        "ig_handle": "yongsunhyun",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "현용선",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
     "venue_location_id": "main",
@@ -5425,11 +5532,15 @@
     "date": "2026-12-06",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "19:00"
+      },
+      {
+        "label": "2부",
+        "time": "20:00"
       }
     ],
-    "price": null,
+    "price": "20,000원",
     "llm_confidence": 1.0,
     "title": "정성재 퀄텟",
     "description": null,
@@ -5437,7 +5548,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Jeong Sung jae Quartet",
+      "title": "Jung Sung Jae Quartet",
       "description": null
     },
     "_search_ko": {
@@ -5923,7 +6034,7 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "정란 영 & 뷰티풀 (보컬 정란)",
+    "title": "정란 영 앤 뷰티풀 (보컬 정란)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
@@ -5933,7 +6044,7 @@
       "description": null
     },
     "_search_ko": {
-      "title": "정란 영 & 뷰티풀 (보컬 정란)",
+      "title": "정란 영 앤 뷰티풀 (보컬 정란)",
       "description": null
     }
   },
@@ -6706,8 +6817,21 @@
     "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-10T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgNWWNckkxM/",
     "venue_handle": "jazzclub_bluehour",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "c9f834de-52b9-4718-86fb-304d30b1fbb8"
+    ],
+    "musicians": [
+      {
+        "id": "c9f834de-52b9-4718-86fb-304d30b1fbb8",
+        "ig_handle": "jeungminl",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이정민",
+        "instruments": [
+          "bass"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
     "venue_location_id": "main",
@@ -7889,7 +8013,7 @@
   {
     "id": "evt_20261212_a2acb4d3-a4ce-4187-bad2-0cc1bb5c1eab",
     "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-12T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgNWWNckkxM/",
+    "source_url": "https://www.instagram.com/p/DgYwi4HkvUL/",
     "venue_handle": "jazzclub_bluehour",
     "musician_ids": [],
     "musicians": [],
@@ -8585,7 +8709,7 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "김준 수퍼 재즈 밴드 (보컬 김준)",
+    "title": "김준 슈퍼 재즈 밴드 (보컬 김준)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
@@ -8595,7 +8719,7 @@
       "description": null
     },
     "_search_ko": {
-      "title": "김준 수퍼 재즈 밴드 (보컬 김준)",
+      "title": "김준 슈퍼 재즈 밴드 (보컬 김준)",
       "description": null
     }
   },
@@ -8938,17 +9062,17 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "소상덕 퀸텟 (보컬 해일럽)",
+    "title": "소상덕 퀸텟 (보컬 해이럽)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "So Sang-deok Quintet (Vo. Hailub)",
+      "title": "So Sang-deok Quintet (Vo. Hailup)",
       "description": null
     },
     "_search_ko": {
-      "title": "소상덕 퀸텟 (보컬 해일럽)",
+      "title": "소상덕 퀸텟 (보컬 해이럽)",
       "description": null
     }
   },
@@ -9125,7 +9249,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Nan A-jin Band (Vo. Nan A-jin)",
+      "title": "Nan Ah-jin Band (Vo. Nan Ah-jin)",
       "description": null
     },
     "_search_ko": {
@@ -10547,7 +10671,7 @@
   {
     "id": "evt_20261219_8fa49d43-bdae-49c5-900f-b4c99bbbc7c9",
     "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-19T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgNWWNckkxM/",
+    "source_url": "https://www.instagram.com/p/DgYwi4HkvUL/",
     "venue_handle": "jazzclub_bluehour",
     "musician_ids": [],
     "musicians": [],
@@ -10564,7 +10688,7 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "소울풀 J 밴드",
+    "title": "소울풀 제이 밴드",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
@@ -10574,7 +10698,7 @@
       "description": null
     },
     "_search_ko": {
-      "title": "소울풀 J 밴드",
+      "title": "소울풀 제이 밴드",
       "description": null
     }
   },
@@ -12473,6 +12597,53 @@
     }
   },
   {
+    "id": "evt_20261224_42f6c36e-258d-45fc-86c2-1191166ae047",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-24T09:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgXN4wySNhh/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [
+      "c9f834de-52b9-4718-86fb-304d30b1fbb8"
+    ],
+    "musicians": [
+      {
+        "id": "c9f834de-52b9-4718-86fb-304d30b1fbb8",
+        "ig_handle": "jeungminl",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이정민",
+        "instruments": [
+          "bass"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-24T09:00:00+00:00",
+    "date": "2026-12-24",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "18:00"
+      }
+    ],
+    "price": "33,000원",
+    "llm_confidence": 1.0,
+    "title": "이정민 크리스마스 프로젝트 (보컬 바다)",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Jung-min Christmas Project (Vocal Bada)",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이정민 크리스마스 프로젝트 (보컬 바다)",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261224_903accdb-fe9b-412a-ba9c-62d40483c9cc",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-24T09:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -12738,23 +12909,23 @@
     "date": "2026-12-24",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "19:00"
       }
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "재키 김",
+    "title": "재키 킴 퀸텟",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Jacky Kim",
+      "title": "Jackie Kim Quintet",
       "description": null
     },
     "_search_ko": {
-      "title": "재키 김",
+      "title": "재키 킴 퀸텟",
       "description": null
     }
   },
@@ -13014,23 +13185,27 @@
     "date": "2026-12-24",
     "sets": [
       {
-        "label": "1부",
+        "label": "2부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
       }
     ],
-    "price": null,
+    "price": "60,000원",
     "llm_confidence": 1.0,
-    "title": "이정민 프로젝트 (보컬 바다)",
+    "title": "호란 크리스마스 재즈",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Lee Jung-min Project (Vo. BADA)",
+      "title": "Horan Christmas Jazz",
       "description": null
     },
     "_search_ko": {
-      "title": "이정민 프로젝트 (보컬 바다)",
+      "title": "호란 크리스마스 재즈",
       "description": null
     }
   },
@@ -13256,7 +13431,7 @@
     "date": "2026-12-24",
     "sets": [
       {
-        "label": null,
+        "label": "2부",
         "time": "21:30"
       }
     ],
@@ -13950,7 +14125,7 @@
     "date": "2026-12-25",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "16:30"
       }
     ],
@@ -13967,6 +14142,40 @@
     },
     "_search_ko": {
       "title": "백효은 퀸텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261225_13dd045b-4fee-41cd-95c7-54587e2eb491",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-25T07:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgXN4wySNhh/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-25T07:30:00+00:00",
+    "date": "2026-12-25",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "16:30"
+      }
+    ],
+    "price": "33,000원",
+    "llm_confidence": 1.0,
+    "title": "모이다 밴드 (보컬 마현권)",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Moida Band (Vocal Ma Hyun-kwon)",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "모이다 밴드 (보컬 마현권)",
       "description": null
     }
   },
@@ -14525,7 +14734,7 @@
     "date": "2026-12-25",
     "sets": [
       {
-        "label": null,
+        "label": "2부",
         "time": "19:00"
       }
     ],
@@ -14537,7 +14746,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Raon Park Quintet",
+      "title": "Park Ra-on Quintet",
       "description": null
     },
     "_search_ko": {
@@ -14580,6 +14789,40 @@
     },
     "_search_ko": {
       "title": "권영민 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261225_f9699c1a-097e-4872-88aa-444f5a13ed93",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-25T10:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgXN4wySNhh/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-25T10:30:00+00:00",
+    "date": "2026-12-25",
+    "sets": [
+      {
+        "label": "2부",
+        "time": "19:30"
+      }
+    ],
+    "price": "60,000원",
+    "llm_confidence": 1.0,
+    "title": "호란 크리스마스 재즈",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Horan Christmas Jazz",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "호란 크리스마스 재즈",
       "description": null
     }
   },
@@ -15024,7 +15267,7 @@
     "date": "2026-12-25",
     "sets": [
       {
-        "label": null,
+        "label": "3부",
         "time": "21:30"
       }
     ],
@@ -15041,6 +15284,40 @@
     },
     "_search_ko": {
       "title": "최영미 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261225_3fdb87db-ba6b-4df8-be1d-fc09ebf84f16",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-25T12:50:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgNWWNckkxM/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-25T12:50:00+00:00",
+    "date": "2026-12-25",
+    "sets": [
+      {
+        "label": "3부",
+        "time": "21:50"
+      }
+    ],
+    "price": "27,000원",
+    "llm_confidence": 1.0,
+    "title": "한상원 크리스마스 펑크 밴드",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Han Sang-won Christmas Funk Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "한상원 크리스마스 펑크 밴드",
       "description": null
     }
   },
@@ -15965,7 +16242,7 @@
   {
     "id": "evt_20261226_fea0e0a5-4fea-4939-a83d-115dfe8015b8",
     "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-26T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgNWWNckkxM/",
+    "source_url": "https://www.instagram.com/p/DgYwi4HkvUL/",
     "venue_handle": "jazzclub_bluehour",
     "musician_ids": [],
     "musicians": [],
@@ -16834,8 +17111,21 @@
     "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-28T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgNWWNckkxM/",
     "venue_handle": "jazzclub_bluehour",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "7ada418d-57ed-4b66-b446-4c93bb61bc96"
+    ],
+    "musicians": [
+      {
+        "id": "7ada418d-57ed-4b66-b446-4c93bb61bc96",
+        "ig_handle": "kyung_1_lee",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이경일",
+        "instruments": [
+          "saxophone"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
     "venue_location_id": "main",
@@ -17766,23 +18056,23 @@
     "date": "2026-12-31",
     "sets": [
       {
-        "label": "1부",
+        "label": "2부",
         "time": "20:00"
       }
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "팀 손 (보컬 바다)",
+    "title": "찰리정 밴드 (보컬 호란)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "TEAM SON (Vo. BADA)",
+      "title": "Charlie Jung Band (Vo. Horan)",
       "description": null
     },
     "_search_ko": {
-      "title": "팀 손 (보컬 바다)",
+      "title": "찰리정 밴드 (보컬 호란)",
       "description": null
     }
   },
@@ -17970,23 +18260,23 @@
     "date": "2027-01-01",
     "sets": [
       {
-        "label": "1부",
+        "label": "2부",
         "time": "20:00"
       }
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "이주미 재즈 팔레트 (보컬 이주미)",
+    "title": "한상원 밴드 (보컬 조남준 외 3명)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Lee Joo-mi Jazz Palette (Vo. Lee Joo-mi)",
+      "title": "Han Sang-won Band (Vo. Jo Nam-joon and 3 others)",
       "description": null
     },
     "_search_ko": {
-      "title": "이주미 재즈 팔레트 (보컬 이주미)",
+      "title": "한상원 밴드 (보컬 조남준 외 3명)",
       "description": null
     }
   },
