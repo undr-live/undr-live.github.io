@@ -1,367 +1,5 @@
 [
   {
-    "id": "evt_20261130_bac336a0-8586-43cd-b85e-0992c6ea6ccf",
-    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-11-30T10:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgToLIPk5CA/",
-    "venue_handle": "boogiewoogieseoul",
-    "musician_ids": [
-      "d46ef892-46a6-4fe0-9175-c7ec8a8b0865"
-    ],
-    "musicians": [
-      {
-        "id": "d46ef892-46a6-4fe0-9175-c7ec8a8b0865",
-        "ig_handle": "baeminhyuk6",
-        "name_ko": "배민혁",
-        "name_en": "Minhyuk Bae",
-        "name_irl": "배민혁",
-        "instruments": []
-      }
-    ],
-    "musician_ig_handles": [],
-    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
-    "venue_location_id": "main",
-    "datetime": "2026-11-30T10:00:00+00:00",
-    "date": "2026-11-30",
-    "sets": [
-      {
-        "label": null,
-        "time": "19:00"
-      }
-    ],
-    "price": "무료입장 (후불페이)",
-    "llm_confidence": 1.0,
-    "title": "박상아 재즈캣츠",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Park Sang-ah Jazzcats",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "박상아 재즈캣츠",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261130_3d31ccfe-4888-4335-9b7b-20465f38e974",
-    "event_key": "v:ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0|t:2026-11-30T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DedIKjxvW07/",
-    "venue_handle": "jazzclub_evans",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
-    "venue_id": "ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0",
-    "venue_location_id": "main",
-    "datetime": "2026-11-30T11:00:00+00:00",
-    "date": "2026-11-30",
-    "sets": [
-      {
-        "label": "1부",
-        "time": "20:00"
-      },
-      {
-        "label": "2부",
-        "time": "21:20"
-      }
-    ],
-    "price": null,
-    "llm_confidence": 1.0,
-    "title": "슈퍼 잼 데이",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Super Jam Day",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "슈퍼 잼 데이",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261130_67b2cd5e-6f01-4593-a3cc-f8ca8b1138d9",
-    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-11-30T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/De9Q0YpTL0W/",
-    "venue_handle": "jazzclub_bluehour",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
-    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
-    "venue_location_id": "main",
-    "datetime": "2026-11-30T11:00:00+00:00",
-    "date": "2026-11-30",
-    "sets": [
-      {
-        "label": "1부",
-        "time": "20:00"
-      }
-    ],
-    "price": null,
-    "llm_confidence": 1.0,
-    "title": "해일럽 올스타즈 (보컬 해일럽)",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Hailub All Stars (Vocal Hailub)",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "해일럽 올스타즈 (보컬 해일럽)",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261130_0effcf7d-0264-4a83-96ad-9846df7551cd",
-    "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2026-11-30T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DfKlSXTGa_6/",
-    "venue_handle": "cottonclub_seoul",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
-    "venue_id": "ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154",
-    "venue_location_id": "main",
-    "datetime": "2026-11-30T11:00:00+00:00",
-    "date": "2026-11-30",
-    "sets": [
-      {
-        "label": "S1",
-        "time": "20:00"
-      }
-    ],
-    "price": null,
-    "llm_confidence": 1.0,
-    "title": "코튼 클럽 밴드 & 송하철",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Cotton Club Band & Song Ha-cheol",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "코튼 클럽 밴드 & 송하철",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261130_81d6e697-4856-4393-a9d5-d302849993b4",
-    "event_key": "v:ven_8cefa639-4b24-4b1d-a1c0-4adb40311bde|t:2026-11-30T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DfL7xjAmNZG/",
-    "venue_handle": "flatnine_jazzbar",
-    "musician_ids": [
-      "05989610-e177-467a-bb58-d5eb60037f42",
-      "745c68cc-0f62-4bbd-8271-d7c61a374644",
-      "03e6c48d-3ae5-4dae-8a11-c617f8dd3de0"
-    ],
-    "musicians": [
-      {
-        "id": "05989610-e177-467a-bb58-d5eb60037f42",
-        "ig_handle": "_mingi_park",
-        "name_ko": "박민기",
-        "name_en": "Mingi Park",
-        "name_irl": "박민기",
-        "instruments": []
-      },
-      {
-        "id": "745c68cc-0f62-4bbd-8271-d7c61a374644",
-        "ig_handle": "wook_charlie_._._",
-        "name_ko": "정우혁",
-        "name_en": "Charlie Jeongwook Park",
-        "name_irl": "Charlie Jeongwook Park",
-        "instruments": [
-          "trumpet"
-        ]
-      },
-      {
-        "id": "03e6c48d-3ae5-4dae-8a11-c617f8dd3de0",
-        "ig_handle": "yooyounyverse",
-        "name_ko": "조유윤",
-        "name_en": "Yooyoun Choe",
-        "name_irl": "ʏᴏᴏʏᴏᴜɴ ᴄʜᴏ 조유윤",
-        "instruments": []
-      }
-    ],
-    "musician_ig_handles": [],
-    "venue_id": "ven_8cefa639-4b24-4b1d-a1c0-4adb40311bde",
-    "venue_location_id": "main",
-    "datetime": "2026-11-30T11:00:00+00:00",
-    "date": "2026-11-30",
-    "sets": [
-      {
-        "label": "1부",
-        "time": "20:00"
-      }
-    ],
-    "price": "15,000원",
-    "llm_confidence": 1.0,
-    "title": "박민기 트리오",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Park Min-gi Trio",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "박민기 트리오",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261130_748075b9-dc4a-4062-a592-b2d3ac0d5f9a",
-    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-11-30T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Df_HesREi9W/",
-    "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
-    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
-    "venue_location_id": "main",
-    "datetime": "2026-11-30T11:00:00+00:00",
-    "date": "2026-11-30",
-    "sets": [
-      {
-        "label": null,
-        "time": "20:00"
-      }
-    ],
-    "price": "20,000원",
-    "llm_confidence": 1.0,
-    "title": "진영환 라크마",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Younghwan Jin LACMA",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "진영환 라크마",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261130_798821bb-78d8-4ebb-9f8f-c3b89a0babac",
-    "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-11-30T11:30:00+00:00",
-    "source_url": "https://www.instagram.com/reel/DgEWAXNEcri/",
-    "venue_handle": "chunnyun.jazz",
-    "musician_ids": [
-      "e7aaec38-9e27-48c2-8728-2a69e5cd17b6"
-    ],
-    "musicians": [
-      {
-        "id": "e7aaec38-9e27-48c2-8728-2a69e5cd17b6",
-        "ig_handle": "haein_jazz",
-        "name_ko": "조해인",
-        "name_en": null,
-        "name_irl": "조해인",
-        "instruments": [
-          "vocals"
-        ]
-      }
-    ],
-    "musician_ig_handles": [],
-    "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
-    "venue_location_id": "main",
-    "datetime": "2026-11-30T11:30:00+00:00",
-    "date": "2026-11-30",
-    "sets": [
-      {
-        "label": null,
-        "time": "20:30"
-      }
-    ],
-    "price": null,
-    "llm_confidence": 1.0,
-    "title": "조해인 퀄텟",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Cho Haein Quartet",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "조해인 퀄텟",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261130_36bef472-7a21-41de-b617-5c7cd83e0971",
-    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-11-30T12:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgToLIPk5CA/",
-    "venue_handle": "boogiewoogieseoul",
-    "musician_ids": [
-      "699f361a-8d81-4617-bdb0-5aaf9dd5477d",
-      "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
-      "92dfd4be-ad33-4646-8748-5ee3cbdadb66"
-    ],
-    "musicians": [
-      {
-        "id": "699f361a-8d81-4617-bdb0-5aaf9dd5477d",
-        "ig_handle": "philgrenadier",
-        "name_ko": null,
-        "name_en": null,
-        "name_irl": "Phil Grenadier",
-        "instruments": []
-      },
-      {
-        "id": "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
-        "ig_handle": "paulkirby8547",
-        "name_ko": null,
-        "name_en": null,
-        "name_irl": "Paul Kirby",
-        "instruments": []
-      },
-      {
-        "id": "92dfd4be-ad33-4646-8748-5ee3cbdadb66",
-        "ig_handle": "sean_pentland",
-        "name_ko": null,
-        "name_en": null,
-        "name_irl": "Sean Pentland",
-        "instruments": [
-          "composer"
-        ]
-      }
-    ],
-    "musician_ig_handles": [],
-    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
-    "venue_location_id": "main",
-    "datetime": "2026-11-30T12:00:00+00:00",
-    "date": "2026-11-30",
-    "sets": [
-      {
-        "label": null,
-        "time": "21:00"
-      }
-    ],
-    "price": "무료입장 (후불페이)",
-    "llm_confidence": 1.0,
-    "title": "오직 퀸텟",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Ojiik Quintet",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "오직 퀸텟",
-      "description": null
-    }
-  },
-  {
     "id": "evt_20261201_1404520a-ed1a-430a-ad74-0f746672dae6",
     "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-01T10:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgYwE-EE-jS/",
@@ -2967,6 +2605,66 @@
     },
     "_search_ko": {
       "title": "용리와 돌아온 탕자들",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261204_9e881505-d18c-43d1-8d91-90a2c1bf1ff3",
+    "event_key": "v:ven_10e36def-592b-447e-a571-ca96975b6e87|t:2026-12-04T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgUk_DEk3KU/",
+    "venue_handle": "jazzlounge_official",
+    "musician_ids": [
+      "15d01770-b6ec-4811-9334-abd28949dec0",
+      "4166ceb1-9cb1-4d8b-910d-30230d9e948a"
+    ],
+    "musicians": [
+      {
+        "id": "15d01770-b6ec-4811-9334-abd28949dec0",
+        "ig_handle": "hot_jazz_moon",
+        "name_ko": "김경문",
+        "name_en": "KyeongMoon Kim",
+        "name_irl": "KyeongMoon Kim",
+        "instruments": [
+          "guitar"
+        ]
+      },
+      {
+        "id": "4166ceb1-9cb1-4d8b-910d-30230d9e948a",
+        "ig_handle": "onjnmusic",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "강원진",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_10e36def-592b-447e-a571-ca96975b6e87",
+    "venue_location_id": "main",
+    "datetime": "2026-12-04T11:00:00+00:00",
+    "date": "2026-12-04",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
+      }
+    ],
+    "price": "13,000원",
+    "llm_confidence": 1.0,
+    "title": "최기윤 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Giyun Choi Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "최기윤 퀄텟",
       "description": null
     }
   },
@@ -10460,6 +10158,40 @@
     },
     "_search_ko": {
       "title": "캔자스 시티 밴드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261219_0d1a443d-9b97-41a7-9952-586e49875e92",
+    "event_key": "v:ven_2eaeb123-58e7-4f8a-8d9f-a5c99bbe5ce0|t:2026-12-19T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgZefSyHyRI/",
+    "venue_handle": "yoori.kim_mullaejazzin",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_2eaeb123-58e7-4f8a-8d9f-a5c99bbe5ce0",
+    "venue_location_id": "main",
+    "datetime": "2026-12-19T10:00:00+00:00",
+    "date": "2026-12-19",
+    "sets": [
+      {
+        "label": null,
+        "time": "19:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "이지영 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jiyoung Lee Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이지영 퀄텟",
       "description": null
     }
   },
