@@ -593,8 +593,19 @@
     "event_key": "v:ven_3a15e2e0-a635-46d1-ba03-722f8c184a39|t:2026-12-02T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgGmuEazlrY/",
     "venue_handle": "jazzclub_janus",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "7b14fdb6-8cc5-4555-ac84-0e7c0f74df0b"
+    ],
+    "musicians": [
+      {
+        "id": "7b14fdb6-8cc5-4555-ac84-0e7c0f74df0b",
+        "ig_handle": "pf_s24h",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김상현",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_3a15e2e0-a635-46d1-ba03-722f8c184a39",
     "venue_location_id": "main",
