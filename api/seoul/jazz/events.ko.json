@@ -1973,9 +1973,19 @@
     "source_url": "https://www.instagram.com/p/DgOv3GLn4uV/",
     "venue_handle": "rustic_jazz",
     "musician_ids": [
-      "10d1fb8c-1aaf-4bdf-9004-7725f2f8197f"
+      "bac1f49a-1d26-4d39-988d-025e39a1d3cc",
+      "10d1fb8c-1aaf-4bdf-9004-7725f2f8197f",
+      "71c02b40-bf81-4986-b23f-cdea00883755"
     ],
     "musicians": [
+      {
+        "id": "bac1f49a-1d26-4d39-988d-025e39a1d3cc",
+        "ig_handle": "hami_c_ho",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "조하미",
+        "instruments": []
+      },
       {
         "id": "10d1fb8c-1aaf-4bdf-9004-7725f2f8197f",
         "ig_handle": "jaeminbass",
@@ -1984,6 +1994,16 @@
         "name_irl": "심재민 Jaemin",
         "instruments": [
           "bass"
+        ]
+      },
+      {
+        "id": "71c02b40-bf81-4986-b23f-cdea00883755",
+        "ig_handle": "junnyun2",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "조준형",
+        "instruments": [
+          "drums"
         ]
       }
     ],
@@ -3911,7 +3931,7 @@
         "time": "19:00"
       }
     ],
-    "price": "예매 30,000원 / 현장 38,000원",
+    "price": "예매 30,000원 / 현장구매 38,000원",
     "llm_confidence": 1.0,
     "title": "전용준 트리오",
     "description": null,
@@ -8200,6 +8220,60 @@
     }
   },
   {
+    "id": "evt_20261212_b2991cd9-5eb2-46f7-9c89-8b23fd243b67",
+    "event_key": "v:ven_10e36def-592b-447e-a571-ca96975b6e87|t:2026-12-12T04:00:00+00:00",
+    "source_url": "https://www.instagram.com/reel/DgbanwRTyJJ/",
+    "venue_handle": "jazzlounge_official",
+    "musician_ids": [
+      "d9ce4813-92af-48be-b97a-16a3e1650280",
+      "9af914ac-b325-4229-b9cd-ce21a1fd51f3"
+    ],
+    "musicians": [
+      {
+        "id": "d9ce4813-92af-48be-b97a-16a3e1650280",
+        "ig_handle": "sheisyooon",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Yoon",
+        "instruments": []
+      },
+      {
+        "id": "9af914ac-b325-4229-b9cd-ce21a1fd51f3",
+        "ig_handle": "onlyjazz__",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박은성 블라디미르 박 Vladimir park",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_10e36def-592b-447e-a571-ca96975b6e87",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T04:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": null,
+        "time": "13:00"
+      }
+    ],
+    "price": "25,000원",
+    "llm_confidence": 1.0,
+    "title": "브라운 룸",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Brown Room",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "브라운 룸",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261212_aee32a3d-3d78-4066-8ce6-f42f1277874d",
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-12T05:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
@@ -10380,6 +10454,44 @@
     },
     "_search_ko": {
       "title": "김영미 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261217_b63a2b69-6c49-49ad-a6a8-63005661f823",
+    "event_key": "v:ven_10e36def-592b-447e-a571-ca96975b6e87|t:2026-12-17T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgbeg7ikx6N/",
+    "venue_handle": "jazzlounge_official",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_10e36def-592b-447e-a571-ca96975b6e87",
+    "venue_location_id": "main",
+    "datetime": "2026-12-17T11:00:00+00:00",
+    "date": "2026-12-17",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:10"
+      }
+    ],
+    "price": "예약 30,000원 / 현장 35,000원",
+    "llm_confidence": 1.0,
+    "title": "유키 후타미 트리오",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yuki Futami Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "유키 후타미 트리오",
       "description": null
     }
   },
@@ -13041,6 +13153,40 @@
     },
     "_search_ko": {
       "title": "남부한정 더 서던 리미티드 (보컬 허재혁, 권연우)",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261223_3a8d4fbe-3a8a-4e40-943b-ae03186472c1",
+    "event_key": "v:ven_87ebacfa-b91a-48ec-921d-77e47585fede|t:2026-12-23T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgc_QlXisJP/",
+    "venue_handle": "blueming_jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_87ebacfa-b91a-48ec-921d-77e47585fede",
+    "venue_location_id": "main",
+    "datetime": "2026-12-23T11:00:00+00:00",
+    "date": "2026-12-23",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "유아조의 크리스마스 잼세션",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yu Azo's Christmas Jam Session",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "유아조의 크리스마스 잼세션",
       "description": null
     }
   },
