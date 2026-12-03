@@ -1170,7 +1170,7 @@
   {
     "id": "evt_20261204_a67c5601-30c0-49e6-8767-2a1d0f6ef4fb",
     "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2026-12-04T10:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgT6NB9HX2k/",
+    "source_url": "https://www.instagram.com/p/DgeDwp5Hbnx/",
     "venue_handle": "cottonclub_seoul",
     "musician_ids": [],
     "musicians": [],
@@ -6080,8 +6080,19 @@
     "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2026-12-08T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgIhAsdk_eo/",
     "venue_handle": "cottonclub_seoul",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "be57ae7a-2325-458c-8ee8-209a74b60027"
+    ],
+    "musicians": [
+      {
+        "id": "be57ae7a-2325-458c-8ee8-209a74b60027",
+        "ig_handle": "leigeuht_jazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "장현승",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154",
     "venue_location_id": "main",
@@ -8675,7 +8686,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Namyeol Jo Quintet",
+      "title": "Namyeol Cho Quintet",
       "description": null
     },
     "_search_ko": {
@@ -9178,17 +9189,17 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "코튼 클럽 밴드 (박완)",
+    "title": "코튼 클럽 밴드 (보컬 박완)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Cotton Club Band (Wan Park)",
+      "title": "Cotton Club Band (Vocal Park Wan)",
       "description": null
     },
     "_search_ko": {
-      "title": "코튼 클럽 밴드 (박완)",
+      "title": "코튼 클럽 밴드 (보컬 박완)",
       "description": null
     }
   },
@@ -9331,7 +9342,7 @@
   {
     "id": "evt_20261215_c6905a44-2806-414a-bc64-e7989795ba90",
     "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2026-12-15T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgIhAsdk_eo/",
+    "source_url": "https://www.instagram.com/p/DgeDwp5Hbnx/",
     "venue_handle": "cottonclub_seoul",
     "musician_ids": [],
     "musicians": [],
@@ -11673,7 +11684,7 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "라 쁘띠 프랑스 퀄텟",
+    "title": "라 프티트 프랑스 퀄텟",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
@@ -11683,7 +11694,7 @@
       "description": null
     },
     "_search_ko": {
-      "title": "라 쁘띠 프랑스 퀄텟",
+      "title": "라 프티트 프랑스 퀄텟",
       "description": null
     }
   },
@@ -13867,7 +13878,7 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "재키 킴 퀸텟",
+    "title": "재키 김 퀸텟",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
@@ -13877,7 +13888,7 @@
       "description": null
     },
     "_search_ko": {
-      "title": "재키 킴 퀸텟",
+      "title": "재키 김 퀸텟",
       "description": null
     }
   },
@@ -14480,8 +14491,21 @@
     "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2026-12-24T12:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgIhAsdk_eo/",
     "venue_handle": "cottonclub_seoul",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "6ede7ee9-9102-4808-8cb4-7415fa5509dd"
+    ],
+    "musicians": [
+      {
+        "id": "6ede7ee9-9102-4808-8cb4-7415fa5509dd",
+        "ig_handle": "bighandjoe",
+        "name_ko": "조재범",
+        "name_en": null,
+        "name_irl": "조재범",
+        "instruments": [
+          "percussion"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154",
     "venue_location_id": "main",
@@ -19447,6 +19471,40 @@
     }
   },
   {
+    "id": "evt_20261231_7e83dc0d-10f7-48ce-8de5-563d6923f4a1",
+    "event_key": "v:ven_87d9ae70-2473-49d2-8cdd-3ffa8c1c82a8|t:2026-12-31T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgflv2BmLn-/",
+    "venue_handle": "jazzxover",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_87d9ae70-2473-49d2-8cdd-3ffa8c1c82a8",
+    "venue_location_id": "main",
+    "datetime": "2026-12-31T11:00:00+00:00",
+    "date": "2026-12-31",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "ARB",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "ARB",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "ARB",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261231_75708b0a-9592-4435-9f27-6f4a099959d1",
     "event_key": "v:ven_dd4baf49-45a9-45ad-b34a-a57a99579303|t:2026-12-31T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgAWjuHD5zR/",
@@ -19540,7 +19598,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Jeong Sik Lee Quartet (Vo. Kim Jun)",
+      "title": "Lee Jeong-sik Quartet (Vo. Kim Jun)",
       "description": null
     },
     "_search_ko": {
@@ -19579,6 +19637,53 @@
     },
     "_search_ko": {
       "title": "쏘왓놀라",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261231_398bfae9-1cfd-4244-a31a-f3e9c84bb230",
+    "event_key": "v:ven_87d9ae70-2473-49d2-8cdd-3ffa8c1c82a8|t:2026-12-31T14:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgflv2BmLn-/",
+    "venue_handle": "jazzxover",
+    "musician_ids": [
+      "2c856630-ec1b-49a2-b67f-152179b01ecc"
+    ],
+    "musicians": [
+      {
+        "id": "2c856630-ec1b-49a2-b67f-152179b01ecc",
+        "ig_handle": "saxholic9",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "구민상",
+        "instruments": [
+          "saxophone"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_87d9ae70-2473-49d2-8cdd-3ffa8c1c82a8",
+    "venue_location_id": "main",
+    "datetime": "2026-12-31T14:00:00+00:00",
+    "date": "2026-12-31",
+    "sets": [
+      {
+        "label": "2부",
+        "time": "23:00"
+      }
+    ],
+    "price": "30,000원",
+    "llm_confidence": 1.0,
+    "title": "구민상 퀸텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Koo Min Sang Quintet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "구민상 퀸텟",
       "description": null
     }
   },
@@ -19626,9 +19731,13 @@
     "musician_ig_handles": [],
     "venue_id": "ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154",
     "venue_location_id": "main",
-    "datetime": "2027-01-01T11:00:00+00:00",
+    "datetime": "2027-01-01T10:00:00+00:00",
     "date": "2027-01-01",
     "sets": [
+      {
+        "label": null,
+        "time": "19:00"
+      },
       {
         "label": null,
         "time": "20:00"
@@ -19715,6 +19824,40 @@
     },
     "_search_ko": {
       "title": "콜린 김 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270101_e3e74d82-f33e-4623-9c30-4982bf3e7054",
+    "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2027-01-01T12:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgeDwp5Hbnx/",
+    "venue_handle": "cottonclub_seoul",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154",
+    "venue_location_id": "main",
+    "datetime": "2027-01-01T12:30:00+00:00",
+    "date": "2027-01-01",
+    "sets": [
+      {
+        "label": null,
+        "time": "21:30"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "이롤리",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Erowly",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이롤리",
       "description": null
     }
   },
@@ -19851,6 +19994,40 @@
     },
     "_search_ko": {
       "title": "안예솔 듀오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270103_13e5aee1-b59b-4934-a378-9462b7426fb2",
+    "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2027-01-03T11:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgeDwp5Hbnx/",
+    "venue_handle": "cottonclub_seoul",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154",
+    "venue_location_id": "main",
+    "datetime": "2027-01-03T11:30:00+00:00",
+    "date": "2027-01-03",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:30"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "해일럽 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Haeileop Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "해일럽 퀄텟",
       "description": null
     }
   }
