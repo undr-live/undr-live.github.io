@@ -931,6 +931,53 @@
     }
   },
   {
+    "id": "evt_20261203_74b603d0-98c2-4974-8580-ebb560fae6e0",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-03T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgc0Hsuk0G5/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "c3d47756-ea33-41b8-a371-1cfa323d9a0f"
+    ],
+    "musicians": [
+      {
+        "id": "c3d47756-ea33-41b8-a371-1cfa323d9a0f",
+        "ig_handle": "guitar_jiho",
+        "name_ko": "유지호",
+        "name_en": null,
+        "name_irl": "유지호",
+        "instruments": [
+          "guitar"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-03T10:00:00+00:00",
+    "date": "2026-12-03",
+    "sets": [
+      {
+        "label": null,
+        "time": "19:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "유지호 트리오",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yu Jiho Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "유지호 트리오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261203_61741751-11a2-4908-81c9-fb936748df64",
     "event_key": "v:ven_5d91cccd-80af-4cb4-953e-bdff93ccf5da|t:2026-12-03T10:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgWjfyPI_s1/",
@@ -978,6 +1025,55 @@
     },
     "_search_ko": {
       "title": "이다인 재즈밴드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261203_3084648b-bb0f-4009-89cc-d626a7107fa2",
+    "event_key": "v:ven_7167b93f-4221-49e3-8463-fd56b8a5e576|t:2026-12-03T10:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgd8_j_AS2K/",
+    "venue_handle": "_jam_lounge",
+    "musician_ids": [
+      "949cb5e6-e337-4ae0-8d96-ae477c50ab3d"
+    ],
+    "musicians": [
+      {
+        "id": "949cb5e6-e337-4ae0-8d96-ae477c50ab3d",
+        "ig_handle": "janeriverkim",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김하진",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7167b93f-4221-49e3-8463-fd56b8a5e576",
+    "venue_location_id": "main",
+    "datetime": "2026-12-03T10:30:00+00:00",
+    "date": "2026-12-03",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "19:30"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "문스톤 밴드",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Moonstone Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "문스톤 밴드",
       "description": null
     }
   },
@@ -1795,6 +1891,97 @@
     },
     "_search_ko": {
       "title": "해일럽 듀오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261203_96cc8860-dc83-48bb-b781-7f847610d7e7",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-03T12:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgc0Hsuk0G5/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "c56ae7ca-1a2b-4cd2-b0ef-ede3c9a82a65",
+      "664e4ebd-b604-442b-8833-d345348de24a"
+    ],
+    "musicians": [
+      {
+        "id": "c56ae7ca-1a2b-4cd2-b0ef-ede3c9a82a65",
+        "ig_handle": "praise_like_sunshine",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박해찬",
+        "instruments": [
+          "bass",
+          "piano"
+        ]
+      },
+      {
+        "id": "664e4ebd-b604-442b-8833-d345348de24a",
+        "ig_handle": "sc._.creation",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "임수찬",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-03T12:00:00+00:00",
+    "date": "2026-12-03",
+    "sets": [
+      {
+        "label": null,
+        "time": "21:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "배장은 뉴트리오",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Bae Jangeun New Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "배장은 뉴트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261203_559d4f74-80b6-4c89-bd54-b92cd4918af8",
+    "event_key": "v:ven_269ddfb9-0de3-43b7-8845-98b29d7c6077|t:2026-12-03T12:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgcsaYRznUa/",
+    "venue_handle": "subriot_hbc",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_269ddfb9-0de3-43b7-8845-98b29d7c6077",
+    "venue_location_id": "main",
+    "datetime": "2026-12-03T12:00:00+00:00",
+    "date": "2026-12-03",
+    "sets": [
+      {
+        "label": null,
+        "time": "21:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "와니와니 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Wani Wani Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "와니와니 퀄텟",
       "description": null
     }
   },
