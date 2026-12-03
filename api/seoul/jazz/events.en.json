@@ -1071,8 +1071,42 @@
     "event_key": "v:ven_3a15e2e0-a635-46d1-ba03-722f8c184a39|t:2026-12-03T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgGmuEazlrY/",
     "venue_handle": "jazzclub_janus",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "7eba39c7-a2ef-4322-95fc-6d6ae300da9f",
+      "59b68cef-b3ac-4bd3-b96a-da635be3d648",
+      "d8ec1d9e-2576-490a-842c-84712c6b27b8"
+    ],
+    "musicians": [
+      {
+        "id": "7eba39c7-a2ef-4322-95fc-6d6ae300da9f",
+        "ig_handle": "gangho",
+        "name_ko": "안강호",
+        "name_en": null,
+        "name_irl": "안강호",
+        "instruments": [
+          "guitar"
+        ]
+      },
+      {
+        "id": "59b68cef-b3ac-4bd3-b96a-da635be3d648",
+        "ig_handle": "bass_youngjoon",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정영준",
+        "instruments": []
+      },
+      {
+        "id": "d8ec1d9e-2576-490a-842c-84712c6b27b8",
+        "ig_handle": "jhyundrums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김종현",
+        "instruments": [
+          "drums",
+          "composer"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_3a15e2e0-a635-46d1-ba03-722f8c184a39",
     "venue_location_id": "main",
