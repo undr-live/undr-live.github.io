@@ -4,9 +4,9 @@ This static site was built from the reviewed private repository and published by
 
 ## Build Information
 
-- **Build Time**: 2026-12-04T12:04:22Z
-- **Source Commit**: `d208efa9be36d96f04e5dba363b79ddf39643db4`
-- **Deployment ID**: `d208efa-20261204T120422Z`
+- **Build Time**: 2026-12-04T15:02:18Z
+- **Source Commit**: `c2d2694f51c01923f8a6b6b281fd10f64e9a4b9c`
+- **Deployment ID**: `c2d2694-20261204T150218Z`
 - **Events**: 13966
 - **Venues**: 106
 
