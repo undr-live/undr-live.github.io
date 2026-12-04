@@ -576,7 +576,7 @@
     "date": "2026-12-04",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
       }
     ],
@@ -2432,7 +2432,7 @@
     "date": "2026-12-05",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "18:00"
       }
     ],
@@ -3112,7 +3112,7 @@
         "time": "20:00"
       },
       {
-        "label": null,
+        "label": "2부",
         "time": "20:40"
       }
     ],
@@ -4989,6 +4989,74 @@
     },
     "_search_ko": {
       "title": "신동진 & 더 뉴 제너레이션",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261206_845bf95c-f1cb-46e4-b6a1-f30fe9b9daf6",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-06T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgh3s91EswW/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [
+      "31584cf3-a313-4a4f-9175-cf531bfca850",
+      "3a648a05-b34d-4058-a93e-692d9d9c1d53",
+      "f806c026-c591-40cd-b5e2-c895b4aa7597"
+    ],
+    "musicians": [
+      {
+        "id": "31584cf3-a313-4a4f-9175-cf531bfca850",
+        "ig_handle": "jinsu_kim_",
+        "name_ko": "김진수",
+        "name_en": "Jinsu Kim",
+        "name_irl": "김진수",
+        "instruments": [
+          "piano",
+          "trumpet"
+        ]
+      },
+      {
+        "id": "3a648a05-b34d-4058-a93e-692d9d9c1d53",
+        "ig_handle": "hansaxsolo",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "유명한",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "f806c026-c591-40cd-b5e2-c895b4aa7597",
+        "ig_handle": "east___summer",
+        "name_ko": "신동하",
+        "name_en": null,
+        "name_irl": "신동하",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T11:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Lee Sangmin Art of Legacy",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Sangmin Art of Legacy",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이상민 아트 오브 레거시",
       "description": null
     }
   },
@@ -6886,6 +6954,65 @@
     },
     "_search_ko": {
       "title": "정현우 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261211_f48cfcf7-e24c-4a57-9b80-1425bbd93d11",
+    "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-11T11:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DggqsqKGt5G/",
+    "venue_handle": "chunnyun.jazz",
+    "musician_ids": [
+      "8850230c-7c1b-47ed-ab44-c14cb2dfee21",
+      "a7a99ccf-3b5e-45e6-b76d-3798ac130d6d"
+    ],
+    "musicians": [
+      {
+        "id": "8850230c-7c1b-47ed-ab44-c14cb2dfee21",
+        "ig_handle": "jaehyuks",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "장재혁",
+        "instruments": [
+          "bass",
+          "composer"
+        ]
+      },
+      {
+        "id": "a7a99ccf-3b5e-45e6-b76d-3798ac130d6d",
+        "ig_handle": "sungjae_drums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정성재",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T11:30:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:30"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Kang Sun Ah Jazz Band",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Kang Sun Ah Jazz Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "강선아 재즈 밴드",
       "description": null
     }
   },
@@ -9198,8 +9325,21 @@
     "event_key": "v:ven_eb2df351-85f3-4578-bc5b-9fcd05222571|t:2026-12-16T12:00:00+00:00",
     "source_url": "https://www.instagram.com/reel/DgSX_eGKdNW/",
     "venue_handle": "bar_tican",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "f0ec9305-f4f4-4d95-9600-709859dd6778"
+    ],
+    "musicians": [
+      {
+        "id": "f0ec9305-f4f4-4d95-9600-709859dd6778",
+        "ig_handle": "_02.07.30_",
+        "name_ko": "문지현",
+        "name_en": null,
+        "name_irl": "문지현",
+        "instruments": [
+          "vocals"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_eb2df351-85f3-4578-bc5b-9fcd05222571",
     "venue_location_id": "main",
@@ -9556,8 +9696,21 @@
     "event_key": "v:ven_eb2df351-85f3-4578-bc5b-9fcd05222571|t:2026-12-17T12:00:00+00:00",
     "source_url": "https://www.instagram.com/reel/DgSX_eGKdNW/",
     "venue_handle": "bar_tican",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "c7b9504f-9cce-40ec-a3dc-8a7e1d3f7a21"
+    ],
+    "musicians": [
+      {
+        "id": "c7b9504f-9cce-40ec-a3dc-8a7e1d3f7a21",
+        "ig_handle": "hey.hailluv",
+        "name_ko": "해일럽",
+        "name_en": null,
+        "name_irl": "해일럽",
+        "instruments": [
+          "vocals"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_eb2df351-85f3-4578-bc5b-9fcd05222571",
     "venue_location_id": "main",
@@ -9575,13 +9728,13 @@
     ],
     "price": "5,000원",
     "llm_confidence": 1.0,
-    "title": "Haeilup Duo",
+    "title": "Hailove Duo",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Haeilup Duo",
+      "title": "Hailove Duo",
       "description": null
     },
     "_search_ko": {
@@ -15903,7 +16056,7 @@
         "time": "21:00"
       }
     ],
-    "price": "10,000원",
+    "price": "20,000원",
     "llm_confidence": 1.0,
     "title": "Lee Soo-kyung Band",
     "description": null,
@@ -18726,7 +18879,7 @@
       "description": null
     },
     "_search_ko": {
-      "title": "니나파크 듀오",
+      "title": "니나 파크 듀오",
       "description": null
     }
   },
@@ -19209,6 +19362,44 @@
     },
     "_search_ko": {
       "title": "리얼 재즈",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261231_06bd8bb2-d747-4171-a97d-9f2a8ab19058",
+    "event_key": "v:ven_eb2df351-85f3-4578-bc5b-9fcd05222571|t:2026-12-31T12:00:00+00:00",
+    "source_url": "https://www.instagram.com/reel/DghU-sQzkpC/",
+    "venue_handle": "bar_tican",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_eb2df351-85f3-4578-bc5b-9fcd05222571",
+    "venue_location_id": "main",
+    "datetime": "2026-12-31T12:00:00+00:00",
+    "date": "2026-12-31",
+    "sets": [
+      {
+        "label": null,
+        "time": "21:00"
+      },
+      {
+        "label": null,
+        "time": "22:00"
+      }
+    ],
+    "price": "5,000원",
+    "llm_confidence": 1.0,
+    "title": "Tulbowajeolmeunpideul Band",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Tulbowajeolmeunpideul Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "털보와 젊은피들 밴드",
       "description": null
     }
   },
