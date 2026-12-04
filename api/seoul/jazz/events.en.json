@@ -2361,6 +2361,53 @@
     }
   },
   {
+    "id": "evt_20261204_c55a64eb-086d-4f66-912e-e7b221b6b184",
+    "event_key": "v:ven_269ddfb9-0de3-43b7-8845-98b29d7c6077|t:2026-12-04T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DggeEqyk9xi/",
+    "venue_handle": "subriot_hbc",
+    "musician_ids": [
+      "be88dbf2-2aae-437a-a493-febac53fce09"
+    ],
+    "musicians": [
+      {
+        "id": "be88dbf2-2aae-437a-a493-febac53fce09",
+        "ig_handle": "nokrbass",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "노광래",
+        "instruments": [
+          "bass"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_269ddfb9-0de3-43b7-8845-98b29d7c6077",
+    "venue_location_id": "main",
+    "datetime": "2026-12-04T11:00:00+00:00",
+    "date": "2026-12-04",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "Quartet 9 with Tommy Pratomo",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Quartet 9 with Tommy Pratomo",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "퀄텟 9 (토미 프라토모)",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261204_431b45d5-bc58-4060-8e72-bc99a8c5b961",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-04T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -2829,6 +2876,87 @@
     },
     "_search_ko": {
       "title": "단예 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261204_e421663f-89bf-4813-8dcd-9be9f9ce66f9",
+    "event_key": "v:ven_269ddfb9-0de3-43b7-8845-98b29d7c6077|t:2026-12-04T13:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DggeEqyk9xi/",
+    "venue_handle": "subriot_hbc",
+    "musician_ids": [
+      "879fc701-9aa1-4594-a6b4-41fc8e8932e5",
+      "c5a3a35f-8b72-4d62-926c-9bf2d445eadf",
+      "479326cc-2aeb-4650-a124-221f40ed733e",
+      "44604a9c-01c3-4638-b75c-cd6f643672d0",
+      "39acdaf0-d704-4972-9af0-20fdc7adbbab"
+    ],
+    "musicians": [
+      {
+        "id": "879fc701-9aa1-4594-a6b4-41fc8e8932e5",
+        "ig_handle": "youngjik.k",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김영직",
+        "instruments": []
+      },
+      {
+        "id": "c5a3a35f-8b72-4d62-926c-9bf2d445eadf",
+        "ig_handle": "darldam_j",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정예닮",
+        "instruments": []
+      },
+      {
+        "id": "479326cc-2aeb-4650-a124-221f40ed733e",
+        "ig_handle": "minxophone",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "조민형",
+        "instruments": []
+      },
+      {
+        "id": "44604a9c-01c3-4638-b75c-cd6f643672d0",
+        "ig_handle": "giboon_jazzer",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "진현석",
+        "instruments": []
+      },
+      {
+        "id": "39acdaf0-d704-4972-9af0-20fdc7adbbab",
+        "ig_handle": "minhotucci",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "minho choi",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_269ddfb9-0de3-43b7-8845-98b29d7c6077",
+    "venue_location_id": "main",
+    "datetime": "2026-12-04T13:00:00+00:00",
+    "date": "2026-12-04",
+    "sets": [
+      {
+        "label": null,
+        "time": "22:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "Kim Young Jik Quintet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Kim Young Jik Quintet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "김영직 퀸텟",
       "description": null
     }
   },
