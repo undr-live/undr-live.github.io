@@ -1554,8 +1554,39 @@
     "event_key": "v:ven_3a15e2e0-a635-46d1-ba03-722f8c184a39|t:2026-12-04T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgGmuEazlrY/",
     "venue_handle": "jazzclub_janus",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "e8f9b236-1ffa-4648-8825-eaabe1fff3c9",
+      "6ede7ee9-9102-4808-8cb4-7415fa5509dd",
+      "920fa757-c252-429c-853b-870eb374f3dd"
+    ],
+    "musicians": [
+      {
+        "id": "e8f9b236-1ffa-4648-8825-eaabe1fff3c9",
+        "ig_handle": "trombone_gun",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박경건",
+        "instruments": []
+      },
+      {
+        "id": "6ede7ee9-9102-4808-8cb4-7415fa5509dd",
+        "ig_handle": "bighandjoe",
+        "name_ko": "조재범",
+        "name_en": null,
+        "name_irl": "조재범",
+        "instruments": [
+          "percussion"
+        ]
+      },
+      {
+        "id": "920fa757-c252-429c-853b-870eb374f3dd",
+        "ig_handle": "who_ohw1",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이찬희",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_3a15e2e0-a635-46d1-ba03-722f8c184a39",
     "venue_location_id": "main",
@@ -18246,7 +18277,7 @@
         "time": "20:00"
       }
     ],
-    "price": null,
+    "price": "30,000원",
     "llm_confidence": 1.0,
     "title": "Junggigo",
     "description": null,
@@ -18531,7 +18562,7 @@
         "time": "20:00"
       }
     ],
-    "price": null,
+    "price": "30,000원",
     "llm_confidence": 1.0,
     "title": "Chudahye Chagis",
     "description": null,
