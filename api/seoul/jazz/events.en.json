@@ -1488,19 +1488,23 @@
     "date": "2026-12-05",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:10"
       }
     ],
     "price": "예매 20,000원 / 현매 23,000원",
     "llm_confidence": 1.0,
-    "title": "Second Wind Jibaek Quartet",
+    "title": "Second Wind Ji Baek Quartet",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Second Wind Jibaek Quartet",
+      "title": "Second Wind Ji Baek Quartet",
       "description": null
     },
     "_search_ko": {
@@ -12402,7 +12406,7 @@
         "time": "20:00"
       }
     ],
-    "price": "170,000원 (2인)",
+    "price": "170,000원 (2인권)",
     "llm_confidence": 1.0,
     "title": "Real Jazz",
     "description": null,
@@ -14493,7 +14497,7 @@
         "time": "20:00"
       }
     ],
-    "price": "170,000원 (2인)",
+    "price": "170,000원 (2인권)",
     "llm_confidence": 1.0,
     "title": "Dan-ye Trio",
     "description": null,
@@ -16442,6 +16446,53 @@
     },
     "_search_ko": {
       "title": "김연송",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261226_a7fa0c77-5575-44f2-82e6-4b5b839f36eb",
+    "event_key": "v:ven_2eaeb123-58e7-4f8a-8d9f-a5c99bbe5ce0|t:2026-12-26T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgjqxpaHLut/",
+    "venue_handle": "yoori.kim_mullaejazzin",
+    "musician_ids": [
+      "fa8433b3-fa3e-478f-b4bb-bb9898e2dfa5"
+    ],
+    "musicians": [
+      {
+        "id": "fa8433b3-fa3e-478f-b4bb-bb9898e2dfa5",
+        "ig_handle": "changmin.jun",
+        "name_ko": "전창민",
+        "name_en": "CHANGMIN JUN",
+        "name_irl": "전창민",
+        "instruments": [
+          "bass"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_2eaeb123-58e7-4f8a-8d9f-a5c99bbe5ce0",
+    "venue_location_id": "main",
+    "datetime": "2026-12-26T10:00:00+00:00",
+    "date": "2026-12-26",
+    "sets": [
+      {
+        "label": null,
+        "time": "19:00"
+      }
+    ],
+    "price": "예매 33,000원 / 현장 40,000원",
+    "llm_confidence": 1.0,
+    "title": "Sung Huh Year-End Concert",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Sung Huh Year-End Concert",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "허성 송년 콘서트",
       "description": null
     }
   },
@@ -18611,7 +18662,7 @@
         "time": "19:30"
       }
     ],
-    "price": "170,000원 (2인)",
+    "price": "170,000원 (2인권)",
     "llm_confidence": 1.0,
     "title": "Kim Da-hee Trio",
     "description": null,
