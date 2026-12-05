@@ -99,7 +99,7 @@
         "time": "18:00"
       }
     ],
-    "price": null,
+    "price": "무료입장 (후불제)",
     "llm_confidence": 1.0,
     "title": "에밀리 퀄텟",
     "description": null,
@@ -1481,7 +1481,7 @@
         "time": "20:00"
       }
     ],
-    "price": null,
+    "price": "무료입장 (후불제)",
     "llm_confidence": 1.0,
     "title": "매튜 배 퀄텟",
     "description": null,
@@ -2127,7 +2127,7 @@
         "time": "22:00"
       }
     ],
-    "price": null,
+    "price": "무료입장 (후불제)",
     "llm_confidence": 1.0,
     "title": "진해성 퀄텟",
     "description": null,
@@ -2592,6 +2592,90 @@
     },
     "_search_ko": {
       "title": "폴 커비 퀸텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261205_feeff217-5f72-40a6-969f-ecf41b0db05b",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-05T09:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dghyf11OhFP/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "3f452ba1-1121-4f77-9cd5-c34420c4b7c8",
+      "5fcb8733-d4b9-43a6-a57e-9e3a9b41dd7e",
+      "df5db318-3539-49db-b0e1-83c99d115bc8",
+      "ce539009-7676-4e80-90b6-021614a5e8a4"
+    ],
+    "musicians": [
+      {
+        "id": "3f452ba1-1121-4f77-9cd5-c34420c4b7c8",
+        "ig_handle": "mattbaepiano",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Matthew Bae",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "5fcb8733-d4b9-43a6-a57e-9e3a9b41dd7e",
+        "ig_handle": "shy_camel",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "강유민",
+        "instruments": []
+      },
+      {
+        "id": "df5db318-3539-49db-b0e1-83c99d115bc8",
+        "ig_handle": "hb_ajo",
+        "name_ko": "홍승민",
+        "name_en": null,
+        "name_irl": "홍승민",
+        "instruments": [
+          "violin"
+        ]
+      },
+      {
+        "id": "ce539009-7676-4e80-90b6-021614a5e8a4",
+        "ig_handle": "redminjun31",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "홍민중",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "hb_ajo",
+      "loganmiro__",
+      "mattbaepiano",
+      "redminjun31",
+      "shy_camel"
+    ],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-05T09:00:00+00:00",
+    "date": "2026-12-05",
+    "sets": [
+      {
+        "label": null,
+        "time": "18:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "매튜 배 퀸텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Matthew Bae Quintet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "매튜 배 퀸텟",
       "description": null
     }
   },
@@ -3177,6 +3261,44 @@
     },
     "_search_ko": {
       "title": "헬로, 미스터 브라운",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261205_ffe3774d-68ac-4946-ac34-083714481a9d",
+    "event_key": "v:ven_7167b93f-4221-49e3-8463-fd56b8a5e576|t:2026-12-05T10:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgjGm9KAQCw/",
+    "venue_handle": "_jam_lounge",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7167b93f-4221-49e3-8463-fd56b8a5e576",
+    "venue_location_id": "main",
+    "datetime": "2026-12-05T10:30:00+00:00",
+    "date": "2026-12-05",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "19:30"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "이문석 트리오",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Mun-seok Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이문석 트리오",
       "description": null
     }
   },
@@ -3968,6 +4090,88 @@
     }
   },
   {
+    "id": "evt_20261205_d7f5090b-d57b-4d67-8b66-6b2bcabbb24d",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-05T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dghyf11OhFP/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "b11918e8-6ce8-444b-89f4-077ad68b025e",
+      "038b2ab9-8f01-45d3-8ca4-efecb7df03f7",
+      "f806c026-c591-40cd-b5e2-c895b4aa7597",
+      "cb607b45-8e67-4761-b869-02aacd896055"
+    ],
+    "musicians": [
+      {
+        "id": "b11918e8-6ce8-444b-89f4-077ad68b025e",
+        "ig_handle": "jinkimtp",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Jin Kim 진킴",
+        "instruments": []
+      },
+      {
+        "id": "038b2ab9-8f01-45d3-8ca4-efecb7df03f7",
+        "ig_handle": "plex_park",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박준서",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "f806c026-c591-40cd-b5e2-c895b4aa7597",
+        "ig_handle": "east___summer",
+        "name_ko": "신동하",
+        "name_en": null,
+        "name_irl": "신동하",
+        "instruments": []
+      },
+      {
+        "id": "cb607b45-8e67-4761-b869-02aacd896055",
+        "ig_handle": "jonghyun_pf",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박종현",
+        "instruments": [
+          "piano"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "east____summer",
+      "ethnwd",
+      "jinkimtp",
+      "jonghyun_pf",
+      "plex_park"
+    ],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-05T11:00:00+00:00",
+    "date": "2026-12-05",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "김진 퀸텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jin Kim Quintet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "김진 퀸텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261205_cb1ada7d-193d-4396-b9e3-5fe0f7ed1c18",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-05T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -4595,6 +4799,90 @@
     }
   },
   {
+    "id": "evt_20261205_c096829e-b58b-4ba6-9bf8-fbb7fe0b469d",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-05T13:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dghyf11OhFP/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "989eb50d-3eb0-4980-9080-233fbc79ec31",
+      "699f361a-8d81-4617-bdb0-5aaf9dd5477d",
+      "9ea5a6f0-816c-43b1-84cb-3cca3aa05cc0",
+      "67ab5294-8ccf-492e-b073-774e5a7e7bae"
+    ],
+    "musicians": [
+      {
+        "id": "989eb50d-3eb0-4980-9080-233fbc79ec31",
+        "ig_handle": "jnam608",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "남경윤 John Nam",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "699f361a-8d81-4617-bdb0-5aaf9dd5477d",
+        "ig_handle": "philgrenadier",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Phil Grenadier",
+        "instruments": []
+      },
+      {
+        "id": "9ea5a6f0-816c-43b1-84cb-3cca3aa05cc0",
+        "ig_handle": "hookimbass",
+        "name_ko": null,
+        "name_en": "Hoo Kim",
+        "name_irl": "김영후(Hoo Kim)",
+        "instruments": [
+          "bass",
+          "composer"
+        ]
+      },
+      {
+        "id": "67ab5294-8ccf-492e-b073-774e5a7e7bae",
+        "ig_handle": "manuelweyand",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Manuel Weyand 마누엘",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "hookimbass",
+      "jnam608",
+      "manuelweyand",
+      "philgrenadier"
+    ],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-05T13:00:00+00:00",
+    "date": "2026-12-05",
+    "sets": [
+      {
+        "label": null,
+        "time": "22:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "남경윤 트리오 (트럼펫 필 그레나디어)",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Nam Kyung-yoon Trio with Phil Grenadier",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "남경윤 트리오 (트럼펫 필 그레나디어)",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261206_1cbbf0eb-daa2-4b57-8091-326fdf60682e",
     "event_key": "v:ven_10e36def-592b-447e-a571-ca96975b6e87|t:2026-12-06T06:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgI0TKhz58k/",
@@ -4827,6 +5115,40 @@
     },
     "_search_ko": {
       "title": "조해인 밴드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261206_11aad3ed-3f43-44ed-b317-491b0a0d5df4",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-06T09:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dghyf11OhFP/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T09:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": null,
+        "time": "18:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "이재형 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Jae-hyung Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이재형 퀄텟",
       "description": null
     }
   },
@@ -5447,6 +5769,40 @@
     }
   },
   {
+    "id": "evt_20261206_4eebb230-c827-4978-a692-36010f1abe22",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-06T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dghyf11OhFP/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T11:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "박주영 트리오",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Park Joo-young Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "박주영 트리오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261206_8d85f41d-6eb0-4170-b6b9-6f8a92045cca",
     "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2026-12-06T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DfKlSXTGa_6/",
@@ -5524,6 +5880,40 @@
     },
     "_search_ko": {
       "title": "김한 듀오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261206_c517a944-35ca-4f49-bd08-4677c749a074",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-06T13:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dghyf11OhFP/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T13:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": null,
+        "time": "22:00"
+      }
+    ],
+    "price": "무료입장 (후불제)",
+    "llm_confidence": 1.0,
+    "title": "조지은 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Cho Ji-eun Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "조지은 퀄텟",
       "description": null
     }
   },
