@@ -882,8 +882,19 @@
     "event_key": "v:ven_16504f43-374a-48b1-afc8-6da84ddd6c3d|t:2026-12-05T10:10:00+00:00",
     "source_url": "https://www.instagram.com/p/DgOv3GLn4uV/",
     "venue_handle": "rustic_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "ed894f7c-0f70-4dd1-8b9c-1f79f9260054"
+    ],
+    "musicians": [
+      {
+        "id": "ed894f7c-0f70-4dd1-8b9c-1f79f9260054",
+        "ig_handle": "contraworms",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김재근",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [
       "Contraworms"
     ],
@@ -897,23 +908,31 @@
         "time": "19:10"
       },
       {
+        "label": null,
+        "time": "19:40"
+      },
+      {
         "label": "2부",
         "time": "20:30"
+      },
+      {
+        "label": null,
+        "time": "21:00"
       }
     ],
     "price": "13,000원",
     "llm_confidence": 1.0,
-    "title": "파시브",
+    "title": "컨트라웜스",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Pathi've",
+      "title": "Contraworms",
       "description": null
     },
     "_search_ko": {
-      "title": "파시브",
+      "title": "컨트라웜스",
       "description": null
     }
   },
@@ -2109,9 +2128,23 @@
     "event_key": "v:ven_dd4baf49-45a9-45ad-b34a-a57a99579303|t:2026-12-05T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgAWjuHD5zR/",
     "venue_handle": "dido_jazz_lounge",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ids": [
+      "bd9d64f5-bd0f-4437-bccf-f6d0e02ba91b"
+    ],
+    "musicians": [
+      {
+        "id": "bd9d64f5-bd0f-4437-bccf-f6d0e02ba91b",
+        "ig_handle": "sol_brown_",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박한솔",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "jaeeunvocal",
+      "sol_brown"
+    ],
     "venue_id": "ven_dd4baf49-45a9-45ad-b34a-a57a99579303",
     "venue_location_id": "main",
     "datetime": "2026-12-05T11:30:00+00:00",
@@ -3341,6 +3374,78 @@
     }
   },
   {
+    "id": "evt_20261206_845bf95c-f1cb-46e4-b6a1-f30fe9b9daf6",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-06T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgh3s91EswW/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [
+      "31584cf3-a313-4a4f-9175-cf531bfca850",
+      "3a648a05-b34d-4058-a93e-692d9d9c1d53",
+      "f806c026-c591-40cd-b5e2-c895b4aa7597"
+    ],
+    "musicians": [
+      {
+        "id": "31584cf3-a313-4a4f-9175-cf531bfca850",
+        "ig_handle": "jinsu_kim_",
+        "name_ko": "김진수",
+        "name_en": "Jinsu Kim",
+        "name_irl": "김진수",
+        "instruments": [
+          "piano",
+          "trumpet"
+        ]
+      },
+      {
+        "id": "3a648a05-b34d-4058-a93e-692d9d9c1d53",
+        "ig_handle": "hansaxsolo",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "유명한",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "f806c026-c591-40cd-b5e2-c895b4aa7597",
+        "ig_handle": "east___summer",
+        "name_ko": "신동하",
+        "name_en": null,
+        "name_irl": "신동하",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T10:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "19:00"
+      },
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "이상민 아트 오브 레거시",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Sangmin Art of Legacy",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이상민 아트 오브 레거시",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261206_4c20edfa-d03f-4ed8-8515-3920a9d49ca8",
     "event_key": "v:ven_16504f43-374a-48b1-afc8-6da84ddd6c3d|t:2026-12-06T10:10:00+00:00",
     "source_url": "https://www.instagram.com/p/DgOv3GLn4uV/",
@@ -3583,74 +3688,6 @@
     },
     "_search_ko": {
       "title": "신동진 & 더 뉴 제너레이션",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261206_845bf95c-f1cb-46e4-b6a1-f30fe9b9daf6",
-    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-06T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgh3s91EswW/",
-    "venue_handle": "jazzclub_bluehour",
-    "musician_ids": [
-      "31584cf3-a313-4a4f-9175-cf531bfca850",
-      "3a648a05-b34d-4058-a93e-692d9d9c1d53",
-      "f806c026-c591-40cd-b5e2-c895b4aa7597"
-    ],
-    "musicians": [
-      {
-        "id": "31584cf3-a313-4a4f-9175-cf531bfca850",
-        "ig_handle": "jinsu_kim_",
-        "name_ko": "김진수",
-        "name_en": "Jinsu Kim",
-        "name_irl": "김진수",
-        "instruments": [
-          "piano",
-          "trumpet"
-        ]
-      },
-      {
-        "id": "3a648a05-b34d-4058-a93e-692d9d9c1d53",
-        "ig_handle": "hansaxsolo",
-        "name_ko": null,
-        "name_en": null,
-        "name_irl": "유명한",
-        "instruments": [
-          "saxophone"
-        ]
-      },
-      {
-        "id": "f806c026-c591-40cd-b5e2-c895b4aa7597",
-        "ig_handle": "east___summer",
-        "name_ko": "신동하",
-        "name_en": null,
-        "name_irl": "신동하",
-        "instruments": []
-      }
-    ],
-    "musician_ig_handles": [],
-    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
-    "venue_location_id": "main",
-    "datetime": "2026-12-06T11:00:00+00:00",
-    "date": "2026-12-06",
-    "sets": [
-      {
-        "label": null,
-        "time": "20:00"
-      }
-    ],
-    "price": null,
-    "llm_confidence": 1.0,
-    "title": "이상민 아트 오브 레거시",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Lee Sangmin Art of Legacy",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "이상민 아트 오브 레거시",
       "description": null
     }
   },
@@ -3931,8 +3968,19 @@
     "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-07T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgNWWNckkxM/",
     "venue_handle": "jazzclub_bluehour",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "40874c2d-03a5-4537-a033-f81576c02147"
+    ],
+    "musicians": [
+      {
+        "id": "40874c2d-03a5-4537-a033-f81576c02147",
+        "ig_handle": "doheon6913",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이도헌",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
     "venue_location_id": "main",
@@ -6563,6 +6611,40 @@
     }
   },
   {
+    "id": "evt_20261212_0d724333-0de4-4b0c-876b-8c6a1638027e",
+    "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-12T09:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgjPYNTmm6S/",
+    "venue_handle": "chunnyun.jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T09:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": null,
+        "time": "18:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "이주미 재즈 팔레트",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Joo-mi Jazz Palette",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이주미 재즈 팔레트",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261212_b2f52e6a-f47e-4cb1-88d3-bf011a9fd411",
     "event_key": "v:ven_d2db5864-acba-448c-9d21-709d923f5ff4|t:2026-12-12T09:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgL8RWIpC6S/",
@@ -7580,6 +7662,51 @@
     },
     "_search_ko": {
       "title": "안성미 밴드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261212_891ebc23-a734-4075-84ae-719b906909eb",
+    "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-12T12:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgjQD8ompT7/",
+    "venue_handle": "chunnyun.jazz",
+    "musician_ids": [
+      "1ebdeff2-97c2-4f27-bf7b-fe9c2381df8c"
+    ],
+    "musicians": [
+      {
+        "id": "1ebdeff2-97c2-4f27-bf7b-fe9c2381df8c",
+        "ig_handle": "yoyihuri",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "조광현",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T12:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": null,
+        "time": "21:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "리오 밴드",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Rio Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "리오 밴드",
       "description": null
     }
   },
@@ -12997,10 +13124,24 @@
   {
     "id": "evt_20261224_511a737d-eb31-4c8e-a8b4-f7935a42e209",
     "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-24T09:00:00+00:00",
-    "source_url": "https://www.instagram.com/reel/DgFYaUBzJbc/",
+    "source_url": "https://www.instagram.com/p/DgkH9-yGtNn/",
     "venue_handle": "chunnyun.jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "560ad7e4-a6e3-4ace-a387-7b033d0f0ed1"
+    ],
+    "musicians": [
+      {
+        "id": "560ad7e4-a6e3-4ace-a387-7b033d0f0ed1",
+        "ig_handle": "solidbass_jong",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "윤종률",
+        "instruments": [
+          "bass",
+          "composer"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
     "venue_location_id": "main",
@@ -13012,19 +13153,19 @@
         "time": "18:00"
       }
     ],
-    "price": "35,000원",
+    "price": "40,000원",
     "llm_confidence": 1.0,
-    "title": "소상덕 크리스마스 재즈 나이트",
+    "title": "소상덕의 크리스마스 재즈 나이트",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "So Sang-deok Christmas Jazz Night",
+      "title": "Sangduck So's Christmas Jazz Night",
       "description": null
     },
     "_search_ko": {
-      "title": "소상덕 크리스마스 재즈 나이트",
+      "title": "소상덕의 크리스마스 재즈 나이트",
       "description": null
     }
   },
@@ -13935,7 +14076,7 @@
   {
     "id": "evt_20261224_32025ca9-a6c6-44ae-82f5-8fa7e9e8f3b8",
     "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-24T12:00:00+00:00",
-    "source_url": "https://www.instagram.com/reel/DgFYaUBzJbc/",
+    "source_url": "https://www.instagram.com/p/DgkH9-yGtNn/",
     "venue_handle": "chunnyun.jazz",
     "musician_ids": [],
     "musicians": [],
@@ -13950,7 +14091,7 @@
         "time": "21:00"
       }
     ],
-    "price": "35,000원",
+    "price": "40,000원",
     "llm_confidence": 1.0,
     "title": "한상원 밴드 크리스마스 스페셜",
     "description": null,
@@ -15122,10 +15263,58 @@
   {
     "id": "evt_20261225_51133ae0-1898-4e87-b9b0-97079ffbe044",
     "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-25T09:00:00+00:00",
-    "source_url": "https://www.instagram.com/reel/DgFYaUBzJbc/",
+    "source_url": "https://www.instagram.com/p/DgkH9-yGtNn/",
     "venue_handle": "chunnyun.jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "238961c9-68d0-4382-ba89-11990c2705ca",
+      "8850230c-7c1b-47ed-ab44-c14cb2dfee21",
+      "8dc62ba9-ab0e-404e-aa71-9ff8aef9e7f8",
+      "2c856630-ec1b-49a2-b67f-152179b01ecc"
+    ],
+    "musicians": [
+      {
+        "id": "238961c9-68d0-4382-ba89-11990c2705ca",
+        "ig_handle": "krazy_dragon",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김광용",
+        "instruments": [
+          "piano",
+          "composer"
+        ]
+      },
+      {
+        "id": "8850230c-7c1b-47ed-ab44-c14cb2dfee21",
+        "ig_handle": "jaehyuks",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "장재혁",
+        "instruments": [
+          "bass",
+          "composer"
+        ]
+      },
+      {
+        "id": "8dc62ba9-ab0e-404e-aa71-9ff8aef9e7f8",
+        "ig_handle": "namhyuckcho_drums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "조남혁",
+        "instruments": [
+          "drums"
+        ]
+      },
+      {
+        "id": "2c856630-ec1b-49a2-b67f-152179b01ecc",
+        "ig_handle": "saxholic9",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "구민상",
+        "instruments": [
+          "saxophone"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
     "venue_location_id": "main",
@@ -15137,7 +15326,7 @@
         "time": "18:00"
       }
     ],
-    "price": "35,000원",
+    "price": "40,000원",
     "llm_confidence": 1.0,
     "title": "강선아 크리스마스 재즈 나이트",
     "description": null,
@@ -15988,10 +16177,34 @@
   {
     "id": "evt_20261225_0d11a502-23f0-4b2f-bc21-504992c9403d",
     "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-25T12:00:00+00:00",
-    "source_url": "https://www.instagram.com/reel/DgFYaUBzJbc/",
+    "source_url": "https://www.instagram.com/p/DgkH9-yGtNn/",
     "venue_handle": "chunnyun.jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "9fa2e435-b1d1-4f5f-91c2-70f77814ccd8",
+      "be13ae0e-843a-4f21-ba99-3c7aeb74c62a"
+    ],
+    "musicians": [
+      {
+        "id": "9fa2e435-b1d1-4f5f-91c2-70f77814ccd8",
+        "ig_handle": "oh5won1seok3",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "오원석",
+        "instruments": [
+          "bass"
+        ]
+      },
+      {
+        "id": "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
+        "ig_handle": "weplayjazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김지석",
+        "instruments": [
+          "saxophone"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
     "venue_location_id": "main",
@@ -16003,7 +16216,7 @@
         "time": "21:00"
       }
     ],
-    "price": "35,000원",
+    "price": "40,000원",
     "llm_confidence": 1.0,
     "title": "박재홍 밴드 크리스마스 스페셜",
     "description": null,
@@ -19213,6 +19426,40 @@
     }
   },
   {
+    "id": "evt_20261231_7a07237b-fee0-4e44-ae83-a33166762927",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-31T10:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgkAOjxkjhr/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-31T10:30:00+00:00",
+    "date": "2026-12-31",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "19:30"
+      }
+    ],
+    "price": "30,000원",
+    "llm_confidence": 1.0,
+    "title": "팀손 손무현 밴드",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Team Sohn Son Moo Hyun Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "팀손 손무현 밴드",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261231_372b1e81-4c16-4b2d-9aed-44e8afd89769",
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-31T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
@@ -19553,6 +19800,40 @@
     },
     "_search_ko": {
       "title": "이정식 퀄텟 (보컬 김준)",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261231_4db1f5b9-76e9-4a8e-9295-981b548ac001",
+    "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-31T13:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgkAOjxkjhr/",
+    "venue_handle": "jazzclub_bluehour",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
+    "venue_location_id": "main",
+    "datetime": "2026-12-31T13:30:00+00:00",
+    "date": "2026-12-31",
+    "sets": [
+      {
+        "label": "2부",
+        "time": "22:30"
+      }
+    ],
+    "price": "30,000원",
+    "llm_confidence": 1.0,
+    "title": "찰리정 블루스 앤 나이트",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Charlie Jung Blues & Night",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "찰리정 블루스 앤 나이트",
       "description": null
     }
   },
