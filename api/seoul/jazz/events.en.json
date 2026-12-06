@@ -2919,35 +2919,6 @@
     }
   },
   {
-    "id": "evt_20261210_4dde9821-720a-4c42-ba64-ddf996f423e6",
-    "event_key": "v:ven_1655af5a-ea12-47f6-8d39-eb30735e8b48|t:2026-12-10T15:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgF4ZYhKAp3/",
-    "venue_handle": "cafe_minor_swing",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
-    "venue_id": "ven_1655af5a-ea12-47f6-8d39-eb30735e8b48",
-    "venue_location_id": "main",
-    "datetime": "2026-12-10T15:00:00+00:00",
-    "date": "2026-12-11",
-    "sets": null,
-    "price": null,
-    "llm_confidence": 1.0,
-    "title": "Yoo Seung-hwan Quartet",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Yoo Seung-hwan Quartet",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "유승환 퀄텟",
-      "description": null
-    }
-  },
-  {
     "id": "evt_20261210_fead1f03-e0a4-435f-9c94-aace012ce67f",
     "event_key": "v:ven_4c4252d9-0cc8-4d11-aa82-a6daf8743dde|t:2026-12-10T15:00:00+00:00",
     "source_url": "https://www.instagram.com/reel/DggttmkNr9u/",
@@ -3233,6 +3204,40 @@
     },
     "_search_ko": {
       "title": "김순영 재즈탭 밴드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261210_4dde9821-720a-4c42-ba64-ddf996f423e6",
+    "event_key": "v:ven_1655af5a-ea12-47f6-8d39-eb30735e8b48|t:2026-12-10T15:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgF4ZYhKAp3/",
+    "venue_handle": "cafe_minor_swing",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_1655af5a-ea12-47f6-8d39-eb30735e8b48",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T11:00:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Yoo Seung-hwan Quartet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yoo Seung-hwan Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "유승환 퀄텟",
       "description": null
     }
   },
@@ -3569,6 +3574,51 @@
     }
   },
   {
+    "id": "evt_20261211_14187a49-85e5-4a38-9260-000b12e94915",
+    "event_key": "v:ven_00154ae3-5759-4757-9cca-27ee30b74d49|t:2026-12-11T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgl-iNvRBOn/",
+    "venue_handle": "milestones_jazz",
+    "musician_ids": [
+      "7ae88241-f6ec-401e-a03d-479fefdb489a"
+    ],
+    "musicians": [
+      {
+        "id": "7ae88241-f6ec-401e-a03d-479fefdb489a",
+        "ig_handle": "jihyung_hong",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "홍지형",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_00154ae3-5759-4757-9cca-27ee30b74d49",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T11:00:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      }
+    ],
+    "price": "예매 11,000원 / 현장 15,000원",
+    "llm_confidence": 1.0,
+    "title": "Hong Jihyung Trio",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Hong Jihyung Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "홍지형 트리오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261211_add65c2c-ea14-4243-ab19-7c1d1341d36c",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-11T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -3768,6 +3818,53 @@
     }
   },
   {
+    "id": "evt_20261211_370e126f-941a-4d65-8cca-17c7648bbb98",
+    "event_key": "v:ven_00154ae3-5759-4757-9cca-27ee30b74d49|t:2026-12-11T12:20:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgl-5LbRpb5/",
+    "venue_handle": "milestones_jazz",
+    "musician_ids": [
+      "523c4323-ff66-4d7e-a6f8-83d6bc2e1ade"
+    ],
+    "musicians": [
+      {
+        "id": "523c4323-ff66-4d7e-a6f8-83d6bc2e1ade",
+        "ig_handle": "dkguitar",
+        "name_ko": "황대귀",
+        "name_en": null,
+        "name_irl": "황대귀",
+        "instruments": [
+          "guitar"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_00154ae3-5759-4757-9cca-27ee30b74d49",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T12:20:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": "2부",
+        "time": "21:20"
+      }
+    ],
+    "price": "예매 11,000원 / 현매 15,000원",
+    "llm_confidence": 1.0,
+    "title": "Hwang Daegwi Trio",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Hwang Daegwi Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "황대귀 트리오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261211_0d38f85f-26ff-4c10-9829-1cc02a22a70d",
     "event_key": "v:ven_36cd80b6-ba1b-48d5-a42f-82bfaf89d154|t:2026-12-11T12:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgIhAsdk_eo/",
@@ -3879,57 +3976,6 @@
     },
     "_search_ko": {
       "title": "레이첼 몽드",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261211_fead605e-f9e8-494c-a19f-26fef8627f37",
-    "event_key": "v:ven_1655af5a-ea12-47f6-8d39-eb30735e8b48|t:2026-12-11T15:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/DgF4ZYhKAp3/",
-    "venue_handle": "cafe_minor_swing",
-    "musician_ids": [
-      "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
-      "25247c29-8df4-47d9-b0fa-36ba1e05c98c"
-    ],
-    "musicians": [
-      {
-        "id": "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
-        "ig_handle": "weplayjazz",
-        "name_ko": null,
-        "name_en": null,
-        "name_irl": "김지석",
-        "instruments": [
-          "saxophone"
-        ]
-      },
-      {
-        "id": "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
-        "ig_handle": "paulkirby8547",
-        "name_ko": null,
-        "name_en": null,
-        "name_irl": "Paul Kirby",
-        "instruments": []
-      }
-    ],
-    "musician_ig_handles": [],
-    "venue_id": "ven_1655af5a-ea12-47f6-8d39-eb30735e8b48",
-    "venue_location_id": "main",
-    "datetime": "2026-12-11T15:00:00+00:00",
-    "date": "2026-12-12",
-    "sets": null,
-    "price": null,
-    "llm_confidence": 1.0,
-    "title": "Bjorn Solli Quintet",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Bjorn Solli Quintet",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "비에른 솔리 퀸텟",
       "description": null
     }
   },
@@ -4607,6 +4653,62 @@
     }
   },
   {
+    "id": "evt_20261211_fead605e-f9e8-494c-a19f-26fef8627f37",
+    "event_key": "v:ven_1655af5a-ea12-47f6-8d39-eb30735e8b48|t:2026-12-11T15:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgF4ZYhKAp3/",
+    "venue_handle": "cafe_minor_swing",
+    "musician_ids": [
+      "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
+      "25247c29-8df4-47d9-b0fa-36ba1e05c98c"
+    ],
+    "musicians": [
+      {
+        "id": "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
+        "ig_handle": "weplayjazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김지석",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
+        "ig_handle": "paulkirby8547",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Paul Kirby",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_1655af5a-ea12-47f6-8d39-eb30735e8b48",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T11:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Bjørn Solli Quintet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Bjørn Solli Quintet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "비요른 솔리 퀸텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261212_3bb1bf60-f646-4045-ae59-3f3af398458a",
     "event_key": "v:ven_3a15e2e0-a635-46d1-ba03-722f8c184a39|t:2026-12-12T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgGmuEazlrY/",
@@ -5000,6 +5102,64 @@
     },
     "_search_ko": {
       "title": "유혜린 밴드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261212_575db3ae-406d-4d50-aa84-11d574628cd6",
+    "event_key": "v:ven_00154ae3-5759-4757-9cca-27ee30b74d49|t:2026-12-12T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgl_D2fx7zu/",
+    "venue_handle": "milestones_jazz",
+    "musician_ids": [
+      "991667c5-3f00-4ea9-9d0d-b1eb23e38b7d",
+      "7ae88241-f6ec-401e-a03d-479fefdb489a"
+    ],
+    "musicians": [
+      {
+        "id": "991667c5-3f00-4ea9-9d0d-b1eb23e38b7d",
+        "ig_handle": "bopster_pjh",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박종훈",
+        "instruments": []
+      },
+      {
+        "id": "7ae88241-f6ec-401e-a03d-479fefdb489a",
+        "ig_handle": "jihyung_hong",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "홍지형",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "bopster_pjh",
+      "jihyung_hong",
+      "xrystalhh"
+    ],
+    "venue_id": "ven_00154ae3-5759-4757-9cca-27ee30b74d49",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T11:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "예매 11,000원, 현매 15,000원",
+    "llm_confidence": 1.0,
+    "title": "Hong Ji-hyung Trio",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Hong Ji-hyung Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "홍지형 트리오",
       "description": null
     }
   },
@@ -6482,6 +6642,67 @@
     },
     "_search_ko": {
       "title": "강재훈 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261216_2991a8bb-9df0-4167-879a-79dc1987c797",
+    "event_key": "v:ven_e1cc5b73-4391-49e1-8e9f-64110b63557c|t:2026-12-16T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgm5_uVP4_b/",
+    "venue_handle": "soblue_official",
+    "musician_ids": [
+      "8428b8a2-75b9-4254-b2ba-3ef132595385",
+      "d9458e88-0808-49ee-ac05-dc799b68a7f0"
+    ],
+    "musicians": [
+      {
+        "id": "8428b8a2-75b9-4254-b2ba-3ef132595385",
+        "ig_handle": "jaekonjeon",
+        "name_ko": "전 제곤",
+        "name_en": null,
+        "name_irl": "전 제곤",
+        "instruments": []
+      },
+      {
+        "id": "d9458e88-0808-49ee-ac05-dc799b68a7f0",
+        "ig_handle": "jazzcats_sanga",
+        "name_ko": "박상아",
+        "name_en": null,
+        "name_irl": "트럼펫 박상아🎺",
+        "instruments": [
+          "trumpet",
+          "composer"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "jaekonjeon",
+      "jazzcats_sanga",
+      "jazznguitar"
+    ],
+    "venue_id": "ven_e1cc5b73-4391-49e1-8e9f-64110b63557c",
+    "venue_location_id": "main",
+    "datetime": "2026-12-16T11:00:00+00:00",
+    "date": "2026-12-16",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Jeon Jaekon, Tak Kyungju, Park Sanga Trio",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jeon Jaekon, Tak Kyungju, Park Sanga Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "전제곤, 탁경주, 박상아 트리오",
       "description": null
     }
   },
