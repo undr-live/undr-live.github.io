@@ -3446,6 +3446,85 @@
     }
   },
   {
+    "id": "evt_20261206_2b06156d-365f-4d51-9ddb-9be1bc1de188",
+    "event_key": "v:ven_269ddfb9-0de3-43b7-8845-98b29d7c6077|t:2026-12-06T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgkJqy6k5PQ/",
+    "venue_handle": "subriot_hbc",
+    "musician_ids": [
+      "fcdc9255-c642-4c40-8b99-e403098ffb85",
+      "53af0976-9f3c-4de8-ba42-1a996d87e454",
+      "05b6b9f7-0290-4b18-bb41-8131f91b0477",
+      "6b8e4977-56da-4934-afe3-0f1b39b9f192"
+    ],
+    "musicians": [
+      {
+        "id": "fcdc9255-c642-4c40-8b99-e403098ffb85",
+        "ig_handle": "momints_notice",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "민홍기",
+        "instruments": []
+      },
+      {
+        "id": "53af0976-9f3c-4de8-ba42-1a996d87e454",
+        "ig_handle": "daekyeong__",
+        "name_ko": "김대경",
+        "name_en": "Daekyeong Kim",
+        "name_irl": "Daekyeong Kim",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "05b6b9f7-0290-4b18-bb41-8131f91b0477",
+        "ig_handle": "seojinbass_",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이서진",
+        "instruments": []
+      },
+      {
+        "id": "6b8e4977-56da-4934-afe3-0f1b39b9f192",
+        "ig_handle": "altruisticdrum",
+        "name_ko": "양현수",
+        "name_en": null,
+        "name_irl": "양현수",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "altruisticdrum",
+      "daekyeong__",
+      "momints_notice",
+      "seojinbassist"
+    ],
+    "venue_id": "ven_269ddfb9-0de3-43b7-8845-98b29d7c6077",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T10:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": null,
+        "time": "19:00"
+      }
+    ],
+    "price": "무료입장 + 후불페이",
+    "llm_confidence": 1.0,
+    "title": "Yang Hyun-soo Quartet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yang Hyun-soo Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "양현수 퀄텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261206_4c20edfa-d03f-4ed8-8515-3920a9d49ca8",
     "event_key": "v:ven_16504f43-374a-48b1-afc8-6da84ddd6c3d|t:2026-12-06T10:10:00+00:00",
     "source_url": "https://www.instagram.com/p/DgOv3GLn4uV/",
@@ -3912,6 +3991,86 @@
     },
     "_search_ko": {
       "title": "김한 듀오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261206_b2979d18-6658-4fcf-a18e-f8abff34b7ef",
+    "event_key": "v:ven_269ddfb9-0de3-43b7-8845-98b29d7c6077|t:2026-12-06T12:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgkJqy6k5PQ/",
+    "venue_handle": "subriot_hbc",
+    "musician_ids": [
+      "49af7108-9977-4914-a145-840960e1ea24",
+      "4ec5efa9-8e0f-447d-81bf-8d309ccf8103",
+      "83942796-9c55-44d6-bbfe-0967aa51df55",
+      "3ba006eb-4494-45eb-8139-8c7f352fd029"
+    ],
+    "musicians": [
+      {
+        "id": "49af7108-9977-4914-a145-840960e1ea24",
+        "ig_handle": "strongest_tiger_0420",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Kwang BumChoi 최광범",
+        "instruments": []
+      },
+      {
+        "id": "4ec5efa9-8e0f-447d-81bf-8d309ccf8103",
+        "ig_handle": "tp.heim",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "최 준기",
+        "instruments": []
+      },
+      {
+        "id": "83942796-9c55-44d6-bbfe-0967aa51df55",
+        "ig_handle": "juwanson_o",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Juwan 주완",
+        "instruments": []
+      },
+      {
+        "id": "3ba006eb-4494-45eb-8139-8c7f352fd029",
+        "ig_handle": "jazzerej",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "의진",
+        "instruments": [
+          "bass"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "jazzerej",
+      "juwanson_o",
+      "ojiik.g",
+      "strongest_tiger_0420",
+      "tp.heim"
+    ],
+    "venue_id": "ven_269ddfb9-0de3-43b7-8845-98b29d7c6077",
+    "venue_location_id": "main",
+    "datetime": "2026-12-06T12:00:00+00:00",
+    "date": "2026-12-06",
+    "sets": [
+      {
+        "label": null,
+        "time": "21:00"
+      }
+    ],
+    "price": "무료입장 + 후불페이",
+    "llm_confidence": 1.0,
+    "title": "Choi Gwang-beom Quintet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Choi Gwang-beom Quintet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "최광범 퀸텟",
       "description": null
     }
   },
