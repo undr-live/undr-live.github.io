@@ -608,8 +608,8 @@
     "id": "ven_81f12bb5-7e7e-4dbf-88e3-517c01c1ab34",
     "tier": 2,
     "ig_handle": "bluechicago_jazzbar",
-    "name_irl": "블루시카고 재즈바",
-    "location_text": "B1, Eldis Regent Hotel, 2033 Dalgubeol-daero, Jung-gu, Daegu, South Korea",
+    "name_irl": "블루시카고 재즈바 DAEGU",
+    "location_text": "대구 중구 달구벌대로 2033 엘디스리젠트호텔 B1",
     "location_lat": 35.866544299947,
     "location_lon": 128.586029893578,
     "phone": null,
@@ -626,40 +626,40 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "블루시카고 재즈바",
+          "name": "블루시카고 재즈바 DAEGU",
           "address_text": "대구 중구 달구벌대로 2033 엘디스리젠트호텔B1",
           "address_components": {
             "street": "달구벌대로 2033 엘디스리젠트호텔B1",
             "district": "중구",
             "city": "대구",
             "postal_code": null,
-            "country": "South Korea"
+            "country": null
           },
+          "location_lat": 35.866544299947,
+          "location_lon": 128.586029893578,
           "subway_nearby": null,
           "booking_link": "http://app.catchtable.co.kr/ct/shop/bluechicago",
           "notes": null,
           "i18n": {
             "name": {
-              "ko": "블루시카고 재즈바",
-              "en": "Blue Chicago Jazz Bar"
+              "ko": "블루시카고 재즈바 DAEGU",
+              "en": "Blue Chicago Jazz Bar DAEGU"
             },
             "address_text": {
-              "ko": "대구 중구 달구벌대로 2033 엘디스리젠트호텔B1",
+              "ko": "대구 중구 달구벌대로 2033 엘디스리젠트호텔 B1",
               "en": "B1, Eldis Regent Hotel, 2033 Dalgubeol-daero, Jung-gu, Daegu, South Korea"
             },
             "notes": null
-          },
-          "location_lat": 35.866544299947,
-          "location_lon": 128.586029893578
+          }
         }
       ],
       "opening_hours": {
         "mon": null,
-        "tue": "19:30 - 24:00",
-        "wed": "19:30 - 24:00",
-        "thu": "19:30 - 24:00",
-        "fri": "19:30 - 24:00",
-        "sat": "19:30 - 24:00",
+        "tue": "19:30",
+        "wed": "19:30",
+        "thu": "19:30",
+        "fri": "19:30",
+        "sat": "19:30",
         "sun": null
       },
       "typical_show_times": {
@@ -678,23 +678,24 @@
     },
     "i18n_data": {
       "name": {
-        "ko": "블루시카고 재즈바",
-        "en": "Blue Chicago Jazz Bar"
+        "ko": "블루시카고 재즈바 DAEGU",
+        "en": "Blue Chicago Jazz Bar DAEGU"
       },
-      "address_text": null,
+      "address_text": {
+        "ko": "대구 중구 달구벌대로 2033 엘디스리젠트호텔 B1",
+        "en": "B1, Eldis Regent Hotel, 2033 Dalgubeol-daero, Jung-gu, Daegu, South Korea"
+      },
       "notes": {
-        "ko": "(문자 예약문의)\nWalk-in 👌🏻",
-        "en": "DM inquiries (text message booking inquiries)\nWalk-ins welcome"
+        "ko": "Walk-in 가능, 이용문의 DM",
+        "en": "Walk-ins welcome, inquiries via DM"
       },
       "genres": {
         "ko": [
           "재즈",
-          "재즈 바",
           "라이브 음악"
         ],
         "en": [
           "Jazz",
-          "Jazz bar",
           "Live music"
         ]
       },
@@ -966,6 +967,119 @@
     }
   },
   {
+    "id": "ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0",
+    "tier": 1,
+    "ig_handle": "jazzclub_evans",
+    "name_irl": "클럽 에반스",
+    "location_text": "2F, 63 Wausan-ro, Mapo-gu, Seoul, South Korea",
+    "location_lat": 37.5502727848665,
+    "location_lon": 126.922878599624,
+    "phone": "02-337-8361",
+    "email": null,
+    "google_map_url": "https://maps.app.goo.gl/KACdP6Nzss3fYt8o7?g_st=ic",
+    "booking_url": null,
+    "homepage_url": "http://www.clubevans.com",
+    "websites": [
+      "http://www.clubevans.com"
+    ],
+    "subway_nearby": "6호선 상수역 1번 출구에서 281m",
+    "food_policy": null,
+    "age_limit": "Minors not allowed unaccompanied",
+    "dress_code": null,
+    "venue_data": {
+      "locations": [
+        {
+          "location_id": "main",
+          "name": "CLUB EVANS",
+          "address_text": "서울 마포구 와우산로 63 2층",
+          "address_components": {
+            "street": "와우산로 63",
+            "district": "Mapo-gu",
+            "city": "Seoul",
+            "postal_code": null,
+            "country": "South Korea"
+          },
+          "location_lat": 37.5502727848665,
+          "location_lon": 126.922878599624,
+          "subway_nearby": null,
+          "booking_link": null,
+          "notes": "세븐일레븐 우측 현관 이용",
+          "i18n": {
+            "name": {
+              "ko": "클럽 에반스",
+              "en": "CLUB EVANS"
+            },
+            "address_text": {
+              "ko": "서울 마포구 와우산로 63 2층",
+              "en": "2F, 63 Wausan-ro, Mapo-gu, Seoul, South Korea"
+            },
+            "notes": {
+              "ko": "세븐일레븐 우측 현관 이용",
+              "en": "Use the entrance to the right of 7-Eleven"
+            }
+          }
+        }
+      ],
+      "opening_hours": {
+        "mon": "19:00",
+        "tue": "19:00",
+        "wed": "19:00",
+        "thu": "19:00",
+        "fri": "19:00",
+        "sat": "19:00",
+        "sun": "19:00"
+      },
+      "typical_show_times": {
+        "mon": [
+          "20:00"
+        ],
+        "tue": [
+          "20:00"
+        ],
+        "wed": [
+          "20:00"
+        ],
+        "thu": [
+          "20:00"
+        ],
+        "fri": [
+          "20:00"
+        ],
+        "sat": [
+          "20:00"
+        ],
+        "sun": [
+          "20:00"
+        ]
+      }
+    },
+    "i18n_data": {
+      "name": {
+        "ko": "클럽 에반스",
+        "en": "CLUB EVANS"
+      },
+      "address_text": null,
+      "notes": {
+        "ko": "세븐일레븐 우측 현관 이용 / 예약 불가",
+        "en": "Use entrance to the right of 7-Eleven / No reservations"
+      },
+      "genres": {
+        "ko": [
+          "재즈"
+        ],
+        "en": [
+          "Jazz"
+        ]
+      },
+      "subway_nearby": null,
+      "food_policy": null,
+      "age_limit": {
+        "ko": "미성년자 단독 입장 불가",
+        "en": "Minors not allowed unaccompanied"
+      }
+    }
+  },
+  {
     "id": "ven_18345b41-704d-4136-bfb3-ce0f774f42b1",
     "tier": 1,
     "ig_handle": "clubmild_official",
@@ -1215,17 +1329,17 @@
     "id": "ven_09991403-4f4f-42a7-a165-602d7e0cefdb",
     "tier": 2,
     "ig_handle": "ninejazz_chungdam",
-    "name_irl": "청담나인 재즈&다이닝",
-    "location_text": "B2, 634, Samseong-ro, Gangnam-gu, Seoul, South Korea",
+    "name_irl": "청담나인 Red9",
+    "location_text": "서울 강남구 삼성로 634 지하2층",
     "location_lat": 37.5166377998582,
     "location_lon": 127.051864456444,
     "phone": "02-2002-9800",
     "email": null,
-    "google_map_url": "https://maps.google.com/?cid=714310057948599705",
+    "google_map_url": "https://maps.google.com/maps?cid=714310057948599705",
     "booking_url": "https://catchtable.co.kr/ninejazz",
-    "homepage_url": "https://chungdamnine.kr",
+    "homepage_url": "https://chungdamnine.kr/",
     "websites": [
-      "https://chungdamnine.kr"
+      "https://chungdamnine.kr/"
     ],
     "subway_nearby": "7호선 청담역 6번 출구에서 237m",
     "food_policy": null,
@@ -1235,63 +1349,60 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "청담나인 재즈&다이닝",
-          "address_text": "B2, 634, Samseong-ro, Gangnam-gu, Seoul, South Korea",
+          "name": "청담나인 Red9",
+          "address_text": "서울 강남구 삼성로 634 지하2층",
           "address_components": null,
           "location_lat": 37.5166377998582,
           "location_lon": 127.051864456444,
           "subway_nearby": "7호선 청담역 6번 출구에서 237m",
           "booking_link": "https://catchtable.co.kr/ninejazz",
-          "notes": "French Dining Bar",
+          "notes": null,
           "i18n": {
             "name": {
-              "ko": "청담나인 재즈&다이닝",
-              "en": "Cheongdam Nine Jazz & Dining"
+              "ko": "청담나인 Red9",
+              "en": "Chungdam Nine Red9"
             },
             "address_text": {
-              "ko": "서울 강남구 삼성로 634 지하 2층",
-              "en": "B2, 634, Samseong-ro, Gangnam-gu, Seoul, South Korea"
+              "ko": "서울 강남구 삼성로 634 지하2층",
+              "en": "B2, 634 Samseong-ro, Gangnam-gu, Seoul, South Korea"
             },
-            "notes": {
-              "ko": "프렌치 다이닝 바",
-              "en": "French Dining Bar"
-            }
+            "notes": null
           }
         }
       ],
       "opening_hours": {
-        "mon": null,
+        "mon": "18:00",
         "tue": "18:00",
         "wed": "18:00",
         "thu": "18:00",
         "fri": "18:00",
         "sat": "18:00",
-        "sun": "18:00"
+        "sun": null
       }
     },
     "i18n_data": {
       "name": {
-        "ko": "청담나인 재즈&다이닝",
-        "en": "Cheongdam Nine Jazz & Dining"
+        "ko": "청담나인 Red9",
+        "en": "Chungdam Nine Red9"
       },
-      "address_text": null,
-      "notes": {
-        "ko": "프렌치 다이닝 바",
-        "en": "French Dining Bar"
+      "address_text": {
+        "ko": "서울 강남구 삼성로 634 지하2층",
+        "en": "B2, 634 Samseong-ro, Gangnam-gu, Seoul, South Korea"
       },
+      "notes": null,
       "genres": {
         "ko": [
           "재즈",
-          "라이브 공연"
+          "라이브 음악"
         ],
         "en": [
           "Jazz",
-          "Live music"
+          "Live Music"
         ]
       },
       "subway_nearby": {
         "ko": "7호선 청담역 6번 출구에서 237m",
-        "en": "237m from Cheongdam Station Exit 6 on Line 7"
+        "en": "237m from Cheongdam Station (Line 7) Exit 6"
       },
       "food_policy": null,
       "age_limit": null
@@ -1616,7 +1727,7 @@
     "location_lon": 127.00214819989,
     "phone": "02-794-8435",
     "email": null,
-    "google_map_url": "https://maps.google.com/?cid=68841251885151081",
+    "google_map_url": "https://maps.google.com/maps?cid=68841251885151081",
     "booking_url": "https://catchtable.co.kr/cottonclub_soundshannam",
     "homepage_url": null,
     "websites": [],
@@ -1628,7 +1739,7 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "코튼클럽 | Cotton Club",
+          "name": "코튼클럽",
           "address_text": "서울 용산구 대사관로 35 5층",
           "address_components": null,
           "location_lat": 37.5337501903567,
@@ -1643,7 +1754,7 @@
             },
             "address_text": {
               "ko": "서울 용산구 대사관로 35 5층",
-              "en": "5F, 35, Daesagwan-ro, Yongsan District, Seoul, South Korea"
+              "en": "5F, 35 Daesagwan-ro, Yongsan-gu, Seoul, South Korea"
             },
             "notes": {
               "ko": "사운즈 한남 5층",
@@ -1660,24 +1771,25 @@
       },
       "address_text": {
         "ko": "서울 용산구 대사관로 35 5층",
-        "en": "5F, 35, Daesagwan-ro, Yongsan District, Seoul, South Korea"
+        "en": "5F, 35 Daesagwan-ro, Yongsan-gu, Seoul, South Korea"
       },
-      "notes": null,
+      "notes": {
+        "ko": "사운즈 한남 5층. 연중무휴.",
+        "en": "Sounds Hannam 5F. Open Everyday."
+      },
       "genres": {
         "ko": [
           "재즈",
-          "블루스",
-          "라이브 음악"
+          "블루스"
         ],
         "en": [
           "Jazz",
-          "Blues",
-          "Live Music"
+          "Blues"
         ]
       },
       "subway_nearby": {
         "ko": "6호선 이태원역 3번 출구에서 774m",
-        "en": "774m from Itaewon Station Exit 3 on Line 6"
+        "en": "774m from Itaewon Station Exit 3 (Line 6)"
       },
       "food_policy": null,
       "age_limit": null
@@ -2089,13 +2201,13 @@
     "id": "ven_377ce206-d0d7-48df-8554-aa20be3b45e2",
     "tier": 1,
     "ig_handle": "gv_scene",
-    "name_irl": "GV COFFEE BAR",
-    "location_text": null,
-    "location_lat": null,
-    "location_lon": null,
-    "phone": null,
+    "name_irl": "지브이",
+    "location_text": "경기 수원시 팔달구 정조로 834",
+    "location_lat": 37.2824549583764,
+    "location_lon": 127.016694831357,
+    "phone": "070-8845-9004",
     "email": null,
-    "google_map_url": null,
+    "google_map_url": "https://maps.google.com/?cid=14790738519146215060",
     "booking_url": "https://m.place.naver.com/restaurant/1473208599/home?entry=plt",
     "homepage_url": null,
     "websites": [],
@@ -2107,22 +2219,24 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "GV COFFEE BAR",
-          "address_text": null,
+          "name": "지브이",
+          "address_text": "경기 수원시 팔달구 정조로 834",
           "address_components": null,
+          "location_lat": 37.2824549583764,
+          "location_lon": 127.016694831357,
           "subway_nearby": null,
           "booking_link": "https://m.place.naver.com/restaurant/1473208599/home?entry=plt",
           "notes": null,
           "i18n": {
             "name": {
-              "ko": "GV COFFEE BAR",
-              "en": "GV COFFEE BAR"
+              "ko": "지브이",
+              "en": "GV"
             },
-            "address_text": null,
-            "notes": {
-              "ko": "좋은 전망, 좋은 사운드, 좋은 분위기",
-              "en": "Good View, Good Volume, Good Vibes"
-            }
+            "address_text": {
+              "ko": "경기 수원시 팔달구 정조로 834",
+              "en": "834, Jeongjo-ro, Paldal-gu, Suwon-si, Gyeonggi-do, South Korea"
+            },
+            "notes": null
           }
         }
       ],
@@ -2134,19 +2248,40 @@
         "fri": "12:00-22:00",
         "sat": "12:00-22:00",
         "sun": "12:00-22:00"
+      },
+      "typical_show_times": {
+        "mon": null,
+        "tue": null,
+        "wed": null,
+        "thu": null,
+        "fri": null,
+        "sat": [
+          "20:00"
+        ],
+        "sun": null
       }
     },
     "i18n_data": {
       "name": {
-        "ko": "GV COFFEE BAR",
-        "en": "GV COFFEE BAR"
+        "ko": "지브이",
+        "en": "GV"
       },
-      "address_text": null,
+      "address_text": {
+        "ko": "경기 수원시 팔달구 정조로 834",
+        "en": "834, Jeongjo-ro, Paldal-gu, Suwon-si, Gyeonggi-do, South Korea"
+      },
       "notes": {
-        "ko": "좋은 전망, 좋은 사운드, 좋은 분위기",
+        "ko": "굿 뷰, 굿 볼륨, 굿 바이브",
         "en": "Good View, Good Volume, Good Vibes"
       },
-      "genres": null,
+      "genres": {
+        "ko": [
+          "재즈"
+        ],
+        "en": [
+          "Jazz"
+        ]
+      },
       "subway_nearby": null,
       "food_policy": null,
       "age_limit": null
@@ -2156,16 +2291,19 @@
     "id": "ven_c7328014-300a-4099-a51f-abb4f25b1572",
     "tier": 3,
     "ig_handle": "ghetto_alive",
-    "name_irl": "Ghetto Alive",
-    "location_text": "104 Wangsimni-ro, Seongsu-dong 1(il)-ga, Seongdong-gu, Seoul, South Korea",
+    "name_irl": "게토얼라이브",
+    "location_text": "서울 성동구 왕십리로 104 2층",
     "location_lat": 37.5468263604442,
     "location_lon": 127.044886399347,
     "phone": "02-461-1125",
     "email": null,
-    "google_map_url": null,
+    "google_map_url": "https://maps.google.com/maps?cid=4488758983597558316",
     "booking_url": null,
     "homepage_url": "https://linktr.ee/ghetto_alive",
-    "websites": [],
+    "websites": [
+      "https://linktr.ee/Thebridge2026?utm_source=linktree_profile_share&ltsid=0a1f47fe-14ff-4696-bd3a-578134ab27d6",
+      "https://linktr.ee/ghetto_alive"
+    ],
     "subway_nearby": "2호선 뚝섬역 8번 출구에서 259m",
     "food_policy": null,
     "age_limit": null,
@@ -2174,12 +2312,12 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "게토얼라이브 GhettoAlive",
-          "address_text": "104 Wangsimni-ro, Seongsu-dong 1(il)-ga, Seongdong-gu, Seoul, South Korea",
+          "name": "게토얼라이브 GhettoAlive 2016",
+          "address_text": "서울 성동구 왕십리로 104 2층",
           "address_components": null,
           "location_lat": 37.5468263604442,
           "location_lon": 127.044886399347,
-          "subway_nearby": null,
+          "subway_nearby": "2호선 뚝섬역 8번 출구에서 259m",
           "booking_link": null,
           "notes": null,
           "i18n": {
@@ -2188,8 +2326,8 @@
               "en": "GhettoAlive"
             },
             "address_text": {
-              "ko": "서울 성동구 성수동1가 왕십리로 104",
-              "en": "104 Wangsimni-ro, Seongsu-dong 1(il)-ga, Seongdong-gu, Seoul, South Korea"
+              "ko": "서울 성동구 왕십리로 104 2층",
+              "en": "2nd Floor, 104 Wangsimni-ro, Seongdong-gu, Seoul, South Korea"
             },
             "notes": null
           }
@@ -2197,16 +2335,19 @@
       ]
     },
     "i18n_data": {
-      "name": null,
-      "address_text": null,
-      "notes": {
-        "ko": "이 인스타그램 프로필은 공연장이 아닌 아티스트(GhettoAlive, 정지선)의 것으로 보입니다.",
-        "en": "This Instagram profile appears to belong to an artist (GhettoAlive, Jung Ji-sun), not a venue."
+      "name": {
+        "ko": "게토얼라이브",
+        "en": "GhettoAlive"
       },
+      "address_text": {
+        "ko": "서울 성동구 왕십리로 104 2층",
+        "en": "2nd Floor, 104 Wangsimni-ro, Seongdong-gu, Seoul, South Korea"
+      },
+      "notes": null,
       "genres": null,
       "subway_nearby": {
         "ko": "2호선 뚝섬역 8번 출구에서 259m",
-        "en": "259m walk from Ttukseom Station Exit 8 (Line 2)"
+        "en": "259m from Ttukseom Station Exit 8 (Line 2)"
       },
       "food_policy": null,
       "age_limit": null
@@ -2535,13 +2676,13 @@
     "id": "ven_3b0f710e-a658-494a-9fbf-bb9ef3e25466",
     "tier": 2,
     "ig_handle": "houseofblue.seoul",
-    "name_irl": "하우스 오브 블루 재즈바",
+    "name_irl": "하우스 오브 블루",
     "location_text": "서울 종로구 자하문로9길 6",
     "location_lat": 37.5795708008767,
     "location_lon": 126.970849592819,
     "phone": null,
     "email": null,
-    "google_map_url": null,
+    "google_map_url": "https://maps.google.com/maps?cid=17671353726141817992",
     "booking_url": "https://app.catchtable.co.kr/ct/shop/houseofblue.seoul",
     "homepage_url": null,
     "websites": [],
@@ -2553,41 +2694,41 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "하우스 오브 블루 재즈바",
-          "address_text": "6 Jahamun-ro 9-gil, Jongno District, Seoul, South Korea",
+          "name": "하우스 오브 블루",
+          "address_text": "서울 종로구 자하문로9길 6",
           "address_components": null,
           "location_lat": 37.5795708008767,
           "location_lon": 126.970849592819,
-          "subway_nearby": null,
+          "subway_nearby": "경복궁역 2번 출구에서 걸어서 10분",
           "booking_link": "https://app.catchtable.co.kr/ct/shop/houseofblue.seoul",
-          "notes": "경복궁, 서촌에 위치한 작은 유럽 🇮🇹. 예약, 대관문의 DM or CATCHTABLE👇🏻",
+          "notes": null,
           "i18n": {
             "name": {
-              "ko": "하우스 오브 블루 재즈바",
-              "en": "House of Blue Jazz Bar"
+              "ko": "하우스 오브 블루",
+              "en": "House of Blue"
             },
             "address_text": {
               "ko": "서울 종로구 자하문로9길 6",
-              "en": "6 Jahamun-ro 9-gil, Jongno District, Seoul, South Korea"
+              "en": "6, Jahamun-ro 9-gil, Jongno-gu, Seoul, South Korea"
             },
-            "notes": {
-              "ko": "경복궁, 서촌에 위치한 작은 유럽 🇮🇹. 예약, 대관문의 DM or CATCHTABLE👇🏻",
-              "en": "A small European spot located in Gyeongbokgung and Seochon 🇮🇹. For reservations and venue rental inquiries, DM or use CATCHTABLE👇🏻"
-            }
+            "notes": null
           }
         }
       ]
     },
     "i18n_data": {
       "name": {
-        "ko": "하우스 오브 블루 재즈바",
-        "en": "House of Blue Jazz Bar"
+        "ko": "하우스 오브 블루",
+        "en": "House of Blue"
       },
       "address_text": {
         "ko": "서울 종로구 자하문로9길 6",
-        "en": "6 Jahamun-ro 9-gil, Jongno District, Seoul, South Korea"
+        "en": "6, Jahamun-ro 9-gil, Jongno-gu, Seoul, South Korea"
       },
-      "notes": null,
+      "notes": {
+        "ko": "경복궁, 서촌 위치",
+        "en": "Located in Gyeongbokgung, Seochon"
+      },
       "genres": {
         "ko": [
           "재즈",
@@ -2599,8 +2740,8 @@
         ]
       },
       "subway_nearby": {
-        "ko": "3호선 경복궁역 2번 출구에서 398m",
-        "en": "398m from Gyeongbokgung Station Exit 2 (Line 3)"
+        "ko": "경복궁역 2번 출구에서 걸어서 10분",
+        "en": "10 min walk from Gyeongbokgung Station Exit 2"
       },
       "food_policy": null,
       "age_limit": null
@@ -2610,13 +2751,13 @@
     "id": "ven_19142962-c0b9-4804-a008-da0cd003b43c",
     "tier": 2,
     "ig_handle": "houseofbrown.seoul",
-    "name_irl": "하우스 오브 브라운 재즈바",
-    "location_text": "57-3 Songpa-dong, Songpa District, Seoul, South Korea",
+    "name_irl": "하우스 오브 브라운",
+    "location_text": "서울 송파구 송파동 57-3",
     "location_lat": 37.5109090653948,
     "location_lon": 127.108597087478,
     "phone": null,
     "email": null,
-    "google_map_url": "https://maps.google.com/?cid=6087030527074110830",
+    "google_map_url": "https://maps.google.com/maps?cid=6087030527074110830",
     "booking_url": "https://app.catchtable.co.kr/ct/shop/houseofbrown.seoul",
     "homepage_url": null,
     "websites": [],
@@ -2628,27 +2769,24 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "하우스 오브 브라운 재즈바",
-          "address_text": "57-3 Songpa-dong, Songpa District, Seoul, South Korea",
+          "name": "하우스 오브 브라운",
+          "address_text": "서울 송파구 송파동 57-3",
           "address_components": null,
           "location_lat": 37.5109090653948,
           "location_lon": 127.108597087478,
           "subway_nearby": "송파나루역 1번출구에서 나와 도보 3분",
           "booking_link": "https://app.catchtable.co.kr/ct/shop/houseofbrown.seoul",
-          "notes": "석촌호수, 송리단길에 위치한 작은 뉴욕",
+          "notes": null,
           "i18n": {
             "name": {
-              "ko": "하우스 오브 브라운 재즈바",
-              "en": "House of Brown Jazz Bar"
+              "ko": "하우스 오브 브라운",
+              "en": "House of Brown"
             },
             "address_text": {
               "ko": "서울 송파구 송파동 57-3",
               "en": "57-3 Songpa-dong, Songpa District, Seoul, South Korea"
             },
-            "notes": {
-              "ko": "석촌호수, 송리단길에 위치한 작은 뉴욕",
-              "en": "A small New York located in Seokchon Lake and Songnidan-gil"
-            }
+            "notes": null
           }
         }
       ],
@@ -2674,19 +2812,20 @@
     },
     "i18n_data": {
       "name": {
-        "ko": "하우스 오브 브라운 재즈바",
-        "en": "House of Brown Jazz Bar"
+        "ko": "하우스 오브 브라운",
+        "en": "House of Brown"
       },
-      "address_text": null,
+      "address_text": {
+        "ko": "서울 송파구 송파동 57-3",
+        "en": "57-3 Songpa-dong, Songpa District, Seoul, South Korea"
+      },
       "notes": null,
       "genres": {
         "ko": [
-          "재즈",
-          "블루스"
+          "재즈"
         ],
         "en": [
-          "Jazz",
-          "Blues"
+          "Jazz"
         ]
       },
       "subway_nearby": {
@@ -2931,6 +3070,120 @@
     }
   },
   {
+    "id": "ven_3a15e2e0-a635-46d1-ba03-722f8c184a39",
+    "tier": 0,
+    "ig_handle": "jazzclub_janus",
+    "name_irl": "재즈클럽 야누스",
+    "location_text": "서울 중구 세종대로21길 53 2층",
+    "location_lat": 37.5689547897755,
+    "location_lon": 126.975422571498,
+    "phone": "010-3443-3934",
+    "email": null,
+    "google_map_url": "https://maps.google.com/maps?cid=15245543658347824413",
+    "booking_url": "https://app.catchtable.co.kr/ct/shop/jazzclubjanus?from=share&type=NONE",
+    "homepage_url": null,
+    "websites": [],
+    "subway_nearby": null,
+    "food_policy": null,
+    "age_limit": null,
+    "dress_code": null,
+    "venue_data": {
+      "locations": [
+        {
+          "location_id": "main",
+          "name": "재즈클럽 야누스 JAZZ CLUB JANUS",
+          "address_text": "서울 중구 세종대로21길 53 2층",
+          "address_components": {
+            "street": "세종대로21길 53 2층",
+            "district": "중구",
+            "city": "서울",
+            "postal_code": null,
+            "country": "대한민국"
+          },
+          "location_lat": 37.5689547897755,
+          "location_lon": 126.975422571498,
+          "subway_nearby": "5호선 광화문역 6번 출구에서 174m",
+          "booking_link": "https://app.catchtable.co.kr/ct/shop/jazzclubjanus?from=share&type=NONE",
+          "notes": "광화문국밥 2층",
+          "i18n": {
+            "name": {
+              "ko": "재즈클럽 야누스",
+              "en": "Janus Jazz Club"
+            },
+            "address_text": {
+              "ko": "서울 중구 세종대로21길 53 2층",
+              "en": "2nd Floor, 53, Sejong-daero 21-gil, Jung-gu, Seoul, South Korea"
+            },
+            "notes": {
+              "ko": "광화문국밥 2층",
+              "en": "2nd floor above Gwanghwamun Gukbap"
+            }
+          }
+        }
+      ],
+      "opening_hours": {
+        "mon": "19:00",
+        "tue": "19:00",
+        "wed": "19:00",
+        "thu": "19:00",
+        "fri": "19:00",
+        "sat": "19:00",
+        "sun": "19:00"
+      },
+      "typical_show_times": {
+        "mon": [
+          "20:00"
+        ],
+        "tue": [
+          "20:00"
+        ],
+        "wed": [
+          "20:00"
+        ],
+        "thu": [
+          "20:00"
+        ],
+        "fri": [
+          "20:00"
+        ],
+        "sat": [
+          "20:00"
+        ],
+        "sun": [
+          "20:00"
+        ]
+      }
+    },
+    "i18n_data": {
+      "name": {
+        "ko": "재즈클럽 야누스",
+        "en": "Janus Jazz Club"
+      },
+      "address_text": {
+        "ko": "서울 중구 세종대로21길 53 2층",
+        "en": "2nd Floor, 53, Sejong-daero 21-gil, Jung-gu, Seoul, South Korea"
+      },
+      "notes": {
+        "ko": "광화문국밥 2층, (문자 예약문의)",
+        "en": "2nd floor above Gwanghwamun Gukbap, text inquiries accepted"
+      },
+      "genres": {
+        "ko": [
+          "재즈"
+        ],
+        "en": [
+          "Jazz"
+        ]
+      },
+      "subway_nearby": {
+        "ko": "5호선 광화문역 6번 출구에서 174m",
+        "en": "174m from Gwanghwamun Station Exit 6 (Line 5)"
+      },
+      "food_policy": null,
+      "age_limit": null
+    }
+  },
+  {
     "id": "ven_9b896918-12c6-422e-a577-a7718b265d75",
     "tier": 2,
     "ig_handle": "songdo.jazz257",
@@ -3113,117 +3366,6 @@
         ]
       },
       "subway_nearby": null,
-      "food_policy": null,
-      "age_limit": null
-    }
-  },
-  {
-    "id": "ven_3a15e2e0-a635-46d1-ba03-722f8c184a39",
-    "tier": 0,
-    "ig_handle": "jazzclub_janus",
-    "name_irl": "재즈클럽 야누스",
-    "location_text": "2nd Floor, 53, Sejong-daero 21-gil, Jung-gu, Seoul, South Korea",
-    "location_lat": 37.5689547897755,
-    "location_lon": 126.975422571498,
-    "phone": "010-3443-3934",
-    "email": null,
-    "google_map_url": null,
-    "booking_url": "https://app.catchtable.co.kr/ct/shop/jazzclubjanus",
-    "homepage_url": null,
-    "websites": [],
-    "subway_nearby": null,
-    "food_policy": null,
-    "age_limit": null,
-    "dress_code": null,
-    "venue_data": {
-      "locations": [
-        {
-          "location_id": "main",
-          "name": "재즈클럽 야누스",
-          "address_text": "서울 중구 세종대로21길 53 2층",
-          "address_components": {
-            "street": "세종대로21길 53 2층",
-            "district": "중구",
-            "city": "서울",
-            "postal_code": null,
-            "country": null
-          },
-          "subway_nearby": null,
-          "booking_link": "https://app.catchtable.co.kr/ct/shop/jazzclubjanus",
-          "notes": "광화문국밥 2층",
-          "i18n": {
-            "name": {
-              "ko": "재즈클럽 야누스",
-              "en": "Jazz Club Janus"
-            },
-            "address_text": {
-              "ko": "서울 중구 세종대로21길 53 2층",
-              "en": "2nd Floor, 53, Sejong-daero 21-gil, Jung-gu, Seoul, South Korea"
-            },
-            "notes": {
-              "ko": "광화문국밥 2층",
-              "en": "2nd floor of Gwanghwamun Gukbap"
-            }
-          },
-          "location_lat": 37.5689547897755,
-          "location_lon": 126.975422571498
-        }
-      ],
-      "opening_hours": {
-        "mon": "19:00",
-        "tue": "19:00",
-        "wed": "19:00",
-        "thu": "19:00",
-        "fri": "19:00",
-        "sat": "19:00",
-        "sun": "19:00"
-      },
-      "typical_show_times": {
-        "mon": [
-          "20:00"
-        ],
-        "tue": [
-          "20:00"
-        ],
-        "wed": [
-          "20:00"
-        ],
-        "thu": [
-          "20:00"
-        ],
-        "fri": [
-          "20:00"
-        ],
-        "sat": [
-          "20:00"
-        ],
-        "sun": [
-          "20:00"
-        ]
-      }
-    },
-    "i18n_data": {
-      "name": {
-        "ko": "재즈클럽 야누스",
-        "en": "Jazz Club Janus"
-      },
-      "address_text": null,
-      "notes": {
-        "ko": "SINCE 1978 한국 재즈가 시작된 곳.",
-        "en": "SINCE 1978, where Korean jazz began."
-      },
-      "genres": {
-        "ko": [
-          "재즈"
-        ],
-        "en": [
-          "Jazz"
-        ]
-      },
-      "subway_nearby": {
-        "ko": "5호선 광화문역 5번 출구에서 310m",
-        "en": "310m from Gwanghwamun Station Exit 5 (Line 5)"
-      },
       "food_policy": null,
       "age_limit": null
     }
@@ -3501,65 +3643,6 @@
         "ko": "외부음식 반입 가능",
         "en": "Outside food allowed"
       },
-      "age_limit": null
-    }
-  },
-  {
-    "id": "ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0",
-    "tier": 1,
-    "ig_handle": "jazzclub_evans",
-    "name_irl": "재즈클럽 에반스",
-    "location_text": "2nd Floor, 63, Wausan-ro, Mapo-gu, Seoul, South Korea",
-    "location_lat": 37.5502727848665,
-    "location_lon": 126.922878599624,
-    "phone": "02-337-8361",
-    "email": null,
-    "google_map_url": "https://maps.google.com/?cid=11008665381407066468",
-    "booking_url": null,
-    "homepage_url": "http://www.clubevans.com",
-    "websites": [
-      "http://www.clubevans.com"
-    ],
-    "subway_nearby": "6호선 상수역 1번 출구에서 281m",
-    "food_policy": null,
-    "age_limit": "Minors are not allowed to enter alone",
-    "dress_code": null,
-    "venue_data": {
-      "locations": [
-        {
-          "location_id": "main",
-          "name": "Club Evans",
-          "address_text": "South Korea, Seoul, Mapo-gu, Wausan-ro, 63 2층",
-          "address_components": null,
-          "location_lat": 37.5502727848665,
-          "location_lon": 126.922878599624,
-          "subway_nearby": null,
-          "booking_link": null,
-          "notes": null,
-          "i18n": {
-            "name": {
-              "ko": "클럽 에반스",
-              "en": "Club Evans"
-            },
-            "address_text": {
-              "ko": "서울 마포구 와우산로 63 2층",
-              "en": "2nd Floor, 63, Wausan-ro, Mapo-gu, Seoul, South Korea"
-            },
-            "notes": null
-          }
-        }
-      ]
-    },
-    "i18n_data": {
-      "name": {
-        "ko": "재즈클럽 에반스",
-        "en": "Jazzclub Evans"
-      },
-      "address_text": null,
-      "notes": null,
-      "genres": null,
-      "subway_nearby": null,
-      "food_policy": null,
       "age_limit": null
     }
   },
@@ -4053,16 +4136,83 @@
     }
   },
   {
+    "id": "ven_2eaeb123-58e7-4f8a-8d9f-a5c99bbe5ce0",
+    "tier": 3,
+    "ig_handle": "yoori.kim_mullaejazzin",
+    "name_irl": "라이브홀 문래재즈IN",
+    "location_text": "475 Dorim-ro, Yeongdeungpo-gu, Seoul, South Korea",
+    "location_lat": 37.5161360002639,
+    "location_lon": 126.890656931106,
+    "phone": null,
+    "email": null,
+    "google_map_url": "https://maps.google.com/maps?cid=16951202131940929380",
+    "booking_url": null,
+    "homepage_url": null,
+    "websites": [],
+    "subway_nearby": "2호선 문래역 1번 출구에서 468m",
+    "food_policy": null,
+    "age_limit": null,
+    "dress_code": null,
+    "venue_data": {
+      "locations": [
+        {
+          "location_id": "main",
+          "name": "라이브홀 문래재즈IN",
+          "address_text": "서울 영등포구 도림로 475",
+          "address_components": null,
+          "location_lat": 37.5161360002639,
+          "location_lon": 126.890656931106,
+          "subway_nearby": null,
+          "booking_link": null,
+          "notes": null,
+          "i18n": {
+            "name": {
+              "ko": "라이브홀 문래재즈IN",
+              "en": "Live Hall Mullae Jazz IN"
+            },
+            "address_text": {
+              "ko": "서울 영등포구 도림로 475",
+              "en": "475 Dorim-ro, Yeongdeungpo-gu, Seoul, South Korea"
+            },
+            "notes": null
+          }
+        }
+      ]
+    },
+    "i18n_data": {
+      "name": {
+        "ko": "라이브홀 문래재즈IN",
+        "en": "Live Hall Mullae Jazz IN"
+      },
+      "address_text": null,
+      "notes": {
+        "ko": "공연 정보는 네이버 블로그(문래재즈인) 및 페이스북(#문래재즈IN) 참조",
+        "en": "Check Naver Blog (Mullae Jazz IN) and Facebook (#MullaeJazzIN) for performance information"
+      },
+      "genres": {
+        "ko": [
+          "재즈"
+        ],
+        "en": [
+          "Jazz"
+        ]
+      },
+      "subway_nearby": null,
+      "food_policy": null,
+      "age_limit": null
+    }
+  },
+  {
     "id": "ven_d65d9808-58e6-4713-8079-1ffc68de7455",
     "tier": 2,
     "ig_handle": "michiko.seoul_official",
-    "name_irl": "미치코 서울",
-    "location_text": "2F, 163-1 Nonhyeon-dong, Gangnam-gu, Seoul, South Korea",
-    "location_lat": 37.5087807210581,
-    "location_lon": 127.023506055543,
+    "name_irl": "미치코서울",
+    "location_text": "서울 강남구 선릉로155길 29 2층",
+    "location_lat": 37.5256767999811,
+    "location_lon": 127.037146717872,
     "phone": "02-544-6779",
     "email": null,
-    "google_map_url": null,
+    "google_map_url": "https://maps.google.com/maps?cid=3844678090420369711",
     "booking_url": "https://app.catchtable.co.kr/ct/shop/michiko",
     "homepage_url": null,
     "websites": [],
@@ -4074,22 +4224,22 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "MICHIKO SEOUL",
-          "address_text": "2F, 163-1 Nonhyeon-dong, Gangnam-gu, Seoul, South Korea",
+          "name": "MICHIKO SEOUL 미치코서울",
+          "address_text": "서울 강남구 선릉로155길 29 2층",
           "address_components": null,
-          "location_lat": 37.5087807210581,
-          "location_lon": 127.023506055543,
+          "location_lat": 37.5256767999811,
+          "location_lon": 127.037146717872,
           "subway_nearby": null,
           "booking_link": "https://app.catchtable.co.kr/ct/shop/michiko",
           "notes": null,
           "i18n": {
             "name": {
-              "ko": "미치코 서울",
+              "ko": "미치코서울",
               "en": "MICHIKO SEOUL"
             },
             "address_text": {
-              "ko": "서울 강남구 논현동 163-1 2층",
-              "en": "2F, 163-1 Nonhyeon-dong, Gangnam-gu, Seoul, South Korea"
+              "ko": "서울 강남구 선릉로155길 29 2층",
+              "en": "2F, 29, Seolleung-ro 155-gil, Gangnam-gu, Seoul, South Korea"
             },
             "notes": null
           }
@@ -4099,10 +4249,10 @@
         "mon": null,
         "tue": null,
         "wed": null,
-        "thu": "18:30",
-        "fri": "18:30",
-        "sat": "18:30",
-        "sun": "18:30"
+        "thu": "18:30-23:30",
+        "fri": "18:30-23:30",
+        "sat": "18:30-23:30",
+        "sun": "18:30-23:30"
       },
       "typical_show_times": {
         "mon": null,
@@ -4124,119 +4274,22 @@
     },
     "i18n_data": {
       "name": {
-        "ko": "미치코 서울",
+        "ko": "미치코서울",
         "en": "MICHIKO SEOUL"
       },
-      "address_text": null,
+      "address_text": {
+        "ko": "서울 강남구 선릉로155길 29 2층",
+        "en": "2F, 29, Seolleung-ro 155-gil, Gangnam-gu, Seoul, South Korea"
+      },
       "notes": null,
       "genres": {
         "ko": [
           "재즈",
-          "라이브 음악",
-          "쿠바 재즈",
-          "브라질 재즈",
-          "집시 재즈",
-          "스윙 재즈"
+          "스윙"
         ],
         "en": [
           "Jazz",
-          "Live music",
-          "Cuban jazz",
-          "Brazilian jazz",
-          "Gypsy jazz",
-          "Swing jazz"
-        ]
-      },
-      "subway_nearby": null,
-      "food_policy": null,
-      "age_limit": null
-    }
-  },
-  {
-    "id": "ven_00154ae3-5759-4757-9cca-27ee30b74d49",
-    "tier": 2,
-    "ig_handle": "milestones_jazz",
-    "name_irl": "마일스톤즈",
-    "location_text": "1st Floor, 46-10, Jeonjugaeksa 1-gil, Wansan-gu, Jeonju, Jeonbuk State, South Korea",
-    "location_lat": 35.8184334454357,
-    "location_lon": 127.139620873698,
-    "phone": "010-8443-4222",
-    "email": null,
-    "google_map_url": "https://maps.google.com/?cid=18208953608689117272",
-    "booking_url": "https://m.place.naver.com/restaurant/1096771778/booking?entry=pll",
-    "homepage_url": null,
-    "websites": [],
-    "subway_nearby": null,
-    "food_policy": null,
-    "age_limit": null,
-    "dress_code": null,
-    "venue_data": {
-      "locations": [
-        {
-          "location_id": "main",
-          "name": "MILESTONES",
-          "address_text": "전북 전주시 완산구 전주객사1길 46-10 1층",
-          "address_components": null,
-          "location_lat": 35.8184334454357,
-          "location_lon": 127.139620873698,
-          "subway_nearby": null,
-          "booking_link": "https://m.place.naver.com/restaurant/1096771778/booking?entry=pll",
-          "notes": "전주재즈바 | 전주혼술바 | 전주재즈공연",
-          "i18n": {
-            "name": {
-              "ko": "마일스톤즈",
-              "en": "MILESTONES"
-            },
-            "address_text": {
-              "ko": "전북 전주시 완산구 전주객사1길 46-10 1층",
-              "en": "1st Floor, 46-10, Jeonjugaeksa 1-gil, Wansan-gu, Jeonju, Jeonbuk State, South Korea"
-            },
-            "notes": {
-              "ko": "전주재즈바 | 전주혼술바 | 전주재즈공연",
-              "en": "Jeonju jazz bar | Jeonju solo drinking bar | Jeonju jazz performance"
-            }
-          }
-        }
-      ],
-      "opening_hours": {
-        "mon": "18:00-01:00",
-        "tue": "18:00-01:00",
-        "wed": "18:00-01:00",
-        "thu": "18:00-01:00",
-        "fri": "18:00-02:00",
-        "sat": "18:00-02:00",
-        "sun": "18:00-01:00"
-      },
-      "typical_show_times": {
-        "mon": null,
-        "tue": null,
-        "wed": null,
-        "thu": null,
-        "fri": null,
-        "sat": null,
-        "sun": null
-      }
-    },
-    "i18n_data": {
-      "name": {
-        "ko": "마일스톤즈",
-        "en": "MILESTONES"
-      },
-      "address_text": null,
-      "notes": {
-        "ko": "DM 또는 하단의 네이버 예약⬇️",
-        "en": "DM or Naver booking link below⬇️"
-      },
-      "genres": {
-        "ko": [
-          "재즈",
-          "재즈 바",
-          "라이브 음악"
-        ],
-        "en": [
-          "Jazz",
-          "Jazz bar",
-          "Live music"
+          "Swing"
         ]
       },
       "subway_nearby": null,
@@ -4336,6 +4389,79 @@
         "ko": "2, 7호선 건대입구역 3번 출구에서 320m",
         "en": "320m from Konkuk University Station Exit 3 (Line 2, 7)"
       },
+      "food_policy": null,
+      "age_limit": null
+    }
+  },
+  {
+    "id": "ven_00154ae3-5759-4757-9cca-27ee30b74d49",
+    "tier": 2,
+    "ig_handle": "milestones_jazz",
+    "name_irl": "마일스톤즈",
+    "location_text": "1F, 46-10 Jeonjugaeksa 1-gil, Wansan-gu, Jeonju-si, Jeonbuk-do, South Korea",
+    "location_lat": 35.8184334454357,
+    "location_lon": 127.139620873698,
+    "phone": "010-8443-4222",
+    "email": null,
+    "google_map_url": "https://maps.google.com/maps?cid=18208953608689117272",
+    "booking_url": "https://m.place.naver.com/restaurant/1096771778/booking?entry=pll",
+    "homepage_url": null,
+    "websites": [],
+    "subway_nearby": null,
+    "food_policy": null,
+    "age_limit": null,
+    "dress_code": null,
+    "venue_data": {
+      "locations": [
+        {
+          "location_id": "main",
+          "name": "마일스톤즈",
+          "address_text": "전북특별자치도 전주시 완산구 전주객사1길 46-10 1층",
+          "address_components": null,
+          "location_lat": 35.8184334454357,
+          "location_lon": 127.139620873698,
+          "subway_nearby": null,
+          "booking_link": "https://m.place.naver.com/restaurant/1096771778/booking?entry=pll",
+          "notes": null,
+          "i18n": {
+            "name": {
+              "ko": "마일스톤즈",
+              "en": "Milestones"
+            },
+            "address_text": {
+              "ko": "전북특별자치도 전주시 완산구 전주객사1길 46-10 1층",
+              "en": "1F, 46-10 Jeonjugaeksa 1-gil, Wansan-gu, Jeonju-si, Jeonbuk-do, South Korea"
+            },
+            "notes": null
+          }
+        }
+      ],
+      "opening_hours": {
+        "mon": "18:00",
+        "tue": "18:00",
+        "wed": "18:00",
+        "thu": "18:00",
+        "fri": "18:00",
+        "sat": "18:00",
+        "sun": "18:00"
+      }
+    },
+    "i18n_data": {
+      "name": {
+        "ko": "마일스톤즈",
+        "en": "Milestones"
+      },
+      "address_text": null,
+      "notes": null,
+      "genres": {
+        "ko": [
+          "재즈"
+        ],
+        "en": [
+          "Jazz"
+        ]
+      },
+      "subway_nearby": null,
       "food_policy": null,
       "age_limit": null
     }
@@ -4588,78 +4714,6 @@
         "ko": null,
         "en": null
       }
-    }
-  },
-  {
-    "id": "ven_2eaeb123-58e7-4f8a-8d9f-a5c99bbe5ce0",
-    "tier": 3,
-    "ig_handle": "yoori.kim_mullaejazzin",
-    "name_irl": "문래재즈IN",
-    "location_text": "서울 영등포구 도림로 475",
-    "location_lat": 37.5161360002639,
-    "location_lon": 126.890656931106,
-    "phone": null,
-    "email": null,
-    "google_map_url": "https://maps.google.com/?cid=16951202131940929380",
-    "booking_url": null,
-    "homepage_url": null,
-    "websites": [],
-    "subway_nearby": "2호선 문래역 1번 출구에서 468m",
-    "food_policy": null,
-    "age_limit": null,
-    "dress_code": null,
-    "venue_data": {
-      "locations": [
-        {
-          "location_id": "main",
-          "name": "문래재즈IN",
-          "address_text": "475 Dorim-ro, Yeongdeungpo District, Seoul, South Korea",
-          "address_components": null,
-          "location_lat": 37.5161360002639,
-          "location_lon": 126.890656931106,
-          "subway_nearby": null,
-          "booking_link": null,
-          "notes": "문래동에 위치한 재즈전문 라이브공간입니다.",
-          "i18n": {
-            "name": {
-              "ko": "문래재즈IN",
-              "en": "Mullae JazzIN"
-            },
-            "address_text": {
-              "ko": "서울 영등포구 도림로 475",
-              "en": "475 Dorim-ro, Yeongdeungpo District, Seoul, South Korea"
-            },
-            "notes": {
-              "ko": "문래동에 위치한 재즈전문 라이브공간입니다.",
-              "en": "A jazz-specialized live venue located in Mullae-dong."
-            }
-          }
-        }
-      ]
-    },
-    "i18n_data": {
-      "name": {
-        "ko": "문래재즈IN",
-        "en": "Mullae JazzIN"
-      },
-      "address_text": {
-        "ko": "서울 영등포구 도림로 475",
-        "en": "475 Dorim-ro, Yeongdeungpo District, Seoul, South Korea"
-      },
-      "notes": null,
-      "genres": {
-        "ko": [
-          "재즈",
-          "라이브 공연"
-        ],
-        "en": [
-          "Jazz",
-          "Live music"
-        ]
-      },
-      "subway_nearby": null,
-      "food_policy": null,
-      "age_limit": null
     }
   },
   {
@@ -5318,16 +5372,21 @@
     "id": "ven_f4bcb957-4e6c-4754-aceb-b4f574ccb521",
     "tier": 3,
     "ig_handle": "seobs_bar",
-    "name_irl": "셉스바",
-    "location_text": "3-24 Seongsan-dong, Mapo-gu, Seoul, South Korea",
+    "name_irl": "섭스",
+    "location_text": "서울 마포구 성산동 3-24",
     "location_lat": 37.5653272123096,
     "location_lon": 126.916050959326,
-    "phone": "050-71413-5422",
+    "phone": "0507-1413-5422",
     "email": null,
-    "google_map_url": "https://maps.google.com/?cid=12394425489685322204",
+    "google_map_url": "https://share.google/fbYMsq7FP0I7aNHDp",
     "booking_url": "https://app.catchtable.co.kr/ct/shop/seobs?from=share&type=DINING",
     "homepage_url": "https://tulip-wealth-e60.notion.site/SEOB-s-Jazz-Class-35f5489058ec80548f14da3bce8c032c?source=copy_link",
-    "websites": [],
+    "websites": [
+      "https://tulip-wealth-e60.notion.site/SEOB-s-Jazz-Class-35f5489058ec80548f14da3bce8c032c?source=copy_link",
+      "https://smartstore.naver.com/olivesociety",
+      "https://youtube.com/@seobs_bar?si=FLoHxwykjYZwZ_dO",
+      "https://naver.me/xEXYgpVV"
+    ],
     "subway_nearby": null,
     "food_policy": null,
     "age_limit": null,
@@ -5336,18 +5395,18 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "SEOB's Bar",
-          "address_text": "3-24 Seongsan-dong, Mapo-gu, Seoul, South Korea",
+          "name": "섭스(SEOB's)",
+          "address_text": "서울 마포구 성산동 3-24",
           "address_components": null,
           "location_lat": 37.5653272123096,
           "location_lon": 126.916050959326,
-          "subway_nearby": "경의중앙 가좌역 1번 출구에서 512m",
-          "booking_link": null,
+          "subway_nearby": "경의중앙선 가좌역 1번 출구에서 512m",
+          "booking_link": "https://app.catchtable.co.kr/ct/shop/seobs?from=share&type=DINING",
           "notes": null,
           "i18n": {
             "name": {
-              "ko": "셉스바",
-              "en": "SEOB's Bar"
+              "ko": "섭스",
+              "en": "SEOB's"
             },
             "address_text": {
               "ko": "서울 마포구 성산동 3-24",
@@ -5356,26 +5415,64 @@
             "notes": null
           }
         }
-      ]
+      ],
+      "opening_hours": {
+        "mon": null,
+        "tue": null,
+        "wed": null,
+        "thu": "19:00",
+        "fri": "19:00",
+        "sat": "19:00",
+        "sun": "19:00"
+      },
+      "typical_show_times": {
+        "mon": null,
+        "tue": null,
+        "wed": null,
+        "thu": [
+          "20:00",
+          "21:00"
+        ],
+        "fri": [
+          "20:00",
+          "21:00"
+        ],
+        "sat": [
+          "20:00",
+          "21:00"
+        ],
+        "sun": [
+          "20:00",
+          "21:00"
+        ]
+      }
     },
     "i18n_data": {
       "name": {
-        "ko": "셉스바",
-        "en": "SEOB's Bar"
+        "ko": "섭스",
+        "en": "SEOB's"
       },
-      "address_text": null,
-      "notes": null,
+      "address_text": {
+        "ko": "서울 마포구 성산동 3-24",
+        "en": "3-24 Seongsan-dong, Mapo-gu, Seoul, South Korea"
+      },
+      "notes": {
+        "ko": "인스타그램 DM 예약 가능 / 워크인 방문 가능",
+        "en": "DM us to make a reservation / Walk-in available"
+      },
       "genres": {
         "ko": [
-          "재즈 바"
+          "재즈",
+          "블루스"
         ],
         "en": [
-          "Jazz Bar"
+          "Jazz",
+          "Blues"
         ]
       },
       "subway_nearby": {
-        "ko": "경의중앙 가좌역 1번 출구에서 512m",
-        "en": "512m from Gyeongui-Jungang Gajwa Station Exit 1"
+        "ko": "경의중앙선 가좌역 1번 출구에서 512m",
+        "en": "512m from Gajwa Station Exit 1"
       },
       "food_policy": null,
       "age_limit": null
@@ -5867,70 +5964,111 @@
     "id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "tier": 0,
     "ig_handle": "sounddog_jazz",
-    "name_irl": "사운드 독",
-    "location_text": "77, Hangang-daero 104-gil, Yongsan-gu, Seoul, South Korea",
+    "name_irl": "사운드독",
+    "location_text": "서울 용산구 한강대로104길 77",
     "location_lat": 37.5504231642878,
     "location_lon": 126.976707657235,
     "phone": "010-5368-2584",
     "email": null,
-    "google_map_url": "https://maps.google.com/?cid=13163330699457356298",
+    "google_map_url": "https://maps.google.com/maps?cid=13163330699457356298",
     "booking_url": null,
     "homepage_url": "https://youtube.com/@jazzliveclubsounddog1257",
-    "websites": [],
+    "websites": [
+      "https://youtube.com/@jazzliveclubsounddog1257"
+    ],
     "subway_nearby": null,
-    "food_policy": "Outside food allowed (1-2 people) with a 5,000 KRW charge",
+    "food_policy": "Outside snacks permitted for a 5,000 KRW charge (1-2 people)",
     "age_limit": null,
     "dress_code": null,
     "venue_data": {
       "locations": [
         {
           "location_id": "main",
-          "name": "Sound Dog",
-          "address_text": "77, Hangang-daero 104-gil, Yongsan-gu, Seoul, South Korea",
+          "name": "사운드독",
+          "address_text": "서울 용산구 한강대로104길 77",
           "address_components": null,
           "location_lat": 37.5504231642878,
           "location_lon": 126.976707657235,
-          "subway_nearby": null,
+          "subway_nearby": "서울역 12번 출구에서 537m (1·4호선, 공항철도, 경의중앙선, GTX-A)",
           "booking_link": null,
           "notes": null,
           "i18n": {
             "name": {
-              "ko": "사운드 독",
+              "ko": "사운드독",
               "en": "Sound Dog"
             },
             "address_text": {
               "ko": "서울 용산구 한강대로104길 77",
-              "en": "77, Hangang-daero 104-gil, Yongsan-gu, Seoul, South Korea"
+              "en": "77 Hangang-daero 104-gil, Yongsan District, Seoul, South Korea"
             },
             "notes": null
           }
         }
-      ]
+      ],
+      "opening_hours": {
+        "mon": "18:00",
+        "tue": "18:00",
+        "wed": "18:00",
+        "thu": "18:00",
+        "fri": "18:00",
+        "sat": "18:00",
+        "sun": "18:00"
+      },
+      "typical_show_times": {
+        "mon": [
+          "20:00"
+        ],
+        "tue": [
+          "20:00"
+        ],
+        "wed": [
+          "20:00"
+        ],
+        "thu": [
+          "20:00"
+        ],
+        "fri": [
+          "20:00"
+        ],
+        "sat": [
+          "20:00"
+        ],
+        "sun": [
+          "20:00"
+        ]
+      }
     },
     "i18n_data": {
       "name": {
-        "ko": "사운드 독",
+        "ko": "사운드독",
         "en": "Sound Dog"
       },
-      "address_text": null,
-      "notes": null,
+      "address_text": {
+        "ko": "서울 용산구 한강대로104길 77",
+        "en": "77 Hangang-daero 104-gil, Yongsan District, Seoul, South Korea"
+      },
+      "notes": {
+        "ko": "(문자 예약문의), 당일 취소 불가",
+        "en": "Reservations via text message; cancellations not allowed on the day of the show"
+      },
       "genres": {
         "ko": [
-          "바",
-          "라이브 공연",
-          "재즈"
+          "재즈",
+          "라이브 음악"
         ],
         "en": [
-          "Bar",
-          "Live Music",
-          "Jazz"
+          "Jazz",
+          "Live Music"
         ]
       },
       "subway_nearby": {
-        "ko": "1, 4호선 공항경의중앙GTX-A서울역 12번 출구에서 537m",
-        "en": "537m from Seoul Station (Line 1, 4, Airport Railroad, Gyeongui-Jungang, GTX-A) Exit 12"
+        "ko": "서울역 12번 출구에서 537m (1·4호선, 공항철도, 경의중앙선, GTX-A)",
+        "en": "537m from Seoul Station Exit 12 (Line 1, Line 4, AREX, Gyeongui-Jungang Line, GTX-A)"
       },
-      "food_policy": null,
+      "food_policy": {
+        "ko": "외부 안주 반입 시 5,000원 추가 요금 (1-2인)",
+        "en": "Outside snacks permitted for a 5,000 KRW charge (1-2 people)"
+      },
       "age_limit": null
     }
   },
@@ -6215,13 +6353,13 @@
     "tier": 3,
     "ig_handle": "yellow___taxi",
     "name_irl": "옐로우택시",
-    "location_text": "615-2 Bongmyeong-dong, Yuseong District, Daejeon, South Korea",
+    "location_text": "대전 유성구 봉명동 615-2",
     "location_lat": 36.3581605127364,
     "location_lon": 127.344429501357,
     "phone": "042-487-4499",
     "email": null,
-    "google_map_url": "https://maps.google.com/?cid=3444863229868124751",
-    "booking_url": null,
+    "google_map_url": "https://maps.google.com/maps?cid=3444863229868124751",
+    "booking_url": "https://naver.me/FiLESKLo",
     "homepage_url": "https://www.facebook.com/Premium.Jazz.Bar?mibextid=2JQ9oc",
     "websites": [
       "https://www.facebook.com/Premium.Jazz.Bar?mibextid=2JQ9oc"
@@ -6234,20 +6372,20 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "옐로우택시",
+          "name": "옐로우택시 YELLOW TAXI",
           "address_text": "대전 유성구 봉명동 615-2",
           "address_components": {
             "street": "봉명동 615-2",
             "district": "유성구",
-            "city": "대전시",
+            "city": "대전",
             "postal_code": null,
-            "country": null
+            "country": "South Korea"
           },
           "location_lat": 36.3581605127364,
           "location_lon": 127.344429501357,
           "subway_nearby": "1호선 유성온천역 7번 출구에서 632m",
-          "booking_link": null,
-          "notes": "소중한 분들과 함께하는 특별한 바로 그곳! 17년 전통 하이브리드 프리미엄 명품 재즈클럽. 위스키, 와인, 칵테일, 꼬냑, 맥주 그리고 JAZZ.",
+          "booking_link": "https://naver.me/FiLESKLo",
+          "notes": null,
           "i18n": {
             "name": {
               "ko": "옐로우택시",
@@ -6255,12 +6393,9 @@
             },
             "address_text": {
               "ko": "대전 유성구 봉명동 615-2",
-              "en": "615-2 Bongmyeong-dong, Yuseong District, Daejeon, South Korea"
+              "en": "615-2 Bongmyeong-dong, Yuseong-gu, Daejeon, South Korea"
             },
-            "notes": {
-              "ko": "소중한 분들과 함께하는 특별한 바로 그곳! 17년 전통 하이브리드 프리미엄 명품 재즈클럽. 위스키, 와인, 칵테일, 꼬냑, 맥주 그리고 JAZZ.",
-              "en": "That special place with precious people! A 17-year-old traditional hybrid premium luxury jazz club. Whiskey, wine, cocktails, cognac, beer, and JAZZ."
-            }
+            "notes": null
           }
         }
       ]
@@ -6270,24 +6405,24 @@
         "ko": "옐로우택시",
         "en": "Yellow Taxi"
       },
-      "address_text": null,
-      "notes": {
-        "ko": "소중한 분들과 함께하는 특별한 바로 그곳! 17년 전통 하이브리드 프리미엄 명품 재즈클럽. 위스키, 와인, 칵테일, 꼬냑, 맥주 그리고 JAZZ.",
-        "en": "That special place with precious people! A 17-year-old traditional hybrid premium luxury jazz club. Whiskey, wine, cocktails, cognac, beer, and JAZZ."
+      "address_text": {
+        "ko": "대전 유성구 봉명동 615-2",
+        "en": "615-2 Bongmyeong-dong, Yuseong-gu, Daejeon, South Korea"
       },
+      "notes": null,
       "genres": {
         "ko": [
-          "재즈 클럽",
-          "재즈 바"
+          "재즈",
+          "라이브 음악"
         ],
         "en": [
-          "Jazz Club",
-          "Jazz Bar"
+          "Jazz",
+          "Live Music"
         ]
       },
       "subway_nearby": {
         "ko": "1호선 유성온천역 7번 출구에서 632m",
-        "en": "632m from Yuseong Oncheon Station Line 1, Exit 7"
+        "en": "632m from Yuseong Spa Station Exit 7 (Line 1)"
       },
       "food_policy": null,
       "age_limit": null
@@ -6298,12 +6433,12 @@
     "tier": 1,
     "ig_handle": "yeonnam5701",
     "name_irl": "연남5701",
-    "location_text": "570-1 Yeonnam-dong, Mapo-gu, Seoul, South Korea",
+    "location_text": "서울 마포구 연남동 570-1 지하1층",
     "location_lat": 37.5585668072602,
     "location_lon": 126.918946735033,
     "phone": "010-2129-8161",
     "email": null,
-    "google_map_url": "https://maps.google.com/maps?cid=14710763701329609732",
+    "google_map_url": "https://maps.google.com/?cid=14710763701329609732",
     "booking_url": "https://app.catchtable.co.kr/ct/shop/yeonnam5701?from=share&type=VISIT_RESERVATION",
     "homepage_url": "https://linktr.ee/yeonnam5701",
     "websites": [
@@ -6318,8 +6453,8 @@
       "locations": [
         {
           "location_id": "main",
-          "name": "연남5701",
-          "address_text": "570-1 Yeonnam-dong, Mapo-gu, Seoul, South Korea",
+          "name": "연남5701",
+          "address_text": "서울 마포구 연남동 570-1 지하1층",
           "address_components": null,
           "location_lat": 37.5585668072602,
           "location_lon": 126.918946735033,
@@ -6332,17 +6467,15 @@
               "en": "Yeonnam5701"
             },
             "address_text": {
-              "ko": "서울 마포구 연남동 570-1",
-              "en": "570-1 Yeonnam-dong, Mapo-gu, Seoul, South Korea"
+              "ko": "서울 마포구 연남동 570-1 지하1층",
+              "en": "B1, 570-1 Yeonnam-dong, Mapo-gu, Seoul, South Korea"
             },
             "notes": null
           }
         }
       ],
       "typical_show_times": {
-        "mon": [
-          "20:00"
-        ],
+        "mon": null,
         "tue": null,
         "wed": null,
         "thu": [
@@ -6364,16 +6497,19 @@
         "ko": "연남5701",
         "en": "Yeonnam5701"
       },
-      "address_text": null,
+      "address_text": {
+        "ko": "서울 마포구 연남동 570-1 지하1층",
+        "en": "B1, 570-1 Yeonnam-dong, Mapo-gu, Seoul, South Korea"
+      },
       "notes": null,
       "genres": {
         "ko": [
-          "재즈 클럽",
-          "라이브 공연장"
+          "재즈",
+          "라이브 공연"
         ],
         "en": [
-          "Jazz club",
-          "Live music venue"
+          "Jazz",
+          "Live Music"
         ]
       },
       "subway_nearby": null,
