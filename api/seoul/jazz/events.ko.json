@@ -6121,6 +6121,62 @@
     }
   },
   {
+    "id": "evt_20261213_9b5f8c36-9373-49de-a17d-77a1f6d14c92",
+    "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-13T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgl0LKHmnOE/",
+    "venue_handle": "chunnyun.jazz",
+    "musician_ids": [
+      "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
+      "25247c29-8df4-47d9-b0fa-36ba1e05c98c"
+    ],
+    "musicians": [
+      {
+        "id": "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
+        "ig_handle": "weplayjazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김지석",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
+        "ig_handle": "paulkirby8547",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Paul Kirby",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
+    "venue_location_id": "main",
+    "datetime": "2026-12-13T10:00:00+00:00",
+    "date": "2026-12-13",
+    "sets": [
+      {
+        "label": null,
+        "time": "19:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "비욘 솔리 밴드",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Bjorn Solli Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "비욘 솔리 밴드",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261213_c1c5410a-59d9-4d8f-acd3-191911e82e47",
     "event_key": "v:ven_16504f43-374a-48b1-afc8-6da84ddd6c3d|t:2026-12-13T10:10:00+00:00",
     "source_url": "https://www.instagram.com/p/DgOv3GLn4uV/",
@@ -17733,7 +17789,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Team Sohn Son Moo Hyun Band",
+      "title": "Teamsohn Sohn Moo-hyun Band",
       "description": null
     },
     "_search_ko": {
