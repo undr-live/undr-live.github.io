@@ -1687,6 +1687,40 @@
     }
   },
   {
+    "id": "evt_20261208_68639746-1f28-4ad1-9d49-709377ccc58d",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-08T10:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2026-12-08T10:30:00+00:00",
+    "date": "2026-12-08",
+    "sets": [
+      {
+        "label": null,
+        "time": "19:30"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "Jazz Jam Day",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jazz Jam Day",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "재즈 잼 데이",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261208_452104a9-ed04-42ac-a819-a2422152e738",
     "event_key": "v:ven_3a15e2e0-a635-46d1-ba03-722f8c184a39|t:2026-12-08T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DfWqi56z4wp/",
@@ -2203,10 +2237,32 @@
   {
     "id": "evt_20261209_68deb593-444e-4aba-bd31-88b9c238bcb4",
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-09T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
+    "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
+      "25247c29-8df4-47d9-b0fa-36ba1e05c98c"
+    ],
+    "musicians": [
+      {
+        "id": "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
+        "ig_handle": "weplayjazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김지석",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
+        "ig_handle": "paulkirby8547",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Paul Kirby",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -2323,13 +2379,66 @@
     }
   },
   {
+    "id": "evt_20261209_820d8e15-b2c4-402b-b010-cef1b4c9e3a2",
+    "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-09T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgmsItKoDWy/",
+    "venue_handle": "pdpdclub",
+    "musician_ids": [
+      "31584cf3-a313-4a4f-9175-cf531bfca850"
+    ],
+    "musicians": [
+      {
+        "id": "31584cf3-a313-4a4f-9175-cf531bfca850",
+        "ig_handle": "jinsu_kim_",
+        "name_ko": "김진수",
+        "name_en": "Jinsu Kim",
+        "name_irl": "김진수",
+        "instruments": [
+          "piano",
+          "trumpet"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
+    "venue_location_id": "main",
+    "datetime": "2026-12-09T11:00:00+00:00",
+    "date": "2026-12-09",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Jam Session: Our Meeting Is Not a Coincidence",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jam Session: Our Meeting Is Not a Coincidence",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "잼세션: 우리 만남은 우연이 아니야",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261209_bf43b5b8-bb5c-436e-90a7-a8d0f79af4f0",
     "event_key": "v:ven_ead7b611-beee-4686-87cf-472ad597faff|t:2026-12-09T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgZj0BIAP8B/",
     "venue_handle": "bourbon_street_kr",
     "musician_ids": [],
     "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ig_handles": [
+      "davinchoimusic",
+      "hoonyy__g",
+      "sangichaelleague",
+      "yeahshine_"
+    ],
     "venue_id": "ven_ead7b611-beee-4686-87cf-472ad597faff",
     "venue_location_id": "main",
     "datetime": "2026-12-09T11:30:00+00:00",
@@ -2668,10 +2777,32 @@
   {
     "id": "evt_20261210_f91700cb-fd9e-440d-a866-9fca84c3cac9",
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-10T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
+    "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
+      "92dfd4be-ad33-4646-8748-5ee3cbdadb66"
+    ],
+    "musicians": [
+      {
+        "id": "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
+        "ig_handle": "paulkirby8547",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Paul Kirby",
+        "instruments": []
+      },
+      {
+        "id": "92dfd4be-ad33-4646-8748-5ee3cbdadb66",
+        "ig_handle": "sean_pentland",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Sean Pentland",
+        "instruments": [
+          "composer"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -2768,7 +2899,9 @@
     "source_url": "https://www.instagram.com/p/Dgkk-4vGLOO/",
     "venue_handle": "jazzxover",
     "musician_ids": [
-      "c2af281a-7f8c-4ebc-bc0f-578ff4ee7c62"
+      "c2af281a-7f8c-4ebc-bc0f-578ff4ee7c62",
+      "de4fd60e-5d80-4356-9d91-d64d636e5c48",
+      "465fa984-ffec-44d6-b93a-3e870a5c53ce"
     ],
     "musicians": [
       {
@@ -2781,10 +2914,30 @@
           "piano",
           "composer"
         ]
+      },
+      {
+        "id": "de4fd60e-5d80-4356-9d91-d64d636e5c48",
+        "ig_handle": "kim_in_young_bass",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Inyoung Kim",
+        "instruments": []
+      },
+      {
+        "id": "465fa984-ffec-44d6-b93a-3e870a5c53ce",
+        "ig_handle": "sohee_drums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Sohee kim 김소희",
+        "instruments": [
+          "drums"
+        ]
       }
     ],
     "musician_ig_handles": [
-      "iseul.music"
+      "iseul.music",
+      "kim_in_young_bass",
+      "sohee_drums"
     ],
     "venue_id": "ven_87d9ae70-2473-49d2-8cdd-3ffa8c1c82a8",
     "venue_location_id": "main",
@@ -2851,9 +3004,58 @@
     "event_key": "v:ven_ead7b611-beee-4686-87cf-472ad597faff|t:2026-12-10T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgZj0BIAP8B/",
     "venue_handle": "bourbon_street_kr",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ids": [
+      "c1978e26-4f93-46e2-8772-6bceefa99975",
+      "f2689580-00ea-4974-a6a7-640a2dc6c1af",
+      "dbc93ef5-d5ab-4488-9d6f-e90da52b37c5",
+      "88460e6b-9226-4ac2-ba33-b8b7578fcdc1"
+    ],
+    "musicians": [
+      {
+        "id": "c1978e26-4f93-46e2-8772-6bceefa99975",
+        "ig_handle": "woonjo_",
+        "name_ko": "조운",
+        "name_en": "Woon Jo",
+        "name_irl": "Woon Jo | 조운",
+        "instruments": []
+      },
+      {
+        "id": "f2689580-00ea-4974-a6a7-640a2dc6c1af",
+        "ig_handle": "tuna_kim_",
+        "name_ko": "참치김",
+        "name_en": "Tuna Kim",
+        "name_irl": "참치김",
+        "instruments": [
+          "piano",
+          "composer"
+        ]
+      },
+      {
+        "id": "dbc93ef5-d5ab-4488-9d6f-e90da52b37c5",
+        "ig_handle": "bassist_lee_dong_min",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "LV.37",
+        "instruments": [
+          "drums",
+          "guitar"
+        ]
+      },
+      {
+        "id": "88460e6b-9226-4ac2-ba33-b8b7578fcdc1",
+        "ig_handle": "jazzmachine_yc",
+        "name_ko": "허예찬",
+        "name_en": "Heo Ye Chan",
+        "name_irl": "허예찬 (Heo Ye Chan)",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "bassist_lee_dong_min",
+      "jazzmachine_yc",
+      "tuna_kim_",
+      "woonjo_"
+    ],
     "venue_id": "ven_ead7b611-beee-4686-87cf-472ad597faff",
     "venue_location_id": "main",
     "datetime": "2026-12-10T11:30:00+00:00",
@@ -3042,9 +3244,48 @@
     "event_key": "v:ven_ead7b611-beee-4686-87cf-472ad597faff|t:2026-12-11T10:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgZj0BIAP8B/",
     "venue_handle": "bourbon_street_kr",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ids": [
+      "3a335795-9b75-4eb7-be61-077a756ab096",
+      "644f7610-9b91-4148-83c6-7e7fe9633bf1",
+      "465fa984-ffec-44d6-b93a-3e870a5c53ce"
+    ],
+    "musicians": [
+      {
+        "id": "3a335795-9b75-4eb7-be61-077a756ab096",
+        "ig_handle": "jackiekimjazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Jackie Yookyung Kim",
+        "instruments": []
+      },
+      {
+        "id": "644f7610-9b91-4148-83c6-7e7fe9633bf1",
+        "ig_handle": "pianoyeom",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Shinhye Yeom",
+        "instruments": [
+          "piano",
+          "composer"
+        ]
+      },
+      {
+        "id": "465fa984-ffec-44d6-b93a-3e870a5c53ce",
+        "ig_handle": "sohee_drums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Sohee kim 김소희",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "jackiekimjazz",
+      "kngxva",
+      "pianoyeom",
+      "sohee_drums"
+    ],
     "venue_id": "ven_ead7b611-beee-4686-87cf-472ad597faff",
     "venue_location_id": "main",
     "datetime": "2026-12-11T10:00:00+00:00",
@@ -3435,10 +3676,23 @@
   {
     "id": "evt_20261211_87230339-bcbc-408e-9516-7b560b22d9d8",
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-11T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
+    "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "566e6abf-70d2-4da5-bd4a-650c530a9d7d"
+    ],
+    "musicians": [
+      {
+        "id": "566e6abf-70d2-4da5-bd4a-650c530a9d7d",
+        "ig_handle": "miyoung_lee_p",
+        "name_ko": "이미영",
+        "name_en": "Miyoung Lee",
+        "name_irl": "이미영",
+        "instruments": [
+          "piano"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -3520,7 +3774,9 @@
     "venue_handle": "jazzxover",
     "musician_ids": [
       "c20d8646-9467-4d54-ba0f-44df6e241e02",
-      "36cda962-0268-4b25-922a-9a2746e7e703"
+      "36cda962-0268-4b25-922a-9a2746e7e703",
+      "305b6004-0899-48c4-aeaa-848e33acde48",
+      "507e2fc1-090c-404b-a7d1-08889d8553ad"
     ],
     "musicians": [
       {
@@ -3542,10 +3798,31 @@
         "instruments": [
           "bass"
         ]
+      },
+      {
+        "id": "305b6004-0899-48c4-aeaa-848e33acde48",
+        "ig_handle": "jiyongsound",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Jiyong Park",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "507e2fc1-090c-404b-a7d1-08889d8553ad",
+        "ig_handle": "sugarjazzzz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": null,
+        "instruments": []
       }
     ],
     "musician_ig_handles": [
-      "drummer_dandylee"
+      "drummer_dandylee",
+      "jiyongsound",
+      "sugarjazzzz",
+      "zaipal83"
     ],
     "venue_id": "ven_87d9ae70-2473-49d2-8cdd-3ffa8c1c82a8",
     "venue_location_id": "main",
@@ -3750,8 +4027,19 @@
     "event_key": "v:ven_87ebacfa-b91a-48ec-921d-77e47585fede|t:2026-12-11T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/Dgkenf1COV1/",
     "venue_handle": "blueming_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "fde66552-a48b-416d-826b-04add2fc8113"
+    ],
+    "musicians": [
+      {
+        "id": "fde66552-a48b-416d-826b-04add2fc8113",
+        "ig_handle": "mlsega1",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "우희창",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_87ebacfa-b91a-48ec-921d-77e47585fede",
     "venue_location_id": "main",
@@ -3784,9 +4072,25 @@
     "event_key": "v:ven_f9b434d4-e8f0-42e1-ba82-2ccfac3544dd|t:2026-12-11T12:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgT6YgfGYtB/",
     "venue_handle": "the_old_man_jazz_lounge",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ids": [
+      "a7ff886a-1dcf-41dd-84ae-749b65a23a9d"
+    ],
+    "musicians": [
+      {
+        "id": "a7ff886a-1dcf-41dd-84ae-749b65a23a9d",
+        "ig_handle": "headeunb3",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Headeun Choi",
+        "instruments": [
+          "keyboard"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "headeunb3",
+      "teddyshin.drums"
+    ],
     "venue_id": "ven_f9b434d4-e8f0-42e1-ba82-2ccfac3544dd",
     "venue_location_id": "main",
     "datetime": "2026-12-11T12:00:00+00:00",
@@ -3950,9 +4254,60 @@
     "event_key": "v:ven_ead7b611-beee-4686-87cf-472ad597faff|t:2026-12-11T13:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgZj0BIAP8B/",
     "venue_handle": "bourbon_street_kr",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ids": [
+      "7d12fe62-5e05-4c9f-8d99-0a44d5bafbd1",
+      "e7aaec38-9e27-48c2-8728-2a69e5cd17b6",
+      "62b39f74-44a5-40ce-acb3-cf2b21c7fa81",
+      "f15ed01f-19be-48bd-aba0-e36ca138272c"
+    ],
+    "musicians": [
+      {
+        "id": "7d12fe62-5e05-4c9f-8d99-0a44d5bafbd1",
+        "ig_handle": "rachelpark_sings",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "AhYoung Rachel Park",
+        "instruments": [
+          "vocals"
+        ]
+      },
+      {
+        "id": "e7aaec38-9e27-48c2-8728-2a69e5cd17b6",
+        "ig_handle": "haein_jazz",
+        "name_ko": "조해인",
+        "name_en": null,
+        "name_irl": "조해인",
+        "instruments": [
+          "vocals"
+        ]
+      },
+      {
+        "id": "62b39f74-44a5-40ce-acb3-cf2b21c7fa81",
+        "ig_handle": "daeyounkimm",
+        "name_ko": "김대윤",
+        "name_en": "Daeyoun Kim",
+        "name_irl": "Daeyoun Kim 김대윤",
+        "instruments": [
+          "piano",
+          "composer"
+        ]
+      },
+      {
+        "id": "f15ed01f-19be-48bd-aba0-e36ca138272c",
+        "ig_handle": "parkhyonjae",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박현재",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "daeyounkimm",
+      "ekah_kim",
+      "hihihaein",
+      "parkhyonjae",
+      "rachelpark_sings"
+    ],
     "venue_id": "ven_ead7b611-beee-4686-87cf-472ad597faff",
     "venue_location_id": "main",
     "datetime": "2026-12-11T13:00:00+00:00",
@@ -4389,9 +4744,36 @@
     "event_key": "v:ven_ead7b611-beee-4686-87cf-472ad597faff|t:2026-12-12T10:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgZj0BIAP8B/",
     "venue_handle": "bourbon_street_kr",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ids": [
+      "c1978e26-4f93-46e2-8772-6bceefa99975",
+      "62b39f74-44a5-40ce-acb3-cf2b21c7fa81"
+    ],
+    "musicians": [
+      {
+        "id": "c1978e26-4f93-46e2-8772-6bceefa99975",
+        "ig_handle": "woonjo_",
+        "name_ko": "조운",
+        "name_en": "Woon Jo",
+        "name_irl": "Woon Jo | 조운",
+        "instruments": []
+      },
+      {
+        "id": "62b39f74-44a5-40ce-acb3-cf2b21c7fa81",
+        "ig_handle": "daeyounkimm",
+        "name_ko": "김대윤",
+        "name_en": "Daeyoun Kim",
+        "name_irl": "Daeyoun Kim 김대윤",
+        "instruments": [
+          "piano",
+          "composer"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "daeyounkimm",
+      "vinnie__kim",
+      "woonjo_"
+    ],
     "venue_id": "ven_ead7b611-beee-4686-87cf-472ad597faff",
     "venue_location_id": "main",
     "datetime": "2026-12-12T10:00:00+00:00",
@@ -4404,17 +4786,17 @@
     ],
     "price": "15,000원",
     "llm_confidence": 1.0,
-    "title": "Kim Dae-yoon Standard Quartet",
+    "title": "Kim Dae-youn Standard Quartet (Vocal Jo Woon)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Kim Dae-yoon Standard Quartet",
+      "title": "Kim Dae-youn Standard Quartet (Vocal Jo Woon)",
       "description": null
     },
     "_search_ko": {
-      "title": "김대윤 스탠다드 퀄텟",
+      "title": "김대윤 스탠다드 퀄텟 (보컬 조운)",
       "description": null
     }
   },
@@ -4984,7 +5366,7 @@
   {
     "id": "evt_20261212_dfc798d7-f9b2-4b38-96df-8e237aa50867",
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-12T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
+    "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
     "venue_handle": "sounddog_jazz",
     "musician_ids": [],
     "musicians": [],
@@ -4999,7 +5381,7 @@
         "time": "20:00"
       }
     ],
-    "price": "20,000원",
+    "price": "30,000원",
     "llm_confidence": 1.0,
     "title": "Minchan Kim Quartet",
     "description": null,
@@ -5279,11 +5661,11 @@
     "date": "2026-12-12",
     "sets": [
       {
-        "label": "1st Set",
+        "label": "1부",
         "time": "21:00"
       },
       {
-        "label": "2nd Set",
+        "label": "2부",
         "time": "22:00"
       }
     ],
@@ -5488,9 +5870,47 @@
     "event_key": "v:ven_ead7b611-beee-4686-87cf-472ad597faff|t:2026-12-12T13:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgZj0BIAP8B/",
     "venue_handle": "bourbon_street_kr",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ids": [
+      "c1c1c573-46bf-4701-a9a3-9f99985eba03",
+      "f785db89-847c-48cd-b533-25cc3c115907",
+      "8ffa0234-cbf6-4713-b9d7-19aeacdff770"
+    ],
+    "musicians": [
+      {
+        "id": "c1c1c573-46bf-4701-a9a3-9f99985eba03",
+        "ig_handle": "oscar_pizzason",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "진재환",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "f785db89-847c-48cd-b533-25cc3c115907",
+        "ig_handle": "smjazz_98",
+        "name_ko": "신명준",
+        "name_en": null,
+        "name_irl": "신명준",
+        "instruments": [
+          "bass"
+        ]
+      },
+      {
+        "id": "8ffa0234-cbf6-4713-b9d7-19aeacdff770",
+        "ig_handle": "mj__azz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정민준",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "kimarimii",
+      "mj__azz",
+      "oscar_pizzason",
+      "smjazz_98"
+    ],
     "venue_id": "ven_ead7b611-beee-4686-87cf-472ad597faff",
     "venue_location_id": "main",
     "datetime": "2026-12-12T13:00:00+00:00",
@@ -5840,10 +6260,23 @@
   {
     "id": "evt_20261213_5cd7175f-447f-4ff4-b61a-0dec6eb5a5cb",
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-13T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
+    "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "fa8433b3-fa3e-478f-b4bb-bb9898e2dfa5"
+    ],
+    "musicians": [
+      {
+        "id": "fa8433b3-fa3e-478f-b4bb-bb9898e2dfa5",
+        "ig_handle": "changmin.jun",
+        "name_ko": "전창민",
+        "name_en": "CHANGMIN JUN",
+        "name_irl": "전창민",
+        "instruments": [
+          "bass"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -6148,7 +6581,7 @@
   {
     "id": "evt_20261214_453e07ae-0932-4113-982b-66894b5ee93e",
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-14T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
+    "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
     "venue_handle": "sounddog_jazz",
     "musician_ids": [],
     "musicians": [],
@@ -6365,7 +6798,7 @@
   {
     "id": "evt_20261215_b7a2a3ec-9fc3-4a69-882e-63edac143117",
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-15T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
+    "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
     "venue_handle": "sounddog_jazz",
     "musician_ids": [],
     "musicians": [],
