@@ -13237,6 +13237,40 @@
     }
   },
   {
+    "id": "evt_20261224_489416c0-0b67-488c-b6de-f88da83ae4c7",
+    "event_key": "v:ven_377ce206-d0d7-48df-8554-aa20be3b45e2|t:2026-12-24T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgoi9U2I0mm/",
+    "venue_handle": "gv_scene",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_377ce206-d0d7-48df-8554-aa20be3b45e2",
+    "venue_location_id": "main",
+    "datetime": "2026-12-24T11:00:00+00:00",
+    "date": "2026-12-24",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Park Sang A Quartet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Park Sang A Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "박상아 퀄텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261224_88e68d6f-863e-4170-99fc-c8514ba22e2e",
     "event_key": "v:ven_dd4baf49-45a9-45ad-b34a-a57a99579303|t:2026-12-24T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/Dfw3wuaTiDL/",
@@ -15338,6 +15372,40 @@
     }
   },
   {
+    "id": "evt_20261225_21225eb3-5f54-42d1-8fd3-1a0d3a188a97",
+    "event_key": "v:ven_377ce206-d0d7-48df-8554-aa20be3b45e2|t:2026-12-25T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgoi9U2I0mm/",
+    "venue_handle": "gv_scene",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_377ce206-d0d7-48df-8554-aa20be3b45e2",
+    "venue_location_id": "main",
+    "datetime": "2026-12-25T11:00:00+00:00",
+    "date": "2026-12-25",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "John and His Good Friends",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "John and His Good Friends",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "존 앤 히스 굿 프렌즈",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261225_505eb6af-d74a-42fb-9270-3dc15874729c",
     "event_key": "v:ven_dd4baf49-45a9-45ad-b34a-a57a99579303|t:2026-12-25T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/Dfw3wuaTiDL/",
@@ -16847,6 +16915,51 @@
     },
     "_search_ko": {
       "title": "러그커터스",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261226_d38b44ba-f2f7-413a-a730-df5de02cac5b",
+    "event_key": "v:ven_377ce206-d0d7-48df-8554-aa20be3b45e2|t:2026-12-26T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgoi9U2I0mm/",
+    "venue_handle": "gv_scene",
+    "musician_ids": [
+      "2daf4785-0de4-4cd2-84d9-deba7fc2627e"
+    ],
+    "musicians": [
+      {
+        "id": "2daf4785-0de4-4cd2-84d9-deba7fc2627e",
+        "ig_handle": "emmet_709",
+        "name_ko": "최은규",
+        "name_en": null,
+        "name_irl": "Choi Eun Gyu",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_377ce206-d0d7-48df-8554-aa20be3b45e2",
+    "venue_location_id": "main",
+    "datetime": "2026-12-26T11:00:00+00:00",
+    "date": "2026-12-26",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Lee Junyoung Quartet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Junyoung Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이준영 퀄텟",
       "description": null
     }
   },
