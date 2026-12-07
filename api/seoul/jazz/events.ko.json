@@ -6503,8 +6503,19 @@
     "event_key": "v:ven_3a15e2e0-a635-46d1-ba03-722f8c184a39|t:2026-12-14T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgGmuEazlrY/",
     "venue_handle": "jazzclub_janus",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "1ebdeff2-97c2-4f27-bf7b-fe9c2381df8c"
+    ],
+    "musicians": [
+      {
+        "id": "1ebdeff2-97c2-4f27-bf7b-fe9c2381df8c",
+        "ig_handle": "yoyihuri",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "조광현",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_3a15e2e0-a635-46d1-ba03-722f8c184a39",
     "venue_location_id": "main",
@@ -6518,17 +6529,17 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "매일 노넷",
+    "title": "매일 노넷 (보컬 김민희)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Maeil Nonet",
+      "title": "Maeil Nonet (Vocal Kim Min-hee)",
       "description": null
     },
     "_search_ko": {
-      "title": "매일 노넷",
+      "title": "매일 노넷 (보컬 김민희)",
       "description": null
     }
   },
@@ -6720,7 +6731,7 @@
         "time": "20:00"
       }
     ],
-    "price": null,
+    "price": "30,000원",
     "llm_confidence": 1.0,
     "title": "더 하모닉스 (박종성 X 브랜든 최)",
     "description": null,
@@ -8020,17 +8031,17 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "서울 재즈 빅밴드",
+    "title": "서울 재즈 빅밴드 (게스트 김일진)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Seoul Jazz Big Band",
+      "title": "Seoul Jazz Big Band (Guest Kim Il-jin)",
       "description": null
     },
     "_search_ko": {
-      "title": "서울 재즈 빅밴드",
+      "title": "서울 재즈 빅밴드 (게스트 김일진)",
       "description": null
     }
   },
@@ -9808,17 +9819,17 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "재즈파크 빅밴드 (말로)",
+    "title": "재즈파크 빅밴드 (보컬 말로)",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Jazz Park Big Band (Malo)",
+      "title": "Jazz Park Big Band (Vocal Malo)",
       "description": null
     },
     "_search_ko": {
-      "title": "재즈파크 빅밴드 (말로)",
+      "title": "재즈파크 빅밴드 (보컬 말로)",
       "description": null
     }
   },
