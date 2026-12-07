@@ -3022,6 +3022,57 @@
     }
   },
   {
+    "id": "evt_20261211_370e126f-941a-4d65-8cca-17c7648bbb98",
+    "event_key": "v:ven_00154ae3-5759-4757-9cca-27ee30b74d49|t:2026-12-11T12:20:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgl-5LbRpb5/",
+    "venue_handle": "milestones_jazz",
+    "musician_ids": [
+      "523c4323-ff66-4d7e-a6f8-83d6bc2e1ade"
+    ],
+    "musicians": [
+      {
+        "id": "523c4323-ff66-4d7e-a6f8-83d6bc2e1ade",
+        "ig_handle": "dkguitar",
+        "name_ko": "황대귀",
+        "name_en": null,
+        "name_irl": "황대귀",
+        "instruments": [
+          "guitar"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_00154ae3-5759-4757-9cca-27ee30b74d49",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T11:00:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:20"
+      }
+    ],
+    "price": "예매 11,000원 / 현매 15,000원",
+    "llm_confidence": 1.0,
+    "title": "황대귀 트리오",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Hwang Daegwi Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "황대귀 트리오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261211_feb83a78-7f94-4fc1-8ca9-dad39a6d6de1",
     "event_key": "v:ven_f5f2ad22-e8e1-47c6-b7ad-32c32618c298|t:2026-12-11T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Dgn_EmYn2R_/",
@@ -3400,53 +3451,6 @@
     },
     "_search_ko": {
       "title": "트리오 올가니즘",
-      "description": null
-    }
-  },
-  {
-    "id": "evt_20261211_370e126f-941a-4d65-8cca-17c7648bbb98",
-    "event_key": "v:ven_00154ae3-5759-4757-9cca-27ee30b74d49|t:2026-12-11T12:20:00+00:00",
-    "source_url": "https://www.instagram.com/p/Dgl-5LbRpb5/",
-    "venue_handle": "milestones_jazz",
-    "musician_ids": [
-      "523c4323-ff66-4d7e-a6f8-83d6bc2e1ade"
-    ],
-    "musicians": [
-      {
-        "id": "523c4323-ff66-4d7e-a6f8-83d6bc2e1ade",
-        "ig_handle": "dkguitar",
-        "name_ko": "황대귀",
-        "name_en": null,
-        "name_irl": "황대귀",
-        "instruments": [
-          "guitar"
-        ]
-      }
-    ],
-    "musician_ig_handles": [],
-    "venue_id": "ven_00154ae3-5759-4757-9cca-27ee30b74d49",
-    "venue_location_id": "main",
-    "datetime": "2026-12-11T12:20:00+00:00",
-    "date": "2026-12-11",
-    "sets": [
-      {
-        "label": "2부",
-        "time": "21:20"
-      }
-    ],
-    "price": "예매 11,000원 / 현매 15,000원",
-    "llm_confidence": 1.0,
-    "title": "황대귀 트리오",
-    "description": null,
-    "ticket_link": null,
-    "age_limit": null,
-    "genres": null,
-    "_search_en": {
-      "title": "Hwang Daegwi Trio",
-      "description": null
-    },
-    "_search_ko": {
-      "title": "황대귀 트리오",
       "description": null
     }
   },
@@ -5096,6 +5100,40 @@
     },
     "_search_ko": {
       "title": "홍지형 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261212_262fa5d9-e643-4f86-9bea-cd8baa9000ec",
+    "event_key": "v:ven_cf0cbcc1-8a48-4494-9772-faba6817a91a|t:2026-12-12T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgpJiprTMoz/",
+    "venue_handle": "yellow___taxi",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_cf0cbcc1-8a48-4494-9772-faba6817a91a",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T11:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "예매 20,000원 / 현매 22,000원",
+    "llm_confidence": 1.0,
+    "title": "올드패션",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Old Fashion",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "올드패션",
       "description": null
     }
   },
