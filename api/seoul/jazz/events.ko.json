@@ -1613,8 +1613,30 @@
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-10T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
     "venue_handle": "pdpdclub",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "3f452ba1-1121-4f77-9cd5-c34420c4b7c8",
+      "dd41578a-dce5-486d-8282-a907fb908714"
+    ],
+    "musicians": [
+      {
+        "id": "3f452ba1-1121-4f77-9cd5-c34420c4b7c8",
+        "ig_handle": "mattbaepiano",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Matthew Bae",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "dd41578a-dce5-486d-8282-a907fb908714",
+        "ig_handle": "kyu_patitucci",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "서규성",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
     "venue_location_id": "main",
@@ -1622,11 +1644,15 @@
     "date": "2026-12-10",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
       }
     ],
-    "price": null,
+    "price": "20,000원",
     "llm_confidence": 1.0,
     "title": "매튜 배 트리오",
     "description": null,
@@ -2778,8 +2804,21 @@
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-11T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
     "venue_handle": "pdpdclub",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "82ceb4b4-3dfe-436c-917b-bba9b7ac3d9c"
+    ],
+    "musicians": [
+      {
+        "id": "82ceb4b4-3dfe-436c-917b-bba9b7ac3d9c",
+        "ig_handle": "swing_or_nothing",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "송준혁",
+        "instruments": [
+          "bass"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
     "venue_location_id": "main",
@@ -2787,11 +2826,15 @@
     "date": "2026-12-11",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
       }
     ],
-    "price": null,
+    "price": "20,000원",
     "llm_confidence": 1.0,
     "title": "김순영 재즈탭 밴드",
     "description": null,
@@ -2799,7 +2842,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Kim Soon young Jazz Tap Band",
+      "title": "Kim Soon Young Jazz Tap Band",
       "description": null
     },
     "_search_ko": {
@@ -3535,6 +3578,81 @@
     }
   },
   {
+    "id": "evt_20261211_6dab950c-d81f-4395-81be-fc69ada7744c",
+    "event_key": "v:ven_10e36def-592b-447e-a571-ca96975b6e87|t:2026-12-11T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgpqLS3Ey5z/",
+    "venue_handle": "jazzlounge_official",
+    "musician_ids": [
+      "3f452ba1-1121-4f77-9cd5-c34420c4b7c8",
+      "960ff8a9-7ac6-43b7-8e56-cbf48bc4542f",
+      "68ba4753-be48-4292-ac08-e9bebe852288"
+    ],
+    "musicians": [
+      {
+        "id": "3f452ba1-1121-4f77-9cd5-c34420c4b7c8",
+        "ig_handle": "mattbaepiano",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Matthew Bae",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "960ff8a9-7ac6-43b7-8e56-cbf48bc4542f",
+        "ig_handle": "troychunmusic",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "토리춘",
+        "instruments": [
+          "bass"
+        ]
+      },
+      {
+        "id": "68ba4753-be48-4292-ac08-e9bebe852288",
+        "ig_handle": "brownbeatj",
+        "name_ko": "김정우",
+        "name_en": "Jeongwoo Kim",
+        "name_irl": "김정우 Jeongwoo Kim",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "brownbeatj",
+      "mattbaepiano",
+      "troychunmusic"
+    ],
+    "venue_id": "ven_10e36def-592b-447e-a571-ca96975b6e87",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T11:00:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
+      }
+    ],
+    "price": "13,000원",
+    "llm_confidence": 1.0,
+    "title": "매튜 배 트리오",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Matthew Bae Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "매튜 배 트리오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261211_add65c2c-ea14-4243-ab19-7c1d1341d36c",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-11T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -4176,8 +4294,21 @@
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-12T05:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
     "venue_handle": "pdpdclub",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "6403cff5-0c2f-4ab5-afce-cebbc492b51b"
+    ],
+    "musicians": [
+      {
+        "id": "6403cff5-0c2f-4ab5-afce-cebbc492b51b",
+        "ig_handle": "hodddang",
+        "name_ko": "유호정",
+        "name_en": null,
+        "name_irl": "유호정",
+        "instruments": [
+          "violin"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
     "venue_location_id": "main",
@@ -4189,7 +4320,7 @@
         "time": "14:00"
       }
     ],
-    "price": null,
+    "price": "15,000원",
     "llm_confidence": 1.0,
     "title": "로스 비아헤로스",
     "description": null,
@@ -5056,8 +5187,21 @@
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-12T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
     "venue_handle": "pdpdclub",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "a7a99ccf-3b5e-45e6-b76d-3798ac130d6d"
+    ],
+    "musicians": [
+      {
+        "id": "a7a99ccf-3b5e-45e6-b76d-3798ac130d6d",
+        "ig_handle": "sungjae_drums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정성재",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
     "venue_location_id": "main",
@@ -5065,11 +5209,15 @@
     "date": "2026-12-12",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
       }
     ],
-    "price": null,
+    "price": "20,000원",
     "llm_confidence": 1.0,
     "title": "이종원 밴드",
     "description": null,
@@ -5077,7 +5225,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Lee Jong won Band",
+      "title": "Lee Jong Won Band",
       "description": null
     },
     "_search_ko": {
@@ -5680,6 +5828,82 @@
     },
     "_search_ko": {
       "title": "다은 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261212_ea305903-e698-4f1a-8e69-64e17bf4bcfc",
+    "event_key": "v:ven_10e36def-592b-447e-a571-ca96975b6e87|t:2026-12-12T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgprPZBk9Z6/",
+    "venue_handle": "jazzlounge_official",
+    "musician_ids": [
+      "188ee4d9-a133-4d28-9995-0e004ba8fc20",
+      "698fc8fd-9184-4eaa-b38f-00b15e5faf58",
+      "e8c49161-d728-477c-9655-fd5068c5a8bf"
+    ],
+    "musicians": [
+      {
+        "id": "188ee4d9-a133-4d28-9995-0e004ba8fc20",
+        "ig_handle": "j.hwang.piano",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "황지혜",
+        "instruments": [
+          "piano"
+        ]
+      },
+      {
+        "id": "698fc8fd-9184-4eaa-b38f-00b15e5faf58",
+        "ig_handle": "koptbass",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": null,
+        "instruments": [
+          "bass",
+          "violin"
+        ]
+      },
+      {
+        "id": "e8c49161-d728-477c-9655-fd5068c5a8bf",
+        "ig_handle": "dr.simon11",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "SeungHyeon Lee",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "dr.simon11",
+      "j.hwang.piano",
+      "koptbass"
+    ],
+    "venue_id": "ven_10e36def-592b-447e-a571-ca96975b6e87",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T11:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
+      }
+    ],
+    "price": "13,000원",
+    "llm_confidence": 1.0,
+    "title": "황지혜 트리오",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jihye Hwang Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "황지혜 트리오",
       "description": null
     }
   },
@@ -6342,8 +6566,37 @@
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-13T10:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
     "venue_handle": "pdpdclub",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "787134aa-cb46-4f25-8498-40ce4b391668",
+      "d719555c-9d72-49b3-af26-e4651af8a481",
+      "4437c793-9307-415d-a0eb-2f9a34c7f01b"
+    ],
+    "musicians": [
+      {
+        "id": "787134aa-cb46-4f25-8498-40ce4b391668",
+        "ig_handle": "basspark_",
+        "name_ko": "박엽",
+        "name_en": null,
+        "name_irl": "박엽",
+        "instruments": []
+      },
+      {
+        "id": "d719555c-9d72-49b3-af26-e4651af8a481",
+        "ig_handle": "guitardang_",
+        "name_ko": "김강당",
+        "name_en": null,
+        "name_irl": "김강당",
+        "instruments": []
+      },
+      {
+        "id": "4437c793-9307-415d-a0eb-2f9a34c7f01b",
+        "ig_handle": "kho_geon",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "고건",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028",
     "venue_location_id": "main",
@@ -6351,11 +6604,15 @@
     "date": "2026-12-13",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "19:00"
+      },
+      {
+        "label": "2부",
+        "time": "20:00"
       }
     ],
-    "price": null,
+    "price": "20,000원",
     "llm_confidence": 1.0,
     "title": "헬로, 미스터 브라운!",
     "description": null,
