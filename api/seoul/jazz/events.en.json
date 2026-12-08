@@ -142,7 +142,7 @@
     "date": "2026-12-07",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
       }
     ],
@@ -571,8 +571,30 @@
     "event_key": "v:ven_261cfce1-6c1b-42aa-82a5-74959e6023fb|t:2026-12-08T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgNWWNckkxM/",
     "venue_handle": "jazzclub_bluehour",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
+      "be13ae0e-843a-4f21-ba99-3c7aeb74c62a"
+    ],
+    "musicians": [
+      {
+        "id": "25247c29-8df4-47d9-b0fa-36ba1e05c98c",
+        "ig_handle": "paulkirby8547",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "Paul Kirby",
+        "instruments": []
+      },
+      {
+        "id": "be13ae0e-843a-4f21-ba99-3c7aeb74c62a",
+        "ig_handle": "weplayjazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김지석",
+        "instruments": [
+          "saxophone"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_261cfce1-6c1b-42aa-82a5-74959e6023fb",
     "venue_location_id": "main",
@@ -580,7 +602,7 @@
     "date": "2026-12-08",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "20:00"
       }
     ],
@@ -596,7 +618,7 @@
       "description": null
     },
     "_search_ko": {
-      "title": "비에른 솔리 퀄텟",
+      "title": "비요른 솔리 퀄텟",
       "description": null
     }
   },
@@ -919,13 +941,13 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "Youngjun Oh Trio",
+    "title": "Oh Young-jun Trio",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Youngjun Oh Trio",
+      "title": "Oh Young-jun Trio",
       "description": null
     },
     "_search_ko": {
@@ -5360,7 +5382,7 @@
   {
     "id": "evt_20261212_3a4ff424-0cef-4bc6-8ff5-08f1ca515550",
     "event_key": "v:ven_eb2df351-85f3-4578-bc5b-9fcd05222571|t:2026-12-12T11:00:00+00:00",
-    "source_url": "https://www.instagram.com/reel/DgSX_eGKdNW/",
+    "source_url": "https://www.instagram.com/reel/DgpXMRNzWoX/",
     "venue_handle": "bar_tican",
     "musician_ids": [],
     "musicians": [],
@@ -6247,13 +6269,13 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "Namyeol Cho Quintet",
+    "title": "Cho Nam-yeol Quintet",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Namyeol Cho Quintet",
+      "title": "Cho Nam-yeol Quintet",
       "description": null
     },
     "_search_ko": {
@@ -7492,6 +7514,53 @@
     }
   },
   {
+    "id": "evt_20261214_65b7bf4b-fa60-49f9-8f06-3480f23844ca",
+    "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-14T11:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgoZFJrmpnC/",
+    "venue_handle": "chunnyun.jazz",
+    "musician_ids": [
+      "e7aaec38-9e27-48c2-8728-2a69e5cd17b6"
+    ],
+    "musicians": [
+      {
+        "id": "e7aaec38-9e27-48c2-8728-2a69e5cd17b6",
+        "ig_handle": "haein_jazz",
+        "name_ko": "조해인",
+        "name_en": null,
+        "name_irl": "조해인",
+        "instruments": [
+          "vocals"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
+    "venue_location_id": "main",
+    "datetime": "2026-12-14T11:30:00+00:00",
+    "date": "2026-12-14",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:30"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Jo Haein Quartet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jo Haein Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "조해인 퀄텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261215_77dd6d3a-f41f-4fb7-8f72-f2889d84c791",
     "event_key": "v:ven_d2db5864-acba-448c-9d21-709d923f5ff4|t:2026-12-15T10:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgL8RWIpC6S/",
@@ -7705,6 +7774,40 @@
     },
     "_search_ko": {
       "title": "유키 후타미 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261215_3b5e51ab-ddc7-4ca4-9e0c-4ed7ac038a0c",
+    "event_key": "v:ven_0bb609fe-50dc-4752-9d9f-a339c3957fad|t:2026-12-15T11:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgq9wvaGjVR/",
+    "venue_handle": "chunnyun.jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_0bb609fe-50dc-4752-9d9f-a339c3957fad",
+    "venue_location_id": "main",
+    "datetime": "2026-12-15T11:30:00+00:00",
+    "date": "2026-12-15",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:30"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Singgeontang Project",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Singgeontang Project",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "싱건탕 프로젝트",
       "description": null
     }
   },
