@@ -913,17 +913,17 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "Bjorn Solli Quartet",
+    "title": "Bjorn Solli Band",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Bjorn Solli Quartet",
+      "title": "Bjorn Solli Band",
       "description": null
     },
     "_search_ko": {
-      "title": "비외른 솔리 퀄텟",
+      "title": "비에른 솔리 밴드",
       "description": null
     }
   },
@@ -8934,6 +8934,63 @@
     }
   },
   {
+    "id": "evt_20261218_2256a9aa-a673-47de-bbcf-2d0f459a9fcf",
+    "event_key": "v:ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0|t:2026-12-18T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgr8P1gkc1i/",
+    "venue_handle": "jazzclub_evans",
+    "musician_ids": [
+      "fcdc9255-c642-4c40-8b99-e403098ffb85",
+      "d8ec1d9e-2576-490a-842c-84712c6b27b8"
+    ],
+    "musicians": [
+      {
+        "id": "fcdc9255-c642-4c40-8b99-e403098ffb85",
+        "ig_handle": "momints_notice",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "민홍기",
+        "instruments": []
+      },
+      {
+        "id": "d8ec1d9e-2576-490a-842c-84712c6b27b8",
+        "ig_handle": "jhyundrums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김종현",
+        "instruments": [
+          "drums",
+          "composer"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0",
+    "venue_location_id": "main",
+    "datetime": "2026-12-18T11:00:00+00:00",
+    "date": "2026-12-18",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Jazz People Rising Star Band",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jazz People Rising Star Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "재즈피플 라이징스타 밴드",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261218_aeecf216-4926-45d1-8aa8-19b88f409648",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-18T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -15303,6 +15360,40 @@
     }
   },
   {
+    "id": "evt_20261225_f9afa45c-851b-465b-8342-667790120b19",
+    "event_key": "v:ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0|t:2026-12-25T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgr8P1gkc1i/",
+    "venue_handle": "jazzclub_evans",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0",
+    "venue_location_id": "main",
+    "datetime": "2026-12-25T11:00:00+00:00",
+    "date": "2026-12-25",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "NIBUY",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "NIBUY",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "NIBUY",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261225_505eb6af-d74a-42fb-9270-3dc15874729c",
     "event_key": "v:ven_dd4baf49-45a9-45ad-b34a-a57a99579303|t:2026-12-25T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/Dfw3wuaTiDL/",
@@ -18939,6 +19030,40 @@
     },
     "_search_ko": {
       "title": "윤혜진과 브라더스",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261231_52bd5720-d936-45e3-b55d-33fbb4a85b55",
+    "event_key": "v:ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0|t:2026-12-31T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgr8P1gkc1i/",
+    "venue_handle": "jazzclub_evans",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0",
+    "venue_location_id": "main",
+    "datetime": "2026-12-31T11:00:00+00:00",
+    "date": "2026-12-31",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "ZEROWHO UNIVERSE",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "ZEROWHO UNIVERSE",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "제로후 유니버스",
       "description": null
     }
   },
