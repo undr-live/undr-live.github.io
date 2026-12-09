@@ -58,6 +58,79 @@
     }
   },
   {
+    "id": "evt_20261209_7fd840bd-229b-406e-b0f9-b2cf6eb58044",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-09T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgtmj3llsIk/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "fedb5b9f-8bdf-493c-96d0-95767c9dfd5b",
+      "c80aea1a-fbde-476b-8c7f-79e6cb4bd031",
+      "f15ed01f-19be-48bd-aba0-e36ca138272c"
+    ],
+    "musicians": [
+      {
+        "id": "fedb5b9f-8bdf-493c-96d0-95767c9dfd5b",
+        "ig_handle": "__suno_kim__",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김선호",
+        "instruments": [
+          "drums",
+          "vocals"
+        ]
+      },
+      {
+        "id": "c80aea1a-fbde-476b-8c7f-79e6cb4bd031",
+        "ig_handle": "psyoouung",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박성영",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "f15ed01f-19be-48bd-aba0-e36ca138272c",
+        "ig_handle": "parkhyonjae",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박현재",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "__suno_kim__",
+      "keyseyun",
+      "parkhyonjae",
+      "psyooouung"
+    ],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-09T10:00:00+00:00",
+    "date": "2026-12-09",
+    "sets": [
+      {
+        "label": null,
+        "time": "19:00"
+      }
+    ],
+    "price": "무료입장 (후불페이)",
+    "llm_confidence": 1.0,
+    "title": "Kim Sun Ho Quartet",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Kim Sun Ho Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "김선호 퀄텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261209_0a7b2cdb-dd5f-4e37-b961-5283294df3d0",
     "event_key": "v:ven_d2db5864-acba-448c-9d21-709d923f5ff4|t:2026-12-09T10:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgL8RWIpC6S/",
@@ -126,6 +199,44 @@
     },
     "_search_ko": {
       "title": "이민우 밴드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261209_47a715c2-539b-43fe-a384-9de352cf3498",
+    "event_key": "v:ven_7167b93f-4221-49e3-8463-fd56b8a5e576|t:2026-12-09T10:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgtZ0jkk5Fa/",
+    "venue_handle": "_jam_lounge",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7167b93f-4221-49e3-8463-fd56b8a5e576",
+    "venue_location_id": "main",
+    "datetime": "2026-12-09T10:30:00+00:00",
+    "date": "2026-12-09",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "19:30"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Yoon Ik-hyung Trio",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yoon Ik-hyung Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "윤익형 트리오",
       "description": null
     }
   },
@@ -951,6 +1062,56 @@
     },
     "_search_ko": {
       "title": "김정래 스탠다드 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261209_e977facd-51ca-437b-8d92-33ef8436c8fc",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-09T12:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgtmj3llsIk/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "fedb5b9f-8bdf-493c-96d0-95767c9dfd5b"
+    ],
+    "musicians": [
+      {
+        "id": "fedb5b9f-8bdf-493c-96d0-95767c9dfd5b",
+        "ig_handle": "__suno_kim__",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김선호",
+        "instruments": [
+          "drums",
+          "vocals"
+        ]
+      }
+    ],
+    "musician_ig_handles": [
+      "__suno_kim__"
+    ],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-09T12:00:00+00:00",
+    "date": "2026-12-09",
+    "sets": [
+      {
+        "label": null,
+        "time": "21:00"
+      }
+    ],
+    "price": "무료입장 (후불페이)",
+    "llm_confidence": 1.0,
+    "title": "Um Ki Eung Trial Band",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Um Ki Eung Trial Band",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "엄기응 트라이얼 밴드",
       "description": null
     }
   },
