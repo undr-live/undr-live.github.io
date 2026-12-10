@@ -5067,8 +5067,28 @@
     "event_key": "v:ven_8509b810-2851-4244-912e-9443efb8bafa|t:2026-12-12T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgWW5EWPiIB/",
     "venue_handle": "laidback2019",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "33d89c52-68b0-4d74-9014-30d28c61fcb7",
+      "1ab36ad4-0a95-48b1-ab6e-0e10d2e6d25a"
+    ],
+    "musicians": [
+      {
+        "id": "33d89c52-68b0-4d74-9014-30d28c61fcb7",
+        "ig_handle": "dooble_bass",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "두근현",
+        "instruments": []
+      },
+      {
+        "id": "1ab36ad4-0a95-48b1-ab6e-0e10d2e6d25a",
+        "ig_handle": "yun_jazz",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김윤재",
+        "instruments": []
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_8509b810-2851-4244-912e-9443efb8bafa",
     "venue_location_id": "main",
