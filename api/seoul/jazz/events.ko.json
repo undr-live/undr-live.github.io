@@ -1,5 +1,102 @@
 [
   {
+    "id": "evt_20261210_940acaf1-4f67-43b0-9fb9-fb4838a66d06",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-10T10:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgwA9Vkk21j/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "4ec5efa9-8e0f-447d-81bf-8d309ccf8103",
+      "fc2bc19c-5d68-4e6c-b3cc-3b6b1061b536"
+    ],
+    "musicians": [
+      {
+        "id": "4ec5efa9-8e0f-447d-81bf-8d309ccf8103",
+        "ig_handle": "tp.heim",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "최 준기",
+        "instruments": []
+      },
+      {
+        "id": "fc2bc19c-5d68-4e6c-b3cc-3b6b1061b536",
+        "ig_handle": "_jazzosopher",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "함태주",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "_jazzosopher",
+      "fender_owner",
+      "seungyeon2i",
+      "tp.heim"
+    ],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-10T10:00:00+00:00",
+    "date": "2026-12-10",
+    "sets": [
+      {
+        "label": null,
+        "time": "19:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "전형민 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Hyungmin Jeon Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "전형민 퀄텟",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261210_8b6dc559-3373-4677-aec2-f9b422c620c0",
+    "event_key": "v:ven_7167b93f-4221-49e3-8463-fd56b8a5e576|t:2026-12-10T10:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgv-il_Af0r/",
+    "venue_handle": "_jam_lounge",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7167b93f-4221-49e3-8463-fd56b8a5e576",
+    "venue_location_id": "main",
+    "datetime": "2026-12-10T10:30:00+00:00",
+    "date": "2026-12-10",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "19:30"
+      },
+      {
+        "label": "2부",
+        "time": "21:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "이한진 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Lee Han Jin Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이한진 퀄텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261210_daf9f09c-28a9-4050-8830-67b620b36b22",
     "event_key": "v:ven_76a4beb3-ee71-4d59-bb60-f88ace2ad028|t:2026-12-10T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Df8pOo5CgRv/",
@@ -892,6 +989,64 @@
     },
     "_search_ko": {
       "title": "임다은 듀오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261210_0b76fa63-c278-4605-901c-2527247cf787",
+    "event_key": "v:ven_7867b25f-5188-4cab-b243-417ae9048247|t:2026-12-10T12:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgwA9Vkk21j/",
+    "venue_handle": "boogiewoogieseoul",
+    "musician_ids": [
+      "8d6b9cac-5bd1-4d34-aed7-93d431382a24",
+      "4ad1790f-4457-4261-94d0-ef1f8d5008c9"
+    ],
+    "musicians": [
+      {
+        "id": "8d6b9cac-5bd1-4d34-aed7-93d431382a24",
+        "ig_handle": "lester_yoo",
+        "name_ko": "유택언",
+        "name_en": null,
+        "name_irl": "유택언",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "4ad1790f-4457-4261-94d0-ef1f8d5008c9",
+        "ig_handle": "wooyeonjeong",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정우연",
+        "instruments": [
+          "piano"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_7867b25f-5188-4cab-b243-417ae9048247",
+    "venue_location_id": "main",
+    "datetime": "2026-12-10T12:00:00+00:00",
+    "date": "2026-12-10",
+    "sets": [
+      {
+        "label": null,
+        "time": "21:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "유택언 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Taekeon Yoo Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "유택언 퀄텟",
       "description": null
     }
   },
