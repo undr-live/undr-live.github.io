@@ -2286,6 +2286,44 @@
     }
   },
   {
+    "id": "evt_20261211_9db9db7d-71aa-4513-baf2-27152907413a",
+    "event_key": "v:ven_4d03e35d-51cd-4d54-b557-de37066bcffc|t:2026-12-11T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgwuO12BYtQ/",
+    "venue_handle": "yeonnam5701",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_4d03e35d-51cd-4d54-b557-de37066bcffc",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T11:00:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": "1부",
+        "time": "20:00"
+      },
+      {
+        "label": "2부",
+        "time": "21:15"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Sina Trio",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Sina Trio",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "시나 트리오",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261211_add65c2c-ea14-4243-ab19-7c1d1341d36c",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-11T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -2305,17 +2343,17 @@
     ],
     "price": null,
     "llm_confidence": 1.0,
-    "title": "Lim Da-woon Trio",
+    "title": "Lim Da-eun Trio",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Lim Da-woon Trio",
+      "title": "Lim Da-eun Trio",
       "description": null
     },
     "_search_ko": {
-      "title": "임다운 트리오",
+      "title": "임다은 트리오",
       "description": null
     }
   },
@@ -4557,6 +4595,53 @@
     },
     "_search_ko": {
       "title": "황지혜 트리오",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261212_8b6e90d1-ae68-4ace-acfc-e6a7bfdd2926",
+    "event_key": "v:ven_4d03e35d-51cd-4d54-b557-de37066bcffc|t:2026-12-12T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/reel/DgwwAsoBkkV/",
+    "venue_handle": "yeonnam5701",
+    "musician_ids": [
+      "54d74c06-9bf9-4197-a169-129f9f5e8b63"
+    ],
+    "musicians": [
+      {
+        "id": "54d74c06-9bf9-4197-a169-129f9f5e8b63",
+        "ig_handle": "stormyjazzflute",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이규재",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "stormyjazzflute"
+    ],
+    "venue_id": "ven_4d03e35d-51cd-4d54-b557-de37066bcffc",
+    "venue_location_id": "main",
+    "datetime": "2026-12-12T11:00:00+00:00",
+    "date": "2026-12-12",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "Kyujae Lee Latin Jazz",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Kyujae Lee Latin Jazz",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이규재 라틴재즈",
       "description": null
     }
   },
