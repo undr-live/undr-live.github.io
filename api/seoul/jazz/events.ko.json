@@ -1752,17 +1752,17 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "이미영 슈퍼 트리오",
+    "title": "이미영 수퍼 트리오",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Mi Young Lee Super Trio",
+      "title": "Miyoung Lee Super Trio",
       "description": null
     },
     "_search_ko": {
-      "title": "이미영 슈퍼 트리오",
+      "title": "이미영 수퍼 트리오",
       "description": null
     }
   },
@@ -2324,6 +2324,57 @@
     }
   },
   {
+    "id": "evt_20261211_2978ec8a-49a6-46dd-babe-4c996cf3970c",
+    "event_key": "v:ven_269ddfb9-0de3-43b7-8845-98b29d7c6077|t:2026-12-11T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgycRRWk5JV/",
+    "venue_handle": "subriot_hbc",
+    "musician_ids": [
+      "05b6b9f7-0290-4b18-bb41-8131f91b0477"
+    ],
+    "musicians": [
+      {
+        "id": "05b6b9f7-0290-4b18-bb41-8131f91b0477",
+        "ig_handle": "seojinbass_",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "이서진",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "jazz._hong.01",
+      "osoz.y",
+      "seojinbassist",
+      "trombone_seungbin.jung",
+      "ycbient"
+    ],
+    "venue_id": "ven_269ddfb9-0de3-43b7-8845-98b29d7c6077",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T11:00:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "무료입장 + 후불페이",
+    "llm_confidence": 1.0,
+    "title": "정승빈 퀸텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Seungbin Jung Quintet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "정승빈 퀸텟",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261211_add65c2c-ea14-4243-ab19-7c1d1341d36c",
     "event_key": "v:ven_1a1f9db0-7249-44d1-8ed8-49a53d0828e1|t:2026-12-11T11:30:00+00:00",
     "source_url": "https://www.instagram.com/reel/Df_Mw3qOnu9/",
@@ -2362,9 +2413,24 @@
     "event_key": "v:ven_dd4baf49-45a9-45ad-b34a-a57a99579303|t:2026-12-11T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgAWjuHD5zR/",
     "venue_handle": "dido_jazz_lounge",
-    "musician_ids": [],
-    "musicians": [],
-    "musician_ig_handles": [],
+    "musician_ids": [
+      "0cf2a1ee-1d07-4336-aac9-60992aed9a16"
+    ],
+    "musicians": [
+      {
+        "id": "0cf2a1ee-1d07-4336-aac9-60992aed9a16",
+        "ig_handle": "h_0zl",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정현우",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "bassheon",
+      "h_0zl",
+      "kth830"
+    ],
     "venue_id": "ven_dd4baf49-45a9-45ad-b34a-a57a99579303",
     "venue_location_id": "main",
     "datetime": "2026-12-11T11:30:00+00:00",
@@ -2383,7 +2449,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Jeong Hyeon-woo Trio",
+      "title": "Jung Hyun Woo Trio",
       "description": null
     },
     "_search_ko": {
@@ -2870,6 +2936,65 @@
     },
     "_search_ko": {
       "title": "레이첼 몽드",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261211_b6144509-ecf3-4876-b880-26c4f074ce09",
+    "event_key": "v:ven_269ddfb9-0de3-43b7-8845-98b29d7c6077|t:2026-12-11T13:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgycRRWk5JV/",
+    "venue_handle": "subriot_hbc",
+    "musician_ids": [
+      "175891bb-daf1-4e6c-b6f7-a952d214deee",
+      "10efb012-1c92-4e67-b420-ea305a809071"
+    ],
+    "musicians": [
+      {
+        "id": "175891bb-daf1-4e6c-b6f7-a952d214deee",
+        "ig_handle": "retro.0524",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "YE+Ah!(이예녹)",
+        "instruments": []
+      },
+      {
+        "id": "10efb012-1c92-4e67-b420-ea305a809071",
+        "ig_handle": "guitarae0420",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김정래",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [
+      "guitarae0420",
+      "jeongmin_yeo_jazz",
+      "retro.0524",
+      "yenykimpiano"
+    ],
+    "venue_id": "ven_269ddfb9-0de3-43b7-8845-98b29d7c6077",
+    "venue_location_id": "main",
+    "datetime": "2026-12-11T13:00:00+00:00",
+    "date": "2026-12-11",
+    "sets": [
+      {
+        "label": null,
+        "time": "22:00"
+      }
+    ],
+    "price": "무료입장 + 후불페이",
+    "llm_confidence": 1.0,
+    "title": "예아 퀄텟",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "YE+AH! Quartet",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "예아 퀄텟",
       "description": null
     }
   },
@@ -6200,8 +6325,42 @@
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-14T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Dgh2kEOkicQ/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "8d6b9cac-5bd1-4d34-aed7-93d431382a24",
+      "8b3e9011-9c18-4e73-9208-877fc9f2877b",
+      "d8ec1d9e-2576-490a-842c-84712c6b27b8"
+    ],
+    "musicians": [
+      {
+        "id": "8d6b9cac-5bd1-4d34-aed7-93d431382a24",
+        "ig_handle": "lester_yoo",
+        "name_ko": "유택언",
+        "name_en": null,
+        "name_irl": "유택언",
+        "instruments": [
+          "saxophone"
+        ]
+      },
+      {
+        "id": "8b3e9011-9c18-4e73-9208-877fc9f2877b",
+        "ig_handle": "qjawns005",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김범준",
+        "instruments": []
+      },
+      {
+        "id": "d8ec1d9e-2576-490a-842c-84712c6b27b8",
+        "ig_handle": "jhyundrums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김종현",
+        "instruments": [
+          "drums",
+          "composer"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -6215,17 +6374,17 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "서래굴러스",
+    "title": "서래쿨러스",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Seoraegulous",
+      "title": "Seorae Coolers",
       "description": null
     },
     "_search_ko": {
-      "title": "서래굴러스",
+      "title": "서래쿨러스",
       "description": null
     }
   },
@@ -6281,8 +6440,21 @@
     "event_key": "v:ven_d2db5864-acba-448c-9d21-709d923f5ff4|t:2026-12-15T10:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgL8RWIpC6S/",
     "venue_handle": "edls_official",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "6403cff5-0c2f-4ab5-afce-cebbc492b51b"
+    ],
+    "musicians": [
+      {
+        "id": "6403cff5-0c2f-4ab5-afce-cebbc492b51b",
+        "ig_handle": "hodddang",
+        "name_ko": "유호정",
+        "name_en": null,
+        "name_irl": "유호정",
+        "instruments": [
+          "violin"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_d2db5864-acba-448c-9d21-709d923f5ff4",
     "venue_location_id": "main",
@@ -6477,7 +6649,7 @@
         "time": "20:00"
       }
     ],
-    "price": "20,000원",
+    "price": "30,000원",
     "llm_confidence": 1.0,
     "title": "유키 후타미 트리오",
     "description": null,
@@ -7278,8 +7450,33 @@
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-17T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "fa8433b3-fa3e-478f-b4bb-bb9898e2dfa5",
+      "d8ec1d9e-2576-490a-842c-84712c6b27b8"
+    ],
+    "musicians": [
+      {
+        "id": "fa8433b3-fa3e-478f-b4bb-bb9898e2dfa5",
+        "ig_handle": "changmin.jun",
+        "name_ko": "전창민",
+        "name_en": "CHANGMIN JUN",
+        "name_irl": "전창민",
+        "instruments": [
+          "bass"
+        ]
+      },
+      {
+        "id": "d8ec1d9e-2576-490a-842c-84712c6b27b8",
+        "ig_handle": "jhyundrums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김종현",
+        "instruments": [
+          "drums",
+          "composer"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -7293,17 +7490,17 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "이지영",
+    "title": "이지영 트루바토레",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Jiyoung Lee",
+      "title": "Jiyoung Lee Trouvatore",
       "description": null
     },
     "_search_ko": {
-      "title": "이지영",
+      "title": "이지영 트루바토레",
       "description": null
     }
   },
@@ -7924,8 +8121,21 @@
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-18T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "fa8433b3-fa3e-478f-b4bb-bb9898e2dfa5"
+    ],
+    "musicians": [
+      {
+        "id": "fa8433b3-fa3e-478f-b4bb-bb9898e2dfa5",
+        "ig_handle": "changmin.jun",
+        "name_ko": "전창민",
+        "name_en": "CHANGMIN JUN",
+        "name_irl": "전창민",
+        "instruments": [
+          "bass"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -7937,7 +8147,7 @@
         "time": "20:00"
       }
     ],
-    "price": "20,000원",
+    "price": "30,000원",
     "llm_confidence": 1.0,
     "title": "류다빈 트리오",
     "description": null,
@@ -8527,8 +8737,46 @@
     "event_key": "v:ven_d2db5864-acba-448c-9d21-709d923f5ff4|t:2026-12-19T09:30:00+00:00",
     "source_url": "https://www.instagram.com/p/DgL8RWIpC6S/",
     "venue_handle": "edls_official",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "31584cf3-a313-4a4f-9175-cf531bfca850",
+      "a48f2c93-2a97-4daa-9d0d-02269ee5501c",
+      "fedb5b9f-8bdf-493c-96d0-95767c9dfd5b"
+    ],
+    "musicians": [
+      {
+        "id": "31584cf3-a313-4a4f-9175-cf531bfca850",
+        "ig_handle": "jinsu_kim_",
+        "name_ko": "김진수",
+        "name_en": "Jinsu Kim",
+        "name_irl": "김진수",
+        "instruments": [
+          "piano",
+          "trumpet"
+        ]
+      },
+      {
+        "id": "a48f2c93-2a97-4daa-9d0d-02269ee5501c",
+        "ig_handle": "hyku_song",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "송혁규",
+        "instruments": [
+          "bass",
+          "vocals"
+        ]
+      },
+      {
+        "id": "fedb5b9f-8bdf-493c-96d0-95767c9dfd5b",
+        "ig_handle": "__suno_kim__",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김선호",
+        "instruments": [
+          "drums",
+          "vocals"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_d2db5864-acba-448c-9d21-709d923f5ff4",
     "venue_location_id": "main",
@@ -8536,7 +8784,7 @@
     "date": "2026-12-19",
     "sets": [
       {
-        "label": null,
+        "label": "1부",
         "time": "18:30"
       }
     ],
@@ -9052,8 +9300,21 @@
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-19T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "038b2ab9-8f01-45d3-8ca4-efecb7df03f7"
+    ],
+    "musicians": [
+      {
+        "id": "038b2ab9-8f01-45d3-8ca4-efecb7df03f7",
+        "ig_handle": "plex_park",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박준서",
+        "instruments": [
+          "saxophone"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -9067,17 +9328,17 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "김민준",
+    "title": "김민준 앨범 퀸텟",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Minjun Kim",
+      "title": "Minjun Kim Album Quintet",
       "description": null
     },
     "_search_ko": {
-      "title": "김민준",
+      "title": "김민준 앨범 퀸텟",
       "description": null
     }
   },
@@ -9192,8 +9453,35 @@
     "event_key": "v:ven_d2db5864-acba-448c-9d21-709d923f5ff4|t:2026-12-19T12:00:00+00:00",
     "source_url": "https://www.instagram.com/p/DgL8RWIpC6S/",
     "venue_handle": "edls_official",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "a0bf52b1-ec59-4d7e-b9ea-5a26df953f72",
+      "fedb5b9f-8bdf-493c-96d0-95767c9dfd5b"
+    ],
+    "musicians": [
+      {
+        "id": "a0bf52b1-ec59-4d7e-b9ea-5a26df953f72",
+        "ig_handle": "ht_ham89",
+        "name_ko": "함희태",
+        "name_en": null,
+        "name_irl": "함희태",
+        "instruments": [
+          "bass",
+          "piano",
+          "composer"
+        ]
+      },
+      {
+        "id": "fedb5b9f-8bdf-493c-96d0-95767c9dfd5b",
+        "ig_handle": "__suno_kim__",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김선호",
+        "instruments": [
+          "drums",
+          "vocals"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_d2db5864-acba-448c-9d21-709d923f5ff4",
     "venue_location_id": "main",
@@ -9201,7 +9489,7 @@
     "date": "2026-12-19",
     "sets": [
       {
-        "label": null,
+        "label": "2부",
         "time": "21:00"
       }
     ],
@@ -9417,6 +9705,40 @@
     },
     "_search_ko": {
       "title": "김은호 브라질리언 프로젝트",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20261220_dc69e175-b940-45b7-8276-b78a15f2587c",
+    "event_key": "v:ven_d2db5864-acba-448c-9d21-709d923f5ff4|t:2026-12-20T09:30:00+00:00",
+    "source_url": "https://www.instagram.com/p/Dgycokrkv6a/",
+    "venue_handle": "edls_official",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_d2db5864-acba-448c-9d21-709d923f5ff4",
+    "venue_location_id": "main",
+    "datetime": "2026-12-20T09:30:00+00:00",
+    "date": "2026-12-20",
+    "sets": [
+      {
+        "label": null,
+        "time": "18:30"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "메터데이",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Matterday",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "메터데이",
       "description": null
     }
   },
@@ -9674,17 +9996,17 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "김한열",
+    "title": "김한얼 트리오 '이상한 섬'",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Hanyeol Kim",
+      "title": "Haneol Kim Trio 'Strange Island'",
       "description": null
     },
     "_search_ko": {
-      "title": "김한열",
+      "title": "김한얼 트리오 '이상한 섬'",
       "description": null
     }
   },
@@ -9975,17 +10297,17 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "손영서",
+    "title": "손영서 위드 허 트리오",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Youngseo Son",
+      "title": "Youngseo Son With Her Trio",
       "description": null
     },
     "_search_ko": {
-      "title": "손영서",
+      "title": "손영서 위드 허 트리오",
       "description": null
     }
   },
@@ -12210,6 +12532,51 @@
     }
   },
   {
+    "id": "evt_20261224_b96e6810-8e7c-40b3-9aea-4327b4942dd3",
+    "event_key": "v:ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0|t:2026-12-24T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzyOQREagx/",
+    "venue_handle": "jazzclub_evans",
+    "musician_ids": [
+      "35761c43-670d-41ca-8e6c-d6a4a1e745a9"
+    ],
+    "musicians": [
+      {
+        "id": "35761c43-670d-41ca-8e6c-d6a4a1e745a9",
+        "ig_handle": "kimminwookkk",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김민욱",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_95f2365a-d91c-42b1-95bc-ce8cc3d99ce0",
+    "venue_location_id": "main",
+    "datetime": "2026-12-24T11:00:00+00:00",
+    "date": "2026-12-24",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": null,
+    "llm_confidence": 1.0,
+    "title": "오영준 트리오 (보컬 이재은)",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Oh Youngjoon Trio (Vocal Jaeeun Lee)",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "오영준 트리오 (보컬 이재은)",
+      "description": null
+    }
+  },
+  {
     "id": "evt_20261224_88e68d6f-863e-4170-99fc-c8514ba22e2e",
     "event_key": "v:ven_dd4baf49-45a9-45ad-b34a-a57a99579303|t:2026-12-24T11:30:00+00:00",
     "source_url": "https://www.instagram.com/p/Dfw3wuaTiDL/",
@@ -14399,17 +14766,17 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "김참치",
+    "title": "김참치 콰르텟",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Kim Chamchi",
+      "title": "Tuna Kim Quartet",
       "description": null
     },
     "_search_ko": {
-      "title": "김참치",
+      "title": "김참치 콰르텟",
       "description": null
     }
   },
@@ -17515,7 +17882,7 @@
     ],
     "price": "20,000원",
     "llm_confidence": 1.0,
-    "title": "샤울리 에이나브 퀄텟",
+    "title": "샤울리 에이나브 쿼텟",
     "description": null,
     "ticket_link": null,
     "age_limit": null,
@@ -17525,7 +17892,7 @@
       "description": null
     },
     "_search_ko": {
-      "title": "샤울리 에이나브 퀄텟",
+      "title": "샤울리 에이나브 쿼텟",
       "description": null
     }
   },
@@ -18126,8 +18493,22 @@
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2026-12-31T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "614ac5b2-2128-403d-8fe0-c253e9752b1a"
+    ],
+    "musicians": [
+      {
+        "id": "614ac5b2-2128-403d-8fe0-c253e9752b1a",
+        "ig_handle": "hyejinyoon_jazzflutism",
+        "name_ko": "윤혜진",
+        "name_en": null,
+        "name_irl": "윤혜진",
+        "instruments": [
+          "flute",
+          "composer"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -18147,7 +18528,7 @@
     "age_limit": null,
     "genres": null,
     "_search_en": {
-      "title": "Hyejin Yoon and Brothers",
+      "title": "Hyejin Yoon & Brothers",
       "description": null
     },
     "_search_ko": {
@@ -19990,8 +20371,21 @@
     "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-08T11:00:00+00:00",
     "source_url": "https://www.instagram.com/p/Dgjcgesvz0r/",
     "venue_handle": "sounddog_jazz",
-    "musician_ids": [],
-    "musicians": [],
+    "musician_ids": [
+      "ec904762-022c-4d17-bb48-fd7b85da34fe"
+    ],
+    "musicians": [
+      {
+        "id": "ec904762-022c-4d17-bb48-fd7b85da34fe",
+        "ig_handle": "dongjinshinmusic",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "신동진",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
     "musician_ig_handles": [],
     "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
     "venue_location_id": "main",
@@ -20186,6 +20580,396 @@
     },
     "_search_ko": {
       "title": "박현재",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270214_f9ead61f-27f4-4587-9cd1-d7c092ce04fc",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-14T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-14T11:00:00+00:00",
+    "date": "2027-02-14",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "김영구",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Younggoo Kim",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "김영구",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270215_34828f82-acfd-4f24-aef4-e38269be5b83",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-15T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [
+      "fcdc9255-c642-4c40-8b99-e403098ffb85"
+    ],
+    "musicians": [
+      {
+        "id": "fcdc9255-c642-4c40-8b99-e403098ffb85",
+        "ig_handle": "momints_notice",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "민홍기",
+        "instruments": []
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-15T11:00:00+00:00",
+    "date": "2027-02-15",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "민홍기",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Hongki Min",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "민홍기",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270217_7472e32a-6183-4619-bcc6-bb1265f66b15",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-17T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [
+      "105a7a24-0284-4dfa-bcc1-23f25096a9b2"
+    ],
+    "musicians": [
+      {
+        "id": "105a7a24-0284-4dfa-bcc1-23f25096a9b2",
+        "ig_handle": "yuntaedrums",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "김윤태",
+        "instruments": [
+          "drums"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-17T11:00:00+00:00",
+    "date": "2027-02-17",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "김윤태",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yuntae Kim",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "김윤태",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270218_186b68e4-5222-4817-aaca-99449d784ba4",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-18T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-18T11:00:00+00:00",
+    "date": "2027-02-18",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "이주미",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jumi Lee",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "이주미",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270219_bdde2add-32ea-4fdb-8e9f-72c4636b6019",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-19T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-19T11:00:00+00:00",
+    "date": "2027-02-19",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "에반 슈왐",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Evan Schwam",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "에반 슈왐",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270220_338b3f9a-5200-45de-8cad-3030b38bc4ac",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-20T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-20T11:00:00+00:00",
+    "date": "2027-02-20",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "예진 안젤라 박",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Yejin Angela Park",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "예진 안젤라 박",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270222_ff76ba86-8838-4d51-8ce3-3eddf64ca29e",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-22T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [
+      "038b2ab9-8f01-45d3-8ca4-efecb7df03f7"
+    ],
+    "musicians": [
+      {
+        "id": "038b2ab9-8f01-45d3-8ca4-efecb7df03f7",
+        "ig_handle": "plex_park",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "박준서",
+        "instruments": [
+          "saxophone"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-22T11:00:00+00:00",
+    "date": "2027-02-22",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "박준서",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Junseo Park",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "박준서",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270224_101ae9f0-c6df-4cf2-bc86-d55944949de3",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-24T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-24T11:00:00+00:00",
+    "date": "2027-02-24",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "재키킴",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Jackie Kim",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "재키킴",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270225_bde8805e-6a7b-4dcd-8adb-de546949d1b3",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-25T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [],
+    "musicians": [],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-25T11:00:00+00:00",
+    "date": "2027-02-25",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "김태국",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Taeguk Kim",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "김태국",
+      "description": null
+    }
+  },
+  {
+    "id": "evt_20270226_b477244b-e7c4-434c-94b2-926d282eaf87",
+    "event_key": "v:ven_a0789558-4701-443e-ab9a-7600c005b2d8|t:2027-02-26T11:00:00+00:00",
+    "source_url": "https://www.instagram.com/p/DgzwQmDSMZI/",
+    "venue_handle": "sounddog_jazz",
+    "musician_ids": [
+      "4ad1790f-4457-4261-94d0-ef1f8d5008c9"
+    ],
+    "musicians": [
+      {
+        "id": "4ad1790f-4457-4261-94d0-ef1f8d5008c9",
+        "ig_handle": "wooyeonjeong",
+        "name_ko": null,
+        "name_en": null,
+        "name_irl": "정우연",
+        "instruments": [
+          "piano"
+        ]
+      }
+    ],
+    "musician_ig_handles": [],
+    "venue_id": "ven_a0789558-4701-443e-ab9a-7600c005b2d8",
+    "venue_location_id": "main",
+    "datetime": "2027-02-26T11:00:00+00:00",
+    "date": "2027-02-26",
+    "sets": [
+      {
+        "label": null,
+        "time": "20:00"
+      }
+    ],
+    "price": "20,000원",
+    "llm_confidence": 1.0,
+    "title": "정우연",
+    "description": null,
+    "ticket_link": null,
+    "age_limit": null,
+    "genres": null,
+    "_search_en": {
+      "title": "Wooyeon Jung",
+      "description": null
+    },
+    "_search_ko": {
+      "title": "정우연",
       "description": null
     }
   }
